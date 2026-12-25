@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELECTRICAL-SYSTEMS | Powering Your World</title>
+  <meta name="description" content="Expert electrical engineering, KNX smart-home automation, architectural lighting, panel upgrades, and EV charger installations.">
+  <meta property="og:title" content="ELECTRICAL-SYSTEMS | Powering Your World">
+  <meta property="og:description" content="Expert electrical engineering, KNX smart-home automation, and precision installations.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand-link" aria-label="ELECTRICAL-SYSTEMS Home">
+        <img src="./assets/logo-v6.svg" alt="ELECTRICAL-SYSTEMS" class="brand-logo" width="280" height="52">
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="btn-orange js-open-booking" data-service="General Consultation">
+          Book Now <span class="sq-dot" aria-hidden="true"></span>
+        </button>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+      <button type="button" class="btn-orange js-open-booking" data-service="General Consultation">
+        Book Now <span class="sq-dot" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Showcase (Architectural Light-Beam Style) -->
+    <section class="hero-section">
+      <div class="hero-stage">
+        <div class="hero-architecture">
+          <div class="arch-glass-box">
+            <div class="arch-beam arch-beam-left"></div>
+            <div class="arch-interior-glow">
+              <div class="arch-pillar"></div>
+              <div class="arch-light-strip"></div>
+              <div class="arch-pillar"></div>
+            </div>
+            <div class="arch-beam arch-beam-right"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-headline-col">
+          <h1>Powering<br>Your World</h1>
+        </div>
+        <div class="hero-copy-col">
+          <p>Expert electrical engineering, KNX smart-home integration, and precision architectural installations.</p>
+          <a href="#services" class="text-cta">Book an Electrician <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Architectural Grid Statement -->
+    <section class="about-section" id="about">
+      <div class="section-header-bar">
+        <span class="kicker"><span class="orange-sq"></span> Engineered Precision</span>
+        <span class="kicker-muted">KNX • Power • Lighting • EV</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-stat">
+          <span class="stat-val">15+</span>
+          <span class="stat-label">Years of Certified Electrical &amp; KNX Systems</span>
+        </div>
+        <div class="about-stat">
+          <span class="stat-val">24/7</span>
+          <span class="stat-label">Diagnostic Telemetry &amp; Rapid Dispatch</span>
+        </div>
+        <div class="about-stat">
+          <span class="stat-val">100%</span>
+          <span class="stat-label">Code-Compliant Industrial &amp; Residential Panels</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+      <div class="section-header-bar">
+        <span class="kicker"><span class="orange-sq"></span> Services &amp; Systems</span>
+        <h2 class="section-title-sm">Precision Installations</h2>
+      </div>
+
+      <div class="service-list">
+        <article class="service-row">
+          <div class="service-visual visual-knx" aria-hidden="true">
+            <div class="panel-sim">
+              <span class="breaker"></span><span class="breaker"></span><span class="breaker active"></span><span class="breaker"></span>
+            </div>
+          </div>
+          <div class="service-info">
+            <h3>KNX Smart Home Automation</h3>
+            <p class="service-desc">Centralized KNX bus architecture for lighting scenes, HVAC, shading, and energy metering.</p>
+            <div class="service-meta">
+              <span>2 hr</span>
+              <span>$250</span>
+            </div>
+            <button type="button" class="btn-white js-open-booking" data-service="KNX Smart Home Automation">Book Now</button>
+          </div>
+        </article>
+
+        <article class="service-row">
+          <div class="service-visual visual-lighting" aria-hidden="true">
+            <div class="linear-fixture"></div>
+          </div>
+          <div class="service-info">
+            <h3>Custom Lighting Design</h3>
+            <p class="service-desc">Architectural DALI &amp; linear LED dimming systems tailored to modern interiors and facades.</p>
+            <div class="service-meta">
+              <span>1 hr</span>
+              <span>$150</span>
+            </div>
+            <button type="button" class="btn-white js-open-booking" data-service="Custom Lighting Design">Book Now</button>
+          </div>
+        </article>
+
+        <article class="service-row">
+          <div class="service-visual visual-panel" aria-hidden="true">
+            <div class="din-rail">
+              <span class="din-mod"></span><span class="din-mod orange"></span><span class="din-mod"></span>
+            </div>
+          </div>
+          <div class="service-info">
+            <h3>Main Panel &amp; Breaker Upgrade</h3>
+            <p class="service-desc">High-capacity distribution boards, surge protection, load balancing, and thermal inspection.</p>
+            <div class="service-meta">
+              <span>3 hr</span>
+              <span>$350</span>
+            </div>
+            <button type="button" class="btn-white js-open-booking" data-service="Main Panel & Breaker Upgrade">Book Now</button>
+          </div>
+        </article>
+
+        <article class="service-row">
+          <div class="service-visual visual-ev" aria-hidden="true">
+            <div class="ev-ring"></div>
+          </div>
+          <div class="service-info">
+            <h3>EV Charger Installation</h3>
+            <p class="service-desc">Dedicated Level 2 &amp; smart load-managed EV charging stations for homes and commercial fleets.</p>
+            <div class="service-meta">
+              <span>2 hr</span>
+              <span>$200</span>
+            </div>
+            <button type="button" class="btn-white js-open-booking" data-service="EV Charger Installation">Book Now</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonials (Sparks of Praise) -->
+    <section class="testimonials-section">
+      <p class="eyebrow-center">Sparks of Praise</p>
+      <div class="quotes-stack">
+        <blockquote class="quote-item">
+          <cite><span class="orange-sq"></span> Jordi Vance</cite>
+          <p>“Flawless execution on our custom lighting. Highly impressed.”</p>
+        </blockquote>
+        <blockquote class="quote-item">
+          <cite><span class="orange-sq"></span> Mateo Rossi</cite>
+          <p>“The panel upgrade was quick, clean, and entirely professional.”</p>
+        </blockquote>
+        <blockquote class="quote-item">
+          <cite><span class="orange-sq"></span> Elena Rostova</cite>
+          <p>“Our EV charger was installed seamlessly within a single afternoon.”</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Master Technicians -->
+    <section class="team-section" id="team">
+      <p class="eyebrow-center">The Master Technicians</p>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-head">
+            <span class="role"><span class="orange-sq"></span> Chief Systems Architect (CSA)</span>
+            <h3>Elias Thorne</h3>
+          </div>
+          <div class="team-avatar avatar-1" aria-hidden="true">ET</div>
+        </div>
+        <div class="team-card">
+          <div class="team-head">
+            <span class="role"><span class="orange-sq"></span> Head of Smart Home Solutions</span>
+            <h3>Clara Visser</h3>
+          </div>
+          <div class="team-avatar avatar-2" aria-hidden="true">CV</div>
+        </div>
+        <div class="team-card">
+          <div class="team-head">
+            <span class="role"><span class="orange-sq"></span> Lead Solar &amp; Energy Engineer</span>
+            <h3>Julien Morel</h3>
+          </div>
+          <div class="team-avatar avatar-3" aria-hidden="true">JM</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Secure Your Connection -->
+    <section class="contact-section" id="contact">
+      <div class="contact-split">
+        <div class="contact-visual" aria-hidden="true">
+          <div class="breaker-closeup">
+            <div class="bus-bar"></div>
+            <div class="breaker-row">
+              <div class="switch-unit"><span class="toggle on"></span></div>
+              <div class="switch-unit"><span class="toggle on"></span></div>
+              <div class="switch-unit"><span class="toggle on"></span></div>
+              <div class="switch-unit"><span class="toggle"></span></div>
+            </div>
+            <div class="wire-bundle">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-panel">
+          <h2>Secure Your<br>Connection</h2>
+          <p class="form-sub">Request a quote or schedule emergency maintenance today.</p>
+
+          <form id="contactForm" class="es-form">
+            <div class="form-row-2">
+              <label>
+                <span>First name *</span>
+                <input type="text" name="firstName" required placeholder="Ahmed">
+              </label>
+              <label>
+                <span>Last name *</span>
+                <input type="text" name="lastName" required placeholder="Hassan">
+              </label>
+            </div>
+            <label>
+              <span>Email *</span>
+              <input type="email" name="email" required placeholder="contact@electrical-systems.example">
+            </label>
+            <label>
+              <span>Service Needed</span>
+              <select name="service">
+                <option value="KNX Smart Home Automation">KNX Smart Home Automation</option>
+                <option value="Custom Lighting Design">Custom Lighting Design</option>
+                <option value="Main Panel & Breaker Upgrade">Main Panel &amp; Breaker Upgrade</option>
+                <option value="EV Charger Installation">EV Charger Installation</option>
+                <option value="Emergency Maintenance">Emergency Maintenance</option>
+              </select>
+            </label>
+            <label>
+              <span>Project Details</span>
+              <textarea name="details" rows="3" placeholder="Describe your site, panel capacity, or automation scope..."></textarea>
+            </label>
+            <button type="submit" class="btn-orange btn-full">
+              Send Request <span class="sq-dot" aria-hidden="true"></span>
+            </button>
+            <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <img src="./assets/logo-v6.svg" alt="ELECTRICAL-SYSTEMS" class="brand-logo" width="240" height="45">
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="yearSpan">2026</span> ELECTRICAL-SYSTEMS. All rights reserved.</span>
+      <span class="footer-badge"><span class="orange-sq"></span> Precision Electrical &amp; Smart Automation</span>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Schedule Service</h3>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close">×</button>
+      </div>
+      <form id="bookingForm" class="es-form">
+        <label>
+          <span>Selected Service</span>
+          <input type="text" id="bookingServiceInput" name="service" readonly>
+        </label>
+        <div class="form-row-2">
+          <label>
+            <span>Preferred Date *</span>
+            <input type="date" name="date" required>
+          </label>
+          <label>
+            <span>Preferred Time *</span>
+            <select name="time" required>
+              <option value="09:00 AM">09:00 AM</option>
+              <option value="12:00 PM">12:00 PM</option>
+              <option value="03:00 PM">03:00 PM</option>
+              <option value="06:00 PM">06:00 PM</option>
+            </select>
+          </label>
+        </div>
+        <label>
+          <span>Your Phone or Email *</span>
+          <input type="text" name="contact" required placeholder="+20 100 000 0000 or name@email.com">
+        </label>
+        <button type="submit" class="btn-orange btn-full">
+          Confirm Booking <span class="sq-dot" aria-hidden="true"></span>
+        </button>
+        <p class="form-status" id="bookingStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
