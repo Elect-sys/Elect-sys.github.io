@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" width="640" height="120" fill="none">
+  <!-- Isometric Hexagon Circuit-Core Icon (Logo #6) -->
+  <g stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- Top-left & top-right open hex frame -->
+    <path d="M56 16 L20 37 V63"/>
+    <path d="M56 16 L92 37 V51"/>
+    <!-- Bottom-left & bottom-right open hex frame -->
+    <path d="M20 75 V83 L56 104 L92 83 V61"/>
+    <!-- Internal circuit traces + nodes -->
+    <path d="M20 51 L38 41"/>
+    <path d="M56 104 V81 L74 71"/>
+    <path d="M56 16 V34 L42 42"/>
+  </g>
+  <circle cx="41" cy="40" r="3.6" stroke="#FFFFFF" stroke-width="2.6" fill="#0A0A0B"/>
+  <circle cx="76" cy="70" r="3.6" stroke="#FFFFFF" stroke-width="2.6" fill="#0A0A0B"/>
+  <!-- Angled Burnt-Orange Switch Bar -->
+  <line x1="36" y1="71" x2="76" y2="49" stroke="#E85D1A" stroke-width="6.5" stroke-linecap="round"/>
+
+  <!-- Futuristic Stencil Tech-Sans Wordmark -->
+  <text x="122" y="71" fill="#FFFFFF" font-family="'Segoe UI', 'Inter', 'Bahnschrift', sans-serif" font-size="34" font-weight="600" letter-spacing="5">ELECTRICAL<tspan fill="#E85D1A">-</tspan>SYSTEMS</text>
+</svg>
