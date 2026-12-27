@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ELECTRICAL-SYSTEMS | Powering Your World</title>
-  <meta name="description" content="Expert electrical engineering, KNX smart-home automation, architectural lighting, panel upgrades, and EV charger installations.">
+  <title>ELECTRICAL-SYSTEMS | Powering Your World — Ahmed Mahran Gharabil</title>
+  <meta name="description" content="ELECTRICAL-SYSTEMS — Expert electrical engineering, KNX/DALI/BMS smart automation, MDB/PLC panels, architectural lighting, earthing, IT/ELV, QA/QC, and EV chargers. Led by Ahmed Mahran Gebril Gharabil (Saudi Ministry of Energy Approved).">
   <meta property="og:title" content="ELECTRICAL-SYSTEMS | Powering Your World">
-  <meta property="og:description" content="Expert electrical engineering, KNX smart-home automation, and precision installations.">
+  <meta property="og:description" content="Precision electrical engineering, KNX smart-home automation, and Ministry-approved supervision in Egypt, KSA &amp; Kuwait.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0A0A0B">
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
@@ -16,6 +16,12 @@
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+  <!-- Animated Background Lightning Layer -->
+  <canvas id="lightningCanvas" class="lightning-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Background Thunder Audio -->
+  <audio id="thunderAudio" src="./assets/thunder-ambient.mp3" loop preload="auto"></audio>
+
   <!-- Header -->
   <header class="site-header" id="top">
     <div class="header-inner">
@@ -26,221 +32,277 @@
       <nav class="main-nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#services">Services</a>
-        <a href="#team">Team</a>
+        <a href="#team">Credentials</a>
         <a href="#contact">Contact</a>
-        <button type="button" class="btn-orange js-open-booking" data-service="General Consultation">
+        <button type="button" class="sound-toggle" id="soundToggleBtn" aria-pressed="true" title="Toggle subtle background thunder audio">
+          <span class="sound-dot" aria-hidden="true"></span>
+          <span class="sound-label">Thunder FX</span>
+        </button>
+        <button type="button" class="btn-orange js-open-booking" data-service="General Engineering Consultation">
           Book Now <span class="sq-dot" aria-hidden="true"></span>
         </button>
       </nav>
 
-      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
-        <span></span><span></span>
-      </button>
+      <div class="mobile-actions">
+        <button type="button" class="sound-toggle sound-toggle--compact" id="soundToggleMobileBtn" aria-pressed="true" aria-label="Toggle subtle thunder audio">
+          <span class="sound-dot" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer" hidden>
       <a href="#about">About</a>
       <a href="#services">Services</a>
-      <a href="#team">Team</a>
+      <a href="#team">Credentials</a>
       <a href="#contact">Contact</a>
-      <button type="button" class="btn-orange js-open-booking" data-service="General Consultation">
+      <a href="https://elect-sys.github.io/Sys/?page=home" target="_blank" rel="noopener">Full Archive &amp; CV ↗</a>
+      <button type="button" class="btn-orange js-open-booking" data-service="General Engineering Consultation">
         Book Now <span class="sq-dot" aria-hidden="true"></span>
       </button>
     </div>
   </header>
 
   <main>
-    <!-- Hero Showcase (Architectural Light-Beam Style) -->
+    <!-- Hero Showcase -->
     <section class="hero-section">
-      <div class="hero-stage">
-        <div class="hero-architecture">
-          <div class="arch-glass-box">
-            <div class="arch-beam arch-beam-left"></div>
-            <div class="arch-interior-glow">
-              <div class="arch-pillar"></div>
-              <div class="arch-light-strip"></div>
-              <div class="arch-pillar"></div>
-            </div>
-            <div class="arch-beam arch-beam-right"></div>
-          </div>
+      <div class="hero-stage" id="heroStage">
+        <img src="./assets/photos/hero_pavilion.jpg" alt="ELECTRICAL-SYSTEMS architectural lighting and smart building facade" class="hero-photo" loading="eager">
+        <div class="hero-beam-left" aria-hidden="true"></div>
+        <div class="hero-beam-right" aria-hidden="true"></div>
+        <div class="hero-stage-badge">
+          <span class="orange-sq"></span>
+          <span>Saudi Ministry of Energy Approved · MEAC-23-045</span>
         </div>
       </div>
 
       <div class="hero-grid">
-        <div class="hero-headline-col">
+        <div class="hero-headline-col motion-item" data-motion-dir="-1" data-motion-stagger="0" data-motion-hero="true">
           <h1>Powering<br>Your World</h1>
+          <p class="hero-supervisor">Led by <strong>Ahmed Mahran Gebril Gharabil</strong> · Senior Electrical Supervisor</p>
         </div>
-        <div class="hero-copy-col">
-          <p>Expert electrical engineering, KNX smart-home integration, and precision architectural installations.</p>
-          <a href="#services" class="text-cta">Book an Electrician <span class="arrow">→</span></a>
+        <div class="hero-copy-col motion-item" data-motion-dir="1" data-motion-stagger="1" data-motion-hero="true">
+          <p>Expert electrical engineering, KNX/DALI/BMS smart automation, power &amp; control panels, and precision installations across Egypt, Saudi Arabia &amp; Kuwait.</p>
+          <div class="hero-cta-row">
+            <a href="#services" class="text-cta">Book an Electrician <span class="arrow">→</span></a>
+            <a href="https://elect-sys.github.io/Sys/?page=home" target="_blank" rel="noopener" class="text-cta text-cta--muted">Full CV &amp; Certificates ↗</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- About / Architectural Grid Statement -->
+    <!-- About / Key Metrics -->
     <section class="about-section" id="about">
-      <div class="section-header-bar">
+      <div class="section-header-bar motion-item" data-motion-dir="-1" data-motion-stagger="0">
         <span class="kicker"><span class="orange-sq"></span> Engineered Precision</span>
-        <span class="kicker-muted">KNX • Power • Lighting • EV</span>
+        <span class="kicker-muted">KNX · DALI · BMS · MDB · IT/ELV · EV</span>
       </div>
       <div class="about-grid">
-        <div class="about-stat">
+        <div class="about-stat motion-item" data-motion-dir="-1" data-motion-stagger="0">
           <span class="stat-val">15+</span>
-          <span class="stat-label">Years of Certified Electrical &amp; KNX Systems</span>
+          <span class="stat-label">Years Field Experience across Egypt, Saudi Arabia &amp; Kuwait</span>
         </div>
-        <div class="about-stat">
-          <span class="stat-val">24/7</span>
-          <span class="stat-label">Diagnostic Telemetry &amp; Rapid Dispatch</span>
+        <div class="about-stat motion-item" data-motion-dir="1" data-motion-stagger="1">
+          <span class="stat-val">12+</span>
+          <span class="stat-label">Major Mega-Projects — Playa North Coast, New Capital R7, Jeddah Stadium &amp; Ministry HQ</span>
         </div>
-        <div class="about-stat">
+        <div class="about-stat motion-item" data-motion-dir="-1" data-motion-stagger="2">
           <span class="stat-val">100%</span>
-          <span class="stat-label">Code-Compliant Industrial &amp; Residential Panels</span>
+          <span class="stat-label">QA/QC &amp; Saudi Ministry of Energy Approved Supervision (Very Good / Suitable)</span>
         </div>
       </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- Services Section (Real Photos + EGP Pricing) -->
     <section class="services-section" id="services">
-      <div class="section-header-bar">
-        <span class="kicker"><span class="orange-sq"></span> Services &amp; Systems</span>
-        <h2 class="section-title-sm">Precision Installations</h2>
+      <div class="section-header-bar motion-item" data-motion-dir="-1" data-motion-stagger="0">
+        <span class="kicker"><span class="orange-sq"></span> Services &amp; EGP Rates</span>
+        <h2 class="section-title-sm">Precision Installations (100 – 150 ج.م / ساعة)</h2>
       </div>
 
       <div class="service-list">
-        <article class="service-row">
-          <div class="service-visual visual-knx" aria-hidden="true">
-            <div class="panel-sim">
-              <span class="breaker"></span><span class="breaker"></span><span class="breaker active"></span><span class="breaker"></span>
-            </div>
+        <article class="service-row motion-item" data-motion-dir="-1" data-motion-stagger="0">
+          <div class="service-visual">
+            <img src="./assets/photos/srv_knx_dali.jpg" alt="KNX and DALI Smart Building Automation actuators and touch keypad" loading="lazy">
           </div>
           <div class="service-info">
-            <h3>KNX Smart Home Automation</h3>
-            <p class="service-desc">Centralized KNX bus architecture for lighting scenes, HVAC, shading, and energy metering.</p>
+            <h3>KNX Smart Home &amp; Building Automation (KNX · DALI · BMS)</h3>
+            <p class="service-desc">Installation, wiring, and commissioning of DIN-rail KNX actuators, DALI lighting gateways, smart touch keypads, HVAC/shading scenes, and BMS integration.</p>
             <div class="service-meta">
-              <span>2 hr</span>
-              <span>$250</span>
+              <span>150 ج.م / ساعة (150 EGP/hr)</span>
+              <span>Turnkey BOQ Available</span>
             </div>
-            <button type="button" class="btn-white js-open-booking" data-service="KNX Smart Home Automation">Book Now</button>
+            <button type="button" class="btn-white js-open-booking" data-service="KNX Smart Home & Building Automation (150 ج.م/ساعة)">Book Now</button>
           </div>
         </article>
 
-        <article class="service-row">
-          <div class="service-visual visual-lighting" aria-hidden="true">
-            <div class="linear-fixture"></div>
+        <article class="service-row motion-item" data-motion-dir="1" data-motion-stagger="1">
+          <div class="service-visual">
+            <img src="./assets/photos/srv_control_panels.jpg" alt="Power Distribution and Control Panels MDB SMDB PLC VFD" loading="lazy">
           </div>
           <div class="service-info">
-            <h3>Custom Lighting Design</h3>
-            <p class="service-desc">Architectural DALI &amp; linear LED dimming systems tailored to modern interiors and facades.</p>
+            <h3>Power &amp; Control Panels (MDB · SMDB · PLC · VFD)</h3>
+            <p class="service-desc">Assembly, termination, busbar dressing, and commissioning of MDB/SMDB power boards, industrial control cabinets, VFD drives, and 4–20 mA PLC loops.</p>
             <div class="service-meta">
-              <span>1 hr</span>
-              <span>$150</span>
+              <span>150 ج.م / ساعة (150 EGP/hr)</span>
+              <span>Specialist Panel Execution</span>
             </div>
-            <button type="button" class="btn-white js-open-booking" data-service="Custom Lighting Design">Book Now</button>
+            <button type="button" class="btn-white js-open-booking" data-service="Power & Control Panels MDB/PLC/VFD (150 ج.م/ساعة)">Book Now</button>
           </div>
         </article>
 
-        <article class="service-row">
-          <div class="service-visual visual-panel" aria-hidden="true">
-            <div class="din-rail">
-              <span class="din-mod"></span><span class="din-mod orange"></span><span class="din-mod"></span>
-            </div>
+        <article class="service-row motion-item" data-motion-dir="-1" data-motion-stagger="2">
+          <div class="service-visual">
+            <img src="./assets/photos/srv_lighting.jpg" alt="Architectural Linear LED and Custom Lighting Design" loading="lazy">
           </div>
           <div class="service-info">
-            <h3>Main Panel &amp; Breaker Upgrade</h3>
-            <p class="service-desc">High-capacity distribution boards, surge protection, load balancing, and thermal inspection.</p>
+            <h3>Architectural Lighting, First-Fix &amp; Finishing</h3>
+            <p class="service-desc">Precision installation of recessed linear LED profiles, magnetic track spotlights, architectural luminaires, conduit rough-in, and scheduled villa/commercial maintenance.</p>
             <div class="service-meta">
-              <span>3 hr</span>
-              <span>$350</span>
+              <span>100 ج.م / ساعة (100 EGP/hr)</span>
+              <span>Installation &amp; Maintenance</span>
             </div>
-            <button type="button" class="btn-white js-open-booking" data-service="Main Panel & Breaker Upgrade">Book Now</button>
+            <button type="button" class="btn-white js-open-booking" data-service="Architectural Lighting & Finishing (100 ج.م/ساعة)">Book Now</button>
           </div>
         </article>
 
-        <article class="service-row">
-          <div class="service-visual visual-ev" aria-hidden="true">
-            <div class="ev-ring"></div>
+        <article class="service-row motion-item" data-motion-dir="1" data-motion-stagger="3">
+          <div class="service-visual">
+            <img src="./assets/photos/srv_earthing.jpg" alt="Copper Earthing Busbars and Surge Lightning Protection System" loading="lazy">
           </div>
           <div class="service-info">
-            <h3>EV Charger Installation</h3>
-            <p class="service-desc">Dedicated Level 2 &amp; smart load-managed EV charging stations for homes and commercial fleets.</p>
+            <h3>Earthing &amp; Lightning Protection Systems (Earthing &amp; SPD)</h3>
+            <p class="service-desc">Copper earthing busbars, grounding rods and clamps, braided copper straps, air terminals, surge protection devices (SPD), and earth resistance verification.</p>
             <div class="service-meta">
-              <span>2 hr</span>
-              <span>$200</span>
+              <span>150 ج.م / ساعة (150 EGP/hr)</span>
+              <span>Bahra &amp; Code Compliant</span>
             </div>
-            <button type="button" class="btn-white js-open-booking" data-service="EV Charger Installation">Book Now</button>
+            <button type="button" class="btn-white js-open-booking" data-service="Earthing & Lightning Protection SPD (150 ج.م/ساعة)">Book Now</button>
+          </div>
+        </article>
+
+        <article class="service-row motion-item" data-motion-dir="-1" data-motion-stagger="4">
+          <div class="service-visual">
+            <img src="./assets/photos/srv_it_elv.jpg" alt="IT Networks and ELV Structured Cabling Server Rack" loading="lazy">
+          </div>
+          <div class="service-info">
+            <h3>IT Networks &amp; ELV Structured Cabling</h3>
+            <p class="service-desc">Cat6A copper and fiber-optic cabling, network rack dressing, patch panel termination, PoE switches, CCTV, access control, and ELV integration.</p>
+            <div class="service-meta">
+              <span>150 ج.م / ساعة (150 EGP/hr)</span>
+              <span>Structured IT &amp; ELV</span>
+            </div>
+            <button type="button" class="btn-white js-open-booking" data-service="IT Networks & ELV Cabling (150 ج.م/ساعة)">Book Now</button>
+          </div>
+        </article>
+
+        <article class="service-row motion-item" data-motion-dir="1" data-motion-stagger="5">
+          <div class="service-visual">
+            <img src="./assets/photos/srv_qa_qc.jpg" alt="Electrical Inspection Megger Testing and QA/QC Commissioning" loading="lazy">
+          </div>
+          <div class="service-info">
+            <h3>Electrical Inspection, Testing &amp; QA/QC Handover</h3>
+            <p class="service-desc">Insulation resistance (Megger), continuity and load testing, shop drawing verification, BOQ material take-offs, and consultant handover documentation.</p>
+            <div class="service-meta">
+              <span>150 ج.م / ساعة (150 EGP/hr)</span>
+              <span>QA/QC &amp; Handover</span>
+            </div>
+            <button type="button" class="btn-white js-open-booking" data-service="Electrical Inspection & QA/QC Testing (150 ج.م/ساعة)">Book Now</button>
+          </div>
+        </article>
+
+        <article class="service-row motion-item" data-motion-dir="-1" data-motion-stagger="6">
+          <div class="service-visual">
+            <img src="./assets/photos/srv_ev_charger.jpg" alt="Smart Wall-Mounted EV Charger Station with Burnt Orange LED" loading="lazy">
+          </div>
+          <div class="service-info">
+            <h3>EV Charger &amp; Smart Load Management</h3>
+            <p class="service-desc">Dedicated Level 2 &amp; smart load-balanced EV charging stations with dedicated RCD/RCBO protection for private residences and commercial garages.</p>
+            <div class="service-meta">
+              <span>150 ج.م / ساعة (150 EGP/hr)</span>
+              <span>Home &amp; Commercial EV</span>
+            </div>
+            <button type="button" class="btn-white js-open-booking" data-service="EV Charger Installation (150 ج.م/ساعة)">Book Now</button>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- Testimonials (Sparks of Praise) -->
+    <!-- Verified Highlights (Sparks of Praise) -->
     <section class="testimonials-section">
-      <p class="eyebrow-center">Sparks of Praise</p>
+      <p class="eyebrow-center motion-item" data-motion-dir="-1" data-motion-stagger="0">Verified Approvals &amp; Project Highlights</p>
       <div class="quotes-stack">
-        <blockquote class="quote-item">
-          <cite><span class="orange-sq"></span> Jordi Vance</cite>
-          <p>“Flawless execution on our custom lighting. Highly impressed.”</p>
+        <blockquote class="quote-item motion-item" data-motion-dir="-1" data-motion-stagger="0">
+          <cite><span class="orange-sq"></span> Saudi Ministry of Energy &amp; Consultancy Group (MEAC-23-045 · WAJA Co.)</cite>
+          <p>“Approved Senior Electrical Supervisor for the Ministry of Energy HQ Fit-Out Project in Dhahran — Overall Rating: Very Good / Suitable.”</p>
         </blockquote>
-        <blockquote class="quote-item">
-          <cite><span class="orange-sq"></span> Mateo Rossi</cite>
-          <p>“The panel upgrade was quick, clean, and entirely professional.”</p>
+        <blockquote class="quote-item motion-item" data-motion-dir="1" data-motion-stagger="1">
+          <cite><span class="orange-sq"></span> CRCC-SAMA / Al-Mannai Co. — Jeddah Stadium &amp; Villages</cite>
+          <p>“Precision supervision of electrical packages, shop drawings, earthing systems, and Bahra Cables lightning protection compliance.”</p>
         </blockquote>
-        <blockquote class="quote-item">
-          <cite><span class="orange-sq"></span> Elena Rostova</cite>
-          <p>“Our EV charger was installed seamlessly within a single afternoon.”</p>
+        <blockquote class="quote-item motion-item" data-motion-dir="-1" data-motion-stagger="2">
+          <cite><span class="orange-sq"></span> ANDMAR / PETCO / El Salam — Major Infrastructure (EG / KSA / KW)</cite>
+          <p>“15+ years delivering Playa North Coast, New Capital R7, Hyde Park Fifth Settlement, Palm Hills 6th of October &amp; Damanhour Hospital.”</p>
         </blockquote>
       </div>
     </section>
 
-    <!-- Master Technicians -->
+    <!-- Credentials & Leadership (3-Column Architectural Grid) -->
     <section class="team-section" id="team">
-      <p class="eyebrow-center">The Master Technicians</p>
+      <p class="eyebrow-center motion-item" data-motion-dir="1" data-motion-stagger="0">Leadership, Official Approval &amp; Credentials</p>
       <div class="team-grid">
-        <div class="team-card">
+        <div class="team-card motion-item" data-motion-dir="-1" data-motion-stagger="0">
           <div class="team-head">
-            <span class="role"><span class="orange-sq"></span> Chief Systems Architect (CSA)</span>
-            <h3>Elias Thorne</h3>
+            <span class="role"><span class="orange-sq"></span> Senior Electrical Supervisor · 15+ Yrs</span>
+            <h3>Ahmed Mahran Gharabil</h3>
           </div>
-          <div class="team-avatar avatar-1" aria-hidden="true">ET</div>
+          <div class="team-media">
+            <img src="./assets/photos/ministry_of_energy_approval.jpg" alt="Saudi Ministry of Energy Official Approval Document" loading="lazy">
+            <span class="media-tag">Ministry of Energy Approval · 2023</span>
+          </div>
         </div>
-        <div class="team-card">
+
+        <div class="team-card motion-item" data-motion-dir="1" data-motion-stagger="1">
           <div class="team-head">
-            <span class="role"><span class="orange-sq"></span> Head of Smart Home Solutions</span>
-            <h3>Clara Visser</h3>
+            <span class="role"><span class="orange-sq"></span> KNX · Alison (86%) · Bahra Cables</span>
+            <h3>Certified Automation</h3>
           </div>
-          <div class="team-avatar avatar-2" aria-hidden="true">CV</div>
+          <div class="team-media">
+            <img src="./assets/photos/srv_knx_dali.jpg" alt="KNX System Design and DALI Smart Hardware" loading="lazy">
+            <span class="media-tag">KNX System Design · Diploma 2007</span>
+          </div>
         </div>
-        <div class="team-card">
+
+        <div class="team-card motion-item" data-motion-dir="-1" data-motion-stagger="2">
           <div class="team-head">
-            <span class="role"><span class="orange-sq"></span> Lead Solar &amp; Energy Engineer</span>
-            <h3>Julien Morel</h3>
+            <span class="role"><span class="orange-sq"></span> Egypt · Saudi Arabia · Kuwait</span>
+            <h3>12+ Mega-Projects</h3>
           </div>
-          <div class="team-avatar avatar-3" aria-hidden="true">JM</div>
+          <div class="team-media">
+            <img src="./assets/photos/hero_pavilion.jpg" alt="Architectural Electrical Engineering Portfolio Showcase" loading="lazy">
+            <a href="https://elect-sys.github.io/Sys/?page=experience" target="_blank" rel="noopener" class="media-tag media-tag--link">View Full CV &amp; Archive ↗</a>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Contact / Secure Your Connection -->
     <section class="contact-section" id="contact">
-      <div class="contact-split">
-        <div class="contact-visual" aria-hidden="true">
-          <div class="breaker-closeup">
-            <div class="bus-bar"></div>
-            <div class="breaker-row">
-              <div class="switch-unit"><span class="toggle on"></span></div>
-              <div class="switch-unit"><span class="toggle on"></span></div>
-              <div class="switch-unit"><span class="toggle on"></span></div>
-              <div class="switch-unit"><span class="toggle"></span></div>
-            </div>
-            <div class="wire-bundle">
-              <span></span><span></span><span></span><span></span>
-            </div>
+      <div class="contact-split motion-item" data-motion-dir="-1" data-motion-stagger="0" data-motion-no-exit="true">
+        <div class="contact-visual">
+          <img src="./assets/photos/footer_control_panel.jpg" alt="Custom precision electrical control panel and copper busbar enclosure" loading="lazy">
+          <div class="contact-direct-bar">
+            <div><span class="orange-sq"></span> Egypt: <a href="tel:+201080074617">+20 108 007 4617</a></div>
+            <div><span class="orange-sq"></span> KSA: <a href="tel:+966575451198">+966 57 545 1198</a></div>
+            <div><span class="orange-sq"></span> Mail: <a href="mailto:ahmed.mahran@electrical-systems.org">ahmed.mahran@electrical-systems.org</a></div>
           </div>
         </div>
 
         <div class="contact-form-panel">
           <h2>Secure Your<br>Connection</h2>
-          <p class="form-sub">Request a quote or schedule emergency maintenance today.</p>
+          <p class="form-sub">Request a BOQ quote (EGP / SAR) or schedule direct site supervision today.</p>
 
           <form id="contactForm" class="es-form">
             <div class="form-row-2">
@@ -254,25 +316,27 @@
               </label>
             </div>
             <label>
-              <span>Email *</span>
-              <input type="email" name="email" required placeholder="contact@electrical-systems.example">
+              <span>Email or Phone *</span>
+              <input type="text" name="email" required placeholder="01080074617 or name@email.com">
             </label>
             <label>
               <span>Service Needed</span>
               <select name="service">
-                <option value="KNX Smart Home Automation">KNX Smart Home Automation</option>
-                <option value="Custom Lighting Design">Custom Lighting Design</option>
-                <option value="Main Panel & Breaker Upgrade">Main Panel &amp; Breaker Upgrade</option>
-                <option value="EV Charger Installation">EV Charger Installation</option>
-                <option value="Emergency Maintenance">Emergency Maintenance</option>
+                <option value="KNX Smart Home & Building Automation (150 ج.م/ساعة)">KNX Smart Home &amp; Building Automation (150 ج.م/ساعة)</option>
+                <option value="Power & Control Panels MDB/PLC/VFD (150 ج.م/ساعة)">Power &amp; Control Panels MDB/PLC/VFD (150 ج.م/ساعة)</option>
+                <option value="Architectural Lighting & Finishing (100 ج.م/ساعة)">Architectural Lighting &amp; Finishing (100 ج.م/ساعة)</option>
+                <option value="Earthing & Lightning Protection SPD (150 ج.م/ساعة)">Earthing &amp; Lightning Protection SPD (150 ج.م/ساعة)</option>
+                <option value="IT Networks & ELV Cabling (150 ج.م/ساعة)">IT Networks &amp; ELV Cabling (150 ج.م/ساعة)</option>
+                <option value="Electrical Inspection & QA/QC Testing (150 ج.م/ساعة)">Electrical Inspection &amp; QA/QC Testing (150 ج.م/ساعة)</option>
+                <option value="EV Charger Installation (150 ج.م/ساعة)">EV Charger Installation (150 ج.م/ساعة)</option>
               </select>
             </label>
             <label>
               <span>Project Details</span>
-              <textarea name="details" rows="3" placeholder="Describe your site, panel capacity, or automation scope..."></textarea>
+              <textarea name="details" rows="3" placeholder="Describe your site location, panel scope, or BOQ request..."></textarea>
             </label>
             <button type="submit" class="btn-orange btn-full">
-              Send Request <span class="sq-dot" aria-hidden="true"></span>
+              Send via WhatsApp &amp; Log Request <span class="sq-dot" aria-hidden="true"></span>
             </button>
             <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
           </form>
@@ -286,15 +350,15 @@
     <div class="footer-top">
       <img src="./assets/logo-v6.svg" alt="ELECTRICAL-SYSTEMS" class="brand-logo" width="240" height="45">
       <div class="footer-links">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#team">Team</a>
-        <a href="#contact">Contact Us</a>
+        <a href="https://wa.me/201080074617" target="_blank" rel="noopener">WhatsApp (EG)</a>
+        <a href="https://wa.me/966575451198" target="_blank" rel="noopener">WhatsApp (KSA)</a>
+        <a href="mailto:ahmed.mahran@electrical-systems.org">Official Mail</a>
+        <a href="https://elect-sys.github.io/Sys/?page=home" target="_blank" rel="noopener">Full CV &amp; Archive</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span id="yearSpan">2026</span> ELECTRICAL-SYSTEMS. All rights reserved.</span>
-      <span class="footer-badge"><span class="orange-sq"></span> Precision Electrical &amp; Smart Automation</span>
+      <span>© <span id="yearSpan">2026</span> ELECTRICAL-SYSTEMS — Ahmed Mahran Gebril Gharabil. All rights reserved.</span>
+      <span class="footer-badge"><span class="orange-sq"></span> Egypt · Saudi Arabia · Kuwait</span>
     </div>
   </footer>
 
@@ -327,10 +391,10 @@
         </div>
         <label>
           <span>Your Phone or Email *</span>
-          <input type="text" name="contact" required placeholder="+20 100 000 0000 or name@email.com">
+          <input type="text" name="contact" required placeholder="01080074617 or name@email.com">
         </label>
         <button type="submit" class="btn-orange btn-full">
-          Confirm Booking <span class="sq-dot" aria-hidden="true"></span>
+          Confirm Booking via WhatsApp <span class="sq-dot" aria-hidden="true"></span>
         </button>
         <p class="form-status" id="bookingStatus" role="status" aria-live="polite"></p>
       </form>
