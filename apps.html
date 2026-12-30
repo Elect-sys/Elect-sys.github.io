@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التطبيقات وأكواد QR | ELECTRICAL-SYSTEMS — مهندس أحمد غرابيل</title>
+  <meta name="description" content="تحميل تطبيقات ELECTRICAL-SYSTEMS للأندرويد والويندوز وتطبيق صلاتك مقرأة نور القرآن مباشرة أو عبر أكواد QR.">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./assets/profile/es_logo.png">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Animated Background Lightning Layer -->
+  <canvas id="lightningCanvas" class="lightning-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Background Thunder Audio -->
+  <audio id="thunderAudio" src="./assets/thunder-ambient.mp3" loop preload="auto"></audio>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="./index.html" class="brand-link js-lang-href" aria-label="ELECTRICAL-SYSTEMS Home">
+        <img src="./assets/logo-v6.svg" alt="ELECTRICAL-SYSTEMS" class="brand-logo" width="280" height="52">
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="./index.html#about" class="js-lang-href" data-i18n="nav.about">نبذة عنا</a>
+        <a href="./services.html" class="js-lang-href" data-i18n="nav.services">الخدمات</a>
+        <a href="./gallery.html" id="navGalleryLink" data-i18n="nav.gallery">المعرض</a>
+        <a href="./index.html#team" class="js-lang-href" data-i18n="nav.credentials">الاعتمادات</a>
+        <a href="./apps.html" class="js-lang-href" style="color:#E85D1A;font-weight:700;" aria-current="page" data-i18n="nav.apps">التطبيقات وQR</a>
+        <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" data-i18n="nav.store">المتجر ↗</a>
+        <a href="./index.html#contact" class="js-lang-href" data-i18n="nav.contact">تواصل معنا</a>
+
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-pill is-active" data-lang="ar" aria-pressed="true">AR</button>
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="sound-toggle" id="soundToggleBtn" aria-pressed="true" title="Toggle subtle background thunder audio">
+          <span class="sound-dot" aria-hidden="true"></span>
+          <span class="sound-label">Thunder FX</span>
+        </button>
+        <button type="button" class="btn-orange js-open-booking" data-service="استشارة هندسية عامة (ساعة/مقايسة)">
+          <span data-i18n="nav.book">احجز معنا</span> <span class="sq-dot" aria-hidden="true"></span>
+        </button>
+      </nav>
+
+      <div class="mobile-actions">
+        <div class="lang-toggle lang-toggle--compact" role="group" aria-label="Language switch mobile">
+          <button type="button" class="lang-pill is-active" data-lang="ar" aria-pressed="true">AR</button>
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="sound-toggle sound-toggle--compact" id="soundToggleMobileBtn" aria-pressed="true" aria-label="Toggle subtle thunder audio">
+          <span class="sound-dot" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="./index.html" class="js-lang-href" data-i18n="nav.home">الرئيسية</a>
+      <a href="./services.html" class="js-lang-href" data-i18n="nav.services">الخدمات</a>
+      <a href="./gallery.html" id="drawerGalleryLink" data-i18n="drawer.gallery">صفحة المعرض الكاملة</a>
+      <a href="./apps.html" class="js-lang-href" data-i18n="nav.apps">التطبيقات وQR</a>
+      <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" data-i18n="drawer.store">متجر Beealy ↗</a>
+      <a href="./index.html#contact" class="js-lang-href" data-i18n="nav.contact">تواصل معنا</a>
+      <button type="button" class="btn-orange js-open-booking" data-service="استشارة هندسية عامة (ساعة/مقايسة)">
+        <span data-i18n="nav.book">احجز معنا</span> <span class="sq-dot" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="apps-section" id="apps">
+      <div class="section-header-bar motion-item" data-motion-dir="-1" data-motion-stagger="0" data-motion-hero="true">
+        <h1 class="section-title-sm" style="font-size:clamp(1.7rem,3.4vw,2.5rem);" data-i18n="apps.title">امسح كود QR للتحميل من أي مكان</h1>
+        <div class="catalog-top-actions">
+          <a href="./index.html" class="btn-white js-lang-href" data-i18n="nav.backHome">العودة للرئيسية ←</a>
+          <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" class="btn-orange">
+            <span data-i18n="cat.storeBtn">متجر Beealy</span> <span class="sq-dot" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="cloud-mesh-bar cloud-mesh-bar--qr-only motion-item" data-motion-dir="1" data-motion-stagger="0">
+        <div class="hub-qr-box">
+          <div class="qr-frame qr-frame--sm" data-qr-url="https://elect-sys.github.io/apps.html" aria-label="QR Code for All Apps Hub"></div>
+          <div class="hub-qr-meta">
+            <strong data-i18n="apps.masterQrTitle">كود QR المجمع</strong>
+            <span data-i18n="apps.masterQrDesc">امسح لفتح جميع البرامج والمتجر من أي جهاز</span>
+            <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/apps.html" data-qr-name="elect-sys-apps-hub-qr.svg" data-i18n="apps.saveQr">حفظ QR (SVG)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="apps-grid" id="cloudAppsGrid">
+        <!-- App 1: Electrical Systems (Android APK) -->
+        <article class="app-card motion-item" data-motion-dir="-1" data-motion-stagger="0">
+          <div class="app-card-head">
+            <img src="./assets/profile/es_logo.png" alt="Electrical Systems Android App" class="app-icon">
+            <div>
+              <span class="app-badge"><span class="orange-sq"></span> v1.0.0 · 24.6 MB · Android APK</span>
+              <h3 data-i18n="app1.title">Electrical Systems (أندرويد)</h3>
+              <p class="app-pkg">com.electricalsystems.ahmedmahran</p>
+            </div>
+          </div>
+          <p class="app-desc" data-i18n="app1.desc">تطبيق Electrical Systems للأندرويد — يتزامن تلقائياً مع كتالوج المنتجات الذكية (products.json) والخدمات والتسعير.</p>
+          <div class="app-qr-row">
+            <div class="qr-frame" data-qr-url="https://elect-sys.github.io/d/es-android.html" aria-label="QR Code for Electrical Systems Android"></div>
+            <div class="app-actions-col">
+              <a href="https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/Electrical-Systems-Android.apk" class="btn-orange btn-full" download>
+                <span data-i18n="app1.dl">تحميل Android APK</span> <span class="sq-dot" aria-hidden="true"></span>
+              </a>
+              <a href="./d/es-android.html" class="btn-white btn-full" style="text-align:center;" data-i18n="apps.directPage">صفحة التحميل المباشر ↗</a>
+              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/d/es-android.html" data-qr-name="electrical-systems-android-qr.svg" data-i18n="apps.dlQr">تنزيل صورة QR SVG</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- App 2: Electrical Systems (Windows 64-bit) -->
+        <article class="app-card motion-item" data-motion-dir="1" data-motion-stagger="1">
+          <div class="app-card-head">
+            <img src="./assets/profile/es_logo.png" alt="Electrical Systems Windows Setup" class="app-icon">
+            <div>
+              <span class="app-badge"><span class="orange-sq"></span> v1.0.0 · 106.3 MB · Windows 64-bit</span>
+              <h3 data-i18n="app2.title">Electrical Systems (ويندوز)</h3>
+              <p class="app-pkg">NSIS Setup · Desktop Electron</p>
+            </div>
+          </div>
+          <p class="app-desc" data-i18n="app2.desc">برنامج سطح المكتب لأجهزة Windows 64-bit — إدارة ومتابعة الخدمات والكتالوج الذكي ومتجر Beealy مع التحديث التلقائي عبر السحابة.</p>
+          <div class="app-qr-row">
+            <div class="qr-frame" data-qr-url="https://elect-sys.github.io/d/es-win.html" aria-label="QR Code for Electrical Systems Windows"></div>
+            <div class="app-actions-col">
+              <a href="https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/Electrical-Systems-Windows-Setup.exe" class="btn-orange btn-full" download>
+                <span data-i18n="app2.dl">تحميل Windows EXE</span> <span class="sq-dot" aria-hidden="true"></span>
+              </a>
+              <a href="./d/es-win.html" class="btn-white btn-full" style="text-align:center;" data-i18n="apps.directPage">صفحة التحميل المباشر ↗</a>
+              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/d/es-win.html" data-qr-name="electrical-systems-windows-qr.svg" data-i18n="apps.dlQr">تنزيل صورة QR SVG</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- App 3: Salatuk • Maqraa Noor Al-Quran -->
+        <article class="app-card motion-item" data-motion-dir="-1" data-motion-stagger="2">
+          <div class="app-card-head">
+            <img src="./assets/apps/salatuk-icon.png" alt="صلاتك مقرأة نور القرآن" class="app-icon">
+            <div>
+              <span class="app-badge"><span class="orange-sq"></span> v1.2.0 · 22.1 MB · Signed APK</span>
+              <h3 data-i18n="app3.title">صلاتك • مقرأة نور القرآن</h3>
+              <p class="app-pkg">com.maqraa.salatuk</p>
+            </div>
+          </div>
+          <p class="app-desc" data-i18n="app3.desc">مواقيت الصلاة والأذان، المصحف الشريف، الأذكار، اتجاه القبلة، والسبحة الإلكترونية — مقرأة نور القرآن لتحفيظ القرآن الكريم.</p>
+          <div class="app-qr-row">
+            <div class="qr-frame" data-qr-url="https://elect-sys.github.io/d/salatuk.html" aria-label="QR Code for Salatuk Noor Al-Quran"></div>
+            <div class="app-actions-col">
+              <a href="https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/salatuk-noor-alquran.apk" class="btn-orange btn-full" download>
+                <span data-i18n="app3.dl">تحميل البرنامج (APK)</span> <span class="sq-dot" aria-hidden="true"></span>
+              </a>
+              <a href="./d/salatuk.html" class="btn-white btn-full" style="text-align:center;" data-i18n="apps.directPage">صفحة التحميل المباشر ↗</a>
+              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/d/salatuk.html" data-qr-name="salatuk-noor-alquran-qr.svg" data-i18n="apps.dlQr">تنزيل صورة QR SVG</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Store Card: Beealy Online Storefront -->
+        <article class="app-card motion-item" data-motion-dir="1" data-motion-stagger="0">
+          <div class="app-card-head">
+            <img src="./assets/profile/es_logo.png" alt="متجر Electrical Systems" class="app-icon">
+            <div>
+              <span class="app-badge"><span class="orange-sq"></span> Beealy Storefront</span>
+              <h3 data-i18n="storeCard.title">متجر Electrical Systems</h3>
+              <p class="app-pkg">elect-sys.beealy.com/shop</p>
+            </div>
+          </div>
+          <p class="app-desc" data-i18n="storeCard.desc">تسوق أجهزة الأنظمة الذكية والكهربائية أونلاين عبر متجر Beealy، أو تصفّح الكتالوج المحلي المتزامن من أي هاتف (Android / iOS Web).</p>
+          <div class="app-qr-row">
+            <div class="qr-frame" data-qr-url="https://elect-sys.beealy.com/shop" aria-label="QR Code for Beealy Store"></div>
+            <div class="app-actions-col">
+              <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" class="btn-orange btn-full">
+                <span data-i18n="storeCard.visit">زيارة المتجر الآن</span> <span class="sq-dot" aria-hidden="true"></span>
+              </a>
+              <a href="./gallery.html" id="storeCardGalleryLink" class="btn-white btn-full" style="text-align:center;" data-i18n="storeCard.catalog">تصفح الكتالوج الكامل ↗</a>
+              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.beealy.com/shop" data-qr-name="beealy-store-qr.svg" data-i18n="apps.dlQr">تنزيل صورة QR SVG</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <img src="./assets/logo-v6.svg" alt="ELECTRICAL-SYSTEMS" class="brand-logo" width="240" height="45">
+      <div class="footer-links">
+        <a href="./index.html" class="js-lang-href" data-i18n="nav.home">الرئيسية</a>
+        <a href="./services.html" class="js-lang-href" data-i18n="nav.services">الخدمات</a>
+        <a href="./gallery.html" id="footerGalleryLink" data-i18n="footer.gallery">المعرض الذكي</a>
+        <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" data-i18n="footer.store">متجر Beealy</a>
+        <a href="https://wa.me/201080074617" target="_blank" rel="noopener" data-i18n="footer.waEg">واتساب · 00201080074617</a>
+        <a href="mailto:ahmed.mahran@electrical-systems.org" data-i18n="footer.mail">البريد الرسمي</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n-html="footer.copy">© <span id="yearSpan">2026</span> ELECTRICAL-SYSTEMS — مهندس أحمد غرابيل. جميع الحقوق محفوظة.</span>
+      <span class="footer-badge"><span class="orange-sq"></span> <span data-i18n="footer.regions">مصر · السعودية · الكويت</span></span>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle" data-i18n="modal.title">جدولة وحجز الخدمة</h3>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close">×</button>
+      </div>
+      <form id="bookingForm" class="es-form">
+        <label>
+          <span data-i18n="modal.selected">الخدمة المختارة</span>
+          <input type="text" id="bookingServiceInput" name="service" readonly>
+        </label>
+        <div class="form-row-2">
+          <label>
+            <span data-i18n="modal.date">التاريخ المفضل *</span>
+            <input type="date" name="date" required>
+          </label>
+          <label>
+            <span data-i18n="modal.time">الوقت المفضل *</span>
+            <select name="time" required>
+              <option value="09:00 AM">09:00 AM</option>
+              <option value="12:00 PM">12:00 PM</option>
+              <option value="03:00 PM">03:00 PM</option>
+              <option value="06:00 PM">06:00 PM</option>
+            </select>
+          </label>
+        </div>
+        <label>
+          <span data-i18n="modal.contact">رقم الهاتف أو البريد *</span>
+          <input type="text" name="contact" required placeholder="00201080074617 or name@email.com">
+        </label>
+        <button type="submit" class="btn-orange btn-full">
+          <span data-i18n="modal.confirm">تأكيد الحجز عبر واتساب</span> <span class="sq-dot" aria-hidden="true"></span>
+        </button>
+        <p class="form-status" id="bookingStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="./qr.js"></script>
+  <script src="./app.js"></script>
+  <script src="./pwa.js" defer></script>
+</body>
+</html>
