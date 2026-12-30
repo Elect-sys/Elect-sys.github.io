@@ -620,6 +620,26 @@ html[dir="ltr"] .cat-card-badge {
   display: block;
 }
 
+.team-media--cert {
+  background: #0e2d53;
+}
+
+.team-media--cert img {
+  object-fit: contain;
+  padding: 0.35rem;
+}
+
+.is-compact {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.is-compact .section-header-bar {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
 .media-tag {
   position: absolute;
   left: 0.85rem;
