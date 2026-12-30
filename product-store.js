@@ -19,8 +19,8 @@
       ], uses: ['المنازل والشقق', 'الفيلات والمباني متعددة الطوابق', 'المكاتب والمساحات التجارية', 'المداخل والسلالم والممرات']
     },
     en: {
-      title: 'Gallery | Electrical Systems', brand: 'Engineer Ahmed Ghrabiel · Smart Electrical Systems', services: 'Services', gallery: 'Gallery', contact: 'Contact', store: 'Store (coming soon)', storeCta: 'Electrical Systems store — opening soon', storeNote: 'The Beealy storefront is being prepared; this catalog remains available for browsing and inquiries.',
-      eyebrow: 'Electrical Systems team · Engineer Ahmed Ghrabiel · Egypt', lead: 'Smart electrical solutions for Egypt: KNX, DALI, BMS/DDC and app control, with product inquiries and quotations handled through the site team.',
+      title: 'Gallery | Electrical Systems', brand: 'Eng. Ahmed Gharabil · Smart Electrical Systems', services: 'Services', gallery: 'Gallery', contact: 'Contact', store: 'Store (coming soon)', storeCta: 'Electrical Systems store — opening soon', storeNote: 'The Beealy storefront is being prepared; this catalog remains available for browsing and inquiries.',
+      eyebrow: 'Electrical Systems team · Eng. Ahmed Gharabil · Egypt', lead: 'Smart electrical solutions for Egypt: KNX, DALI, BMS/DDC and app control, with product inquiries and quotations handled through the site team.',
       catalogEyebrow: 'Electrical Systems catalog', catalogTitle: 'Smart systems products', categoryLabel: 'Category', connectionLabel: 'Connection type', search: 'Search products or systems...', allCategories: 'All systems', allTypes: 'All connection types',
       category: { 'app-remote': 'App Remote Control', knx: 'KNX Systems', dali: 'DALI Lighting', 'curtain-shutter': 'Curtain & Shutter', 'bms-ddc': 'BMS / DDC Panels', 'cctv-security': 'CCTV & Security', 'networking-wifi': 'Networking & Wi-Fi', 'motion-sensors': 'Motion Sensors' },
       type: { wifi: 'Standalone Wi-Fi', knx: 'Wired KNX', dali: 'Wired DALI', wired: 'Wired / DDC', poe: 'PoE / Network', pir: 'PIR Sensor' },
@@ -88,7 +88,7 @@
   }
 
   function safeImage(path) {
-    if (typeof path !== 'string' || !/^assets\/products\/[a-z0-9-]+\.svg$/i.test(path)) throw new Error(`Invalid local product image: ${path}`);
+    if (typeof path !== 'string' || !/^assets\/products\/[a-z0-9-]+\.(svg|jpg|jpeg|png|webp)$/i.test(path)) throw new Error(`Invalid local product image: ${path}`);
     return path;
   }
 
@@ -206,7 +206,7 @@
     event.preventDefault();
     const product = allProducts.find(item => item.id === new URLSearchParams(location.search).get('id'));
     if (!product) return;
-    const message = `${t().quoteText(localize(product.name))}\n${event.target.querySelector('textarea').value.trim()}\nElectrical Systems — Engineer Ahmed Ghrabiel`;
+    const message = `${t().quoteText(localize(product.name))}\n${event.target.querySelector('textarea').value.trim()}\nElectrical Systems — Eng. Ahmed Gharabil`;
     window.open(`https://wa.me/201080074617?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
   });
   ui.projectButton.addEventListener('click', showProjectList);
