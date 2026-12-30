@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A0A0B" />
+  <meta name="description" content="معرض منتجات الأنظمة الذكية والكهربائية المتاحة في السوق المصري — ELECTRICAL-SYSTEMS." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>المعرض | ELECTRICAL-SYSTEMS</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./assets/profile/es_logo.png" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./gallery.css" />
+</head>
+<body class="gallery-body">
+  <!-- Animated Background Lightning & Thunder Audio -->
+  <canvas id="lightningCanvas" class="lightning-canvas" aria-hidden="true"></canvas>
+  <audio id="thunderAudio" src="./assets/thunder-ambient.mp3" loop preload="auto"></audio>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand-link" aria-label="ELECTRICAL-SYSTEMS Home">
+        <img src="./assets/logo-v6.svg" alt="ELECTRICAL-SYSTEMS" class="brand-logo" width="260" height="48">
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="./index.html#services" data-gallery-i18n="services">الخدمات</a>
+        <a href="./gallery.html" style="color:#E85D1A;font-weight:700;" aria-current="page" data-gallery-i18n="gallery">المعرض</a>
+        <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" data-store-link data-product-store-label>متجرنا</a>
+        <a href="./index.html#apps">التطبيقات &amp; QR</a>
+        <button type="button" class="sound-toggle" id="soundToggleBtn" aria-pressed="true" title="Toggle subtle background thunder audio">
+          <span class="sound-dot" aria-hidden="true"></span>
+          <span class="sound-label">Thunder FX</span>
+        </button>
+        <div style="display:flex;gap:4px;">
+          <button type="button" class="qr-dl-link" data-gallery-lang="ar" aria-pressed="true">AR</button>
+          <button type="button" class="qr-dl-link" data-gallery-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="https://wa.me/201080074617" target="_blank" rel="noopener noreferrer" class="btn-orange">
+          <span data-gallery-i18n="contact">تواصل معنا</span>
+          <span class="sq-dot" aria-hidden="true"></span>
+        </a>
+      </nav>
+
+      <div class="mobile-actions">
+        <button type="button" class="sound-toggle sound-toggle--compact" id="soundToggleMobileBtn" aria-pressed="true" aria-label="Toggle subtle thunder audio">
+          <span class="sound-dot" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="galleryMenuToggle" aria-expanded="false" aria-controls="galleryMobileDrawer" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="galleryMobileDrawer" aria-hidden="true">
+      <a href="./index.html#services" data-gallery-i18n="services">الخدمات</a>
+      <a href="./gallery.html" aria-current="page" data-gallery-i18n="gallery">المعرض</a>
+      <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" data-store-link data-product-store-label>متجرنا</a>
+      <a href="./index.html#apps">التطبيقات &amp; QR</a>
+      <a href="./index.html#contact" data-gallery-i18n="contact">التواصل</a>
+    </div>
+  </header>
+
+  <main class="gallery-main">
+    <section class="gallery-hero motion-item" data-motion-dir="-1" data-motion-stagger="0" data-motion-hero="true">
+      <div class="gallery-container">
+        <p class="gallery-eyebrow" data-gallery-i18n="eyebrow">Electrical Systems · Egypt</p>
+        <h1 data-gallery-i18n="title">المعرض</h1>
+        <p class="gallery-lead" data-gallery-i18n="lead">منتجات الأنظمة الذكية والكهربائية والأدوات المختارة للسوق المصري.</p>
+        <div class="gallery-store-actions">
+          <a class="gallery-store-button" href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" data-store-link data-product-store-label>تسوق من متجر Electrical Systems</a>
+          <p class="gallery-local-note" data-product-store-note>صفحة متجر Beealy قيد التجهيز؛ يظل هذا الكتالوج متاحًا للتصفح والاستفسار.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-container gallery-catalog" aria-labelledby="catalogHeading">
+      <div class="catalog-heading-row motion-item" data-motion-dir="1" data-motion-stagger="0">
+        <div>
+          <p class="gallery-eyebrow" id="catalogEyebrow">كتالوج محلي</p>
+          <h2 id="catalogHeading">منتجات الأنظمة الذكية</h2>
+        </div>
+        <button type="button" class="project-list-trigger" id="projectListButton">قائمة المشروع (0)</button>
+      </div>
+
+      <label class="search-box" for="productSearch">
+        <span aria-hidden="true">⌕</span>
+        <input id="productSearch" type="search" autocomplete="off" data-gallery-placeholder="search" placeholder="ابحث عن منتج أو نظام..." />
+      </label>
+
+      <h3 class="filter-heading" id="categoryFilterLabel">التصنيف</h3>
+      <div class="category-filters" id="categoryFilters" role="group" aria-label="Filter by product category"></div>
+      <h3 class="filter-heading" id="connectionFilterLabel">نوع الاتصال</h3>
+      <div class="category-filters connection-filters" id="connectionFilters" role="group" aria-label="Filter by connection type"></div>
+      <p class="catalog-status" id="catalogStatus" role="status" aria-live="polite"></p>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    </section>
+    <section class="product-detail-shell" id="productDetail" hidden aria-live="polite"></section>
+  </main>
+
+  <footer class="gallery-footer">
+    <div class="gallery-container">
+      <a href="./index.html" data-gallery-i18n="back">العودة إلى الرئيسية</a>
+      <span>© 2026 ELECTRICAL-SYSTEMS — مهندس أحمد مهران غرابيل · مصر</span>
+      <a href="mailto:ahmed.mahran@electrical-systems.org">ahmed.mahran@electrical-systems.org</a>
+    </div>
+  </footer>
+
+  <script src="./qr.js"></script>
+  <script src="./app.js"></script>
+  <script src="./product-store.js" defer></script>
+  <script src="./pwa.js" defer></script>
+</body>
+</html>
