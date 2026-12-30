@@ -2,6 +2,348 @@ document.addEventListener('DOMContentLoaded', () => {
   const yearSpan = document.getElementById('yearSpan');
   if (yearSpan) yearSpan.textContent = String(new Date().getFullYear());
 
+  const WHATSAPP_EG = '201080074617';
+
+  // =========================================================================
+  // 0. Bilingual (AR / EN) Engine (Default follows URL ?lang= or saved pref)
+  // =========================================================================
+  const I18N = {
+    ar: {
+      docTitle: 'ELECTRICAL-SYSTEMS | نُضيء عالمك — مهندس أحمد غرابيل',
+      'nav.about': 'نبذة عنا',
+      'nav.services': 'الخدمات',
+      'nav.products': 'المنتجات',
+      'nav.gallery': 'المعرض',
+      'nav.credentials': 'الاعتمادات',
+      'nav.apps': 'التطبيقات وQR',
+      'nav.store': 'المتجر ↗',
+      'nav.contact': 'تواصل معنا',
+      'nav.book': 'احجز الآن',
+      'drawer.catalog': 'كتالوج المنتجات الذكية',
+      'drawer.gallery': 'صفحة المعرض الكاملة',
+      'drawer.store': 'متجر Beealy ↗',
+      'drawer.archive': 'الأرشيف والسيرة الذاتية ↗',
+      'hero.badge': 'معتمد من وزارة الطاقة السعودية · MEAC-23-045',
+      'hero.h1': 'نُضيء<br>عالمك',
+      'hero.supervisor': 'بإشراف: <strong>مهندس أحمد غرابيل</strong> · مشرف كهرباء أول',
+      'hero.desc': 'هندسة كهربائية متكاملة، أتمتة المباني الذكية (KNX/DALI/BMS)، لوحات القوى والتحكم، كتالوج المنتجات الذكية، وتنفيذ دقيق في مصر والسعودية والكويت.',
+      'hero.ctaServices': 'احجز مهندس كهرباء <span class="arrow">←</span>',
+      'hero.ctaGallery': 'معرض المنتجات الذكية ↗',
+      'hero.ctaCv': 'السيرة الذاتية والشهادات ↗',
+      'about.kicker': 'دقة هندسية معتمدة',
+      'about.stat1': 'عاماً من الخبرة الميدانية في مصر والمملكة العربية السعودية والكويت',
+      'about.stat2': 'مشروعاً كبرى — بلايا الساحل الشمالي، العاصمة الإدارية R7، استاد جدة، ومقر وزارة الطاقة',
+      'about.stat3': 'معايير الجودة QA/QC واعتماد وزارة الطاقة السعودية (تقييم جيد جداً / مناسب)',
+      'services.kicker': 'الخدمات والتسعير بالجنيه المصري',
+      'services.title': 'تركيبات هندسية دقيقة (100 – 150 ج.م / ساعة)',
+      'srv1.title': 'أتمتة المنازل والمباني الذكية (KNX · DALI · BMS)',
+      'srv1.desc': 'تركيب وتوصيل وبرمجة مشغلات KNX على قضيب DIN، بوابات إضاءة DALI، لوحات اللمس الذكية، مشاهد التكييف والستائر، والربط مع BMS.',
+      'srv1.price': '150 ج.م / ساعة (150 EGP/hr)',
+      'srv1.meta': 'تتوفر مقايسات مشاريع كاملة',
+      'srv2.title': 'لوحات القوى والتحكم (MDB · SMDB · PLC · VFD)',
+      'srv2.desc': 'تجميع وتوصيل وتنظيم البارات النحاسية واختبار لوحات التوزيع الرئيسية والفرعية، خزائن التحكم الصناعية، محركات التردد VFD، وحلقات PLC (4-20 mA).',
+      'srv2.price': '150 ج.م / ساعة (150 EGP/hr)',
+      'srv2.meta': 'تنفيذ وإشراف لوحات متخصص',
+      'srv3.title': 'الإنارة المعمارية والتأسيس والتشطيبات',
+      'srv3.desc': 'تركيب دقيق لبروفايلات الليد الغاطسة، كشافات التراك المغناطيسي، وحدات الإضاءة المعمارية، التأسيس الكهربائي، والصيانة الدورية للفلل والمحلات.',
+      'srv3.price': '100 ج.م / ساعة (100 EGP/hr)',
+      'srv3.meta': 'تركيب وصيانة وتأسيس',
+      'srv4.title': 'أنظمة التأريض والحماية من الصواعق (Earthing & SPD)',
+      'srv4.desc': 'تجهيز بارات التأريض النحاسية، أوتاد ومرابط التأريض، الضفائر النحاسية، مانعات الصواعق، موانع الاندفاع المفاجئ SPD، وقياس مقاومة الأرضي.',
+      'srv4.price': '150 ج.م / ساعة (150 EGP/hr)',
+      'srv4.meta': 'مطابق لكود بحرة والمواصفات',
+      'srv5.title': 'شبكات المعلومات والتيار الخفيف (IT Networks & ELV)',
+      'srv5.desc': 'تمديد كابلات Cat6A والألياف البصرية، تنظيم راكات الشبكات وPatch Panels، سويتشات PoE، كاميرات المراقبة، التحكم بالدخول، وتكامل الأنظمة.',
+      'srv5.price': '150 ج.م / ساعة (150 EGP/hr)',
+      'srv5.meta': 'بنية شبكية وتيار خفيف',
+      'srv6.title': 'الفحص الهندسي واختبارات التشغيل (QA/QC & Testing)',
+      'srv6.desc': 'اختبارات مقاومة العزل (Megger) والاستمرارية والأحمال، مراجعة المخططات التنفيذية Shop Drawings، حصر الكميات BOQ، وإعداد ملفات التسليم للاستشاري.',
+      'srv6.price': '150 ج.م / ساعة (150 EGP/hr)',
+      'srv6.meta': 'فحص وتسليم استشاري',
+      'srv7.title': 'شواحن السيارات الكهربائية وإدارة الأحمال الذكية',
+      'srv7.desc': 'تركيب محطات شحن السيارات الكهربائية Level 2 مع موازنة الأحمال الذكية وحماية RCD/RCBO مخصصة للمنازل والجراجات التجارية.',
+      'srv7.price': '150 ج.م / ساعة (150 EGP/hr)',
+      'srv7.meta': 'شواحن منزلية وتجارية',
+      'btn.bookNow': 'احجز الآن',
+      'cat.kicker': 'كتالوج منتجات الأنظمة الذكية',
+      'cat.openGallery': 'عرض المعرض الكامل ←',
+      'cat.storeBtn': 'متجر Beealy',
+      'cat.searchPlaceholder': 'ابحث في المنتجات الذكية (KNX, DALI, Wi-Fi, BMS, CCTV)...',
+      'cat.all': 'الكل',
+      'cat.wifi': 'تحكم بالتطبيق / Wi-Fi',
+      'cat.curtain': 'ستائر وشتر',
+      'cat.cctv': 'كاميرات CCTV',
+      'cat.net': 'شبكات Wi-Fi',
+      'cat.pir': 'حساسات حركة',
+      'quotes.eyebrow': 'اعتمادات موثقة وإنجازات ميدانية',
+      'q1.cite': 'وزارة الطاقة السعودية والمجموعة الاستشارية (MEAC-23-045 · شركة وجا)',
+      'q1.text': '«اعتماد رسمي كمشرف كهرباء لمشروع تجهيز مبنى وزارة الطاقة بالظهران — التقييم العام: جيد جداً / مناسب.»',
+      'q2.cite': 'CRCC-SAMA / شركة المناعي — استاد جدة والقرى المحيطة',
+      'q2.text': '«إشراف دقيق على حزم الأعمال الكهربائية، المخططات التنفيذية، أنظمة التأريض، والالتزام بمعايير كابلات بحرة للحماية من الصواعق.»',
+      'q3.cite': 'أندمار / بيتكو / السلام — مشاريع كبرى (مصر · السعودية · الكويت)',
+      'q3.text': '«أكثر من 15 عاماً في تنفيذ مشروعات بلايا الساحل الشمالي، العاصمة الإدارية R7، هايد بارك التجمع الخامس، بالم هيلز أكتوبر، ومستشفى دمنهور.»',
+      'team.eyebrow': 'القيادة والاعتماد الرسمي والشهادات',
+      'team1.role': 'مشرف كهرباء أول · خبرة +15 سنة',
+      'team1.name': 'مهندس أحمد غرابيل',
+      'team1.tag': 'اعتماد وزارة الطاقة · 2023',
+      'team2.name': 'أنظمة ذكية معتمدة',
+      'team2.tag': 'تصميم KNX · دبلوم صناعي 2007',
+      'team3.role': 'مصر · السعودية · الكويت',
+      'team3.name': '+12 مشروعاً كبرى',
+      'team3.tag': 'عرض السيرة والأرشيف الكامل ↗',
+      'apps.kicker': 'المنظومة السحابية وتطبيقات الهاتف والكمبيوتر',
+      'apps.title': 'امسح كود QR للتحميل من أي مكان',
+      'apps.syncLabel': 'حالة الربط السحابي:',
+      'apps.nodesLabel': 'العقد المتصلة:',
+      'apps.storeLink': 'متجر Beealy ↗',
+      'apps.archiveLink': 'أرشيف البورتفوليو ↗',
+      'apps.masterQrTitle': 'كود QR المجمع',
+      'apps.masterQrDesc': 'امسح لفتح جميع البرامج والمتجر من أي جهاز',
+      'apps.saveQr': 'حفظ QR (SVG)',
+      'apps.directPage': 'صفحة التحميل المباشر ↗',
+      'apps.dlQr': 'تنزيل صورة QR SVG',
+      'app1.title': 'Electrical Systems (أندرويد)',
+      'app1.desc': 'تطبيق Electrical Systems للأندرويد — يتزامن تلقائياً مع كتالوج المنتجات الذكية (products.json) والخدمات والأسعار بالجنيه المصري.',
+      'app1.dl': 'تحميل Android APK',
+      'app2.title': 'Electrical Systems (ويندوز)',
+      'app2.desc': 'برنامج سطح المكتب لأجهزة Windows 64-bit — إدارة ومتابعة الخدمات والكتالوج الذكي ومتجر Beealy مع التحديث التلقائي عبر السحابة.',
+      'app2.dl': 'تحميل Windows EXE',
+      'app3.title': 'صلاتك • مقرأة نور القرآن',
+      'app3.desc': 'مواقيت الصلاة والأذان، المصحف الشريف، الأذكار، اتجاه القبلة، والسبحة الإلكترونية — مقرأة نور القرآن لتحفيظ القرآن الكريم.',
+      'app3.dl': 'تحميل البرنامج (APK)',
+      'storeCard.title': 'متجر Electrical Systems',
+      'storeCard.desc': 'تسوق أجهزة الأنظمة الذكية والكهربائية أونلاين عبر متجر Beealy، أو تصفّح الكتالوج المحلي المتزامن من أي هاتف (Android / iOS Web).',
+      'storeCard.visit': 'زيارة المتجر الآن',
+      'storeCard.catalog': 'تصفح الكتالوج الكامل ↗',
+      'contact.eg': 'مصر:',
+      'contact.ksa': 'السعودية:',
+      'contact.mail': 'البريد:',
+      'contact.title': 'أمّن<br>اتصالك',
+      'contact.sub': 'اطلب مقايسة أسعار (ج.م / ر.س) أو احجز إشرافاً هندسياً مباشراً في موقعك اليوم.',
+      'form.first': 'الاسم الأول *',
+      'form.firstPh': 'أحمد',
+      'form.last': 'اسم العائلة *',
+      'form.lastPh': 'غرابيل',
+      'form.email': 'البريد الإلكتروني أو الهاتف *',
+      'form.service': 'الخدمة المطلوبة',
+      'form.details': 'تفاصيل المشروع',
+      'form.detailsPh': 'صف موقع المشروع، نطاق اللوحات، أو تفاصيل المقايسة...',
+      'form.submit': 'إرسال عبر واتساب وتسجيل الطلب',
+      'footer.gallery': 'المعرض الذكي',
+      'footer.store': 'متجر Beealy',
+      'footer.waEg': 'واتساب (مصر)',
+      'footer.waKsa': 'واتساب (السعودية)',
+      'footer.mail': 'البريد الرسمي',
+      'footer.archive': 'الأرشيف والسيرة الذاتية',
+      'footer.copy': '© <span id="yearSpan">2026</span> ELECTRICAL-SYSTEMS — مهندس أحمد غرابيل. جميع الحقوق محفوظة.',
+      'footer.regions': 'مصر · السعودية · الكويت',
+      'modal.title': 'جدولة وحجز الخدمة',
+      'modal.selected': 'الخدمة المختارة',
+      'modal.date': 'التاريخ المفضل *',
+      'modal.time': 'الوقت المفضل *',
+      'modal.contact': 'رقم الهاتف أو البريد *',
+      'modal.confirm': 'تأكيد الحجز عبر واتساب'
+    },
+    en: {
+      docTitle: 'ELECTRICAL-SYSTEMS | Powering Your World — Eng. Ahmed Gharabil',
+      'nav.about': 'About',
+      'nav.services': 'Services',
+      'nav.products': 'Products',
+      'nav.gallery': 'Gallery',
+      'nav.credentials': 'Credentials',
+      'nav.apps': 'Apps & QR',
+      'nav.store': 'Store ↗',
+      'nav.contact': 'Contact',
+      'nav.book': 'Book Now',
+      'drawer.catalog': 'Smart Products Catalog',
+      'drawer.gallery': 'Full Gallery Page',
+      'drawer.store': 'Beealy Store ↗',
+      'drawer.archive': 'Full Archive & CV ↗',
+      'hero.badge': 'Saudi Ministry of Energy Approved · MEAC-23-045',
+      'hero.h1': 'Powering<br>Your World',
+      'hero.supervisor': 'Led by <strong>Eng. Ahmed Gharabil</strong> · Senior Electrical Supervisor',
+      'hero.desc': 'Expert electrical engineering, KNX/DALI/BMS smart automation, power & control panels, smart hardware catalog, and precision installations across Egypt, Saudi Arabia & Kuwait.',
+      'hero.ctaServices': 'Book an Electrician <span class="arrow">→</span>',
+      'hero.ctaGallery': 'Smart Products Gallery ↗',
+      'hero.ctaCv': 'Full CV & Certificates ↗',
+      'about.kicker': 'Engineered Precision',
+      'about.stat1': 'Years Field Experience across Egypt, Saudi Arabia & Kuwait',
+      'about.stat2': 'Major Mega-Projects — Playa North Coast, New Capital R7, Jeddah Stadium & Ministry HQ',
+      'about.stat3': 'QA/QC & Saudi Ministry of Energy Approved Supervision (Very Good / Suitable)',
+      'services.kicker': 'Services & EGP Rates',
+      'services.title': 'Precision Installations (100 – 150 EGP / hr)',
+      'srv1.title': 'KNX Smart Home & Building Automation (KNX · DALI · BMS)',
+      'srv1.desc': 'Installation, wiring, and commissioning of DIN-rail KNX actuators, DALI lighting gateways, smart touch keypads, HVAC/shading scenes, and BMS integration.',
+      'srv1.price': '150 EGP / hr (150 ج.م / ساعة)',
+      'srv1.meta': 'Turnkey BOQ Available',
+      'srv2.title': 'Power & Control Panels (MDB · SMDB · PLC · VFD)',
+      'srv2.desc': 'Assembly, termination, busbar dressing, and commissioning of MDB/SMDB power boards, industrial control cabinets, VFD drives, and 4–20 mA PLC loops.',
+      'srv2.price': '150 EGP / hr (150 ج.م / ساعة)',
+      'srv2.meta': 'Specialist Panel Execution',
+      'srv3.title': 'Architectural Lighting, First-Fix & Finishing',
+      'srv3.desc': 'Precision installation of recessed linear LED profiles, magnetic track spotlights, architectural luminaires, conduit rough-in, and scheduled villa/commercial maintenance.',
+      'srv3.price': '100 EGP / hr (100 ج.م / ساعة)',
+      'srv3.meta': 'Installation & Maintenance',
+      'srv4.title': 'Earthing & Lightning Protection Systems (Earthing & SPD)',
+      'srv4.desc': 'Copper earthing busbars, grounding rods and clamps, braided copper straps, air terminals, surge protection devices (SPD), and earth resistance verification.',
+      'srv4.price': '150 EGP / hr (150 ج.م / ساعة)',
+      'srv4.meta': 'Bahra & Code Compliant',
+      'srv5.title': 'IT Networks & ELV Structured Cabling',
+      'srv5.desc': 'Cat6A copper and fiber-optic cabling, network rack dressing, patch panel termination, PoE switches, CCTV, access control, and ELV integration.',
+      'srv5.price': '150 EGP / hr (150 ج.م / ساعة)',
+      'srv5.meta': 'Structured IT & ELV',
+      'srv6.title': 'Electrical Inspection, Testing & QA/QC Handover',
+      'srv6.desc': 'Insulation resistance (Megger), continuity and load testing, shop drawing verification, BOQ material take-offs, and consultant handover documentation.',
+      'srv6.price': '150 EGP / hr (150 ج.م / ساعة)',
+      'srv6.meta': 'QA/QC & Handover',
+      'srv7.title': 'EV Charger & Smart Load Management',
+      'srv7.desc': 'Dedicated Level 2 & smart load-balanced EV charging stations with dedicated RCD/RCBO protection for private residences and commercial garages.',
+      'srv7.price': '150 EGP / hr (150 ج.م / ساعة)',
+      'srv7.meta': 'Home & Commercial EV',
+      'btn.bookNow': 'Book Now',
+      'cat.kicker': 'Smart Systems Products Catalog',
+      'cat.openGallery': 'Open Full Gallery →',
+      'cat.storeBtn': 'Beealy Store',
+      'cat.searchPlaceholder': 'Search smart products (KNX, DALI, Wi-Fi, BMS, CCTV)...',
+      'cat.all': 'All',
+      'cat.wifi': 'App / Wi-Fi',
+      'cat.curtain': 'Curtain & Shutter',
+      'cat.cctv': 'CCTV Cameras',
+      'cat.net': 'Wi-Fi Networks',
+      'cat.pir': 'Motion Sensors',
+      'quotes.eyebrow': 'Verified Approvals & Project Highlights',
+      'q1.cite': 'Saudi Ministry of Energy & Consultancy Group (MEAC-23-045 · WAJA Co.)',
+      'q1.text': '“Approved Senior Electrical Supervisor for the Ministry of Energy HQ Fit-Out Project in Dhahran — Overall Rating: Very Good / Suitable.”',
+      'q2.cite': 'CRCC-SAMA / Al-Mannai Co. — Jeddah Stadium & Villages',
+      'q2.text': '“Precision supervision of electrical packages, shop drawings, earthing systems, and Bahra Cables lightning protection compliance.”',
+      'q3.cite': 'ANDMAR / PETCO / El Salam — Major Infrastructure (EG / KSA / KW)',
+      'q3.text': '“15+ years delivering Playa North Coast, New Capital R7, Hyde Park Fifth Settlement, Palm Hills 6th of October & Damanhour Hospital.”',
+      'team.eyebrow': 'Leadership, Official Approval & Credentials',
+      'team1.role': 'Senior Electrical Supervisor · 15+ Yrs',
+      'team1.name': 'Eng. Ahmed Gharabil',
+      'team1.tag': 'Ministry of Energy Approval · 2023',
+      'team2.name': 'Certified Automation',
+      'team2.tag': 'KNX System Design · Diploma 2007',
+      'team3.role': 'Egypt · Saudi Arabia · Kuwait',
+      'team3.name': '12+ Mega-Projects',
+      'team3.tag': 'View Full CV & Archive ↗',
+      'apps.kicker': 'Cloud Ecosystem & Mobile/Desktop Apps',
+      'apps.title': 'Scan QR to Download Anywhere',
+      'apps.syncLabel': 'Cloud Sync:',
+      'apps.nodesLabel': 'Linked Nodes:',
+      'apps.storeLink': 'Beealy Store ↗',
+      'apps.archiveLink': 'Portfolio Archive ↗',
+      'apps.masterQrTitle': 'Master Apps QR',
+      'apps.masterQrDesc': 'Scan to open all 3 apps & store from any device',
+      'apps.saveQr': 'Save QR (SVG)',
+      'apps.directPage': 'Direct QR Page ↗',
+      'apps.dlQr': 'Download QR SVG',
+      'app1.title': 'Electrical Systems (Android)',
+      'app1.desc': 'Electrical Systems Android app — syncs automatically with the Smart Products Catalog (products.json), services, and EGP rates.',
+      'app1.dl': 'Download Android APK',
+      'app2.title': 'Electrical Systems (Windows)',
+      'app2.desc': 'Windows 64-bit desktop suite — manage services, smart catalog, and Beealy storefront with automatic cloud synchronization.',
+      'app2.dl': 'Download Windows EXE',
+      'app3.title': 'Salatuk • Maqraa Noor Al-Quran',
+      'app3.desc': 'Prayer times & Adhan, full Quran, Athkar, Qibla compass, and digital Tasbih — Maqraa Noor Al-Quran Android release.',
+      'app3.dl': 'Download APK',
+      'storeCard.title': 'Electrical Systems Store',
+      'storeCard.desc': 'Shop smart automation & electrical hardware online via Beealy, or browse the synced local catalog from any phone (Android / iOS Web).',
+      'storeCard.visit': 'Visit Store Now',
+      'storeCard.catalog': 'Browse Full Catalog ↗',
+      'contact.eg': 'Egypt:',
+      'contact.ksa': 'KSA:',
+      'contact.mail': 'Mail:',
+      'contact.title': 'Secure Your<br>Connection',
+      'contact.sub': 'Request a BOQ quote (EGP / SAR) or schedule direct site supervision today.',
+      'form.first': 'First name *',
+      'form.firstPh': 'Ahmed',
+      'form.last': 'Last name *',
+      'form.lastPh': 'Gharabil',
+      'form.email': 'Email or Phone *',
+      'form.service': 'Service Needed',
+      'form.details': 'Project Details',
+      'form.detailsPh': 'Describe your site location, panel scope, or BOQ request...',
+      'form.submit': 'Send via WhatsApp & Log Request',
+      'footer.gallery': 'Smart Gallery',
+      'footer.store': 'Beealy Store',
+      'footer.waEg': 'WhatsApp (EG)',
+      'footer.waKsa': 'WhatsApp (KSA)',
+      'footer.mail': 'Official Mail',
+      'footer.archive': 'Full CV & Archive',
+      'footer.copy': '© <span id="yearSpan">2026</span> ELECTRICAL-SYSTEMS — Eng. Ahmed Gharabil. All rights reserved.',
+      'footer.regions': 'Egypt · Saudi Arabia · Kuwait',
+      'modal.title': 'Schedule Service',
+      'modal.selected': 'Selected Service',
+      'modal.date': 'Preferred Date *',
+      'modal.time': 'Preferred Time *',
+      'modal.contact': 'Your Phone or Email *',
+      'modal.confirm': 'Confirm Booking via WhatsApp'
+    }
+  };
+
+  function detectLang() {
+    const q = new URLSearchParams(window.location.search).get('lang');
+    if (q === 'ar' || q === 'en') return q;
+    const saved = localStorage.getItem('gallery-language');
+    if (saved === 'ar' || saved === 'en') return saved;
+    return 'ar';
+  }
+
+  let currentLang = detectLang();
+  let renderCatalogFn = () => {};
+
+  function applyLanguage(lang) {
+    currentLang = lang === 'en' ? 'en' : 'ar';
+    try {
+      localStorage.setItem('gallery-language', currentLang);
+      const u = new URL(window.location.href);
+      u.searchParams.set('lang', currentLang);
+      window.history.replaceState({}, '', u.toString());
+    } catch (_) {}
+
+    const dict = I18N[currentLang];
+    document.documentElement.lang = currentLang;
+    document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+    if (dict.docTitle) document.title = dict.docTitle;
+
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      const k = el.getAttribute('data-i18n');
+      if (dict[k] !== undefined) el.textContent = dict[k];
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+      const k = el.getAttribute('data-i18n-html');
+      if (dict[k] !== undefined) el.innerHTML = dict[k];
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+      const k = el.getAttribute('data-i18n-placeholder');
+      if (dict[k] !== undefined) el.setAttribute('placeholder', dict[k]);
+    });
+
+    const ys = document.getElementById('yearSpan');
+    if (ys) ys.textContent = String(new Date().getFullYear());
+
+    document.querySelectorAll('.lang-pill[data-lang]').forEach((btn) => {
+      const active = btn.getAttribute('data-lang') === currentLang;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+
+    // Keep gallery links synchronized with current language
+    ['navGalleryLink', 'drawerGalleryLink', 'heroGalleryLink', 'catGalleryLink', 'storeCardGalleryLink', 'footerGalleryLink'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.setAttribute('href', `./gallery.html?lang=${currentLang}`);
+    });
+
+    renderCatalogFn();
+  }
+
+  document.querySelectorAll('.lang-pill[data-lang]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      applyLanguage(btn.getAttribute('data-lang'));
+    });
+  });
+
   // =========================================================================
   // 1. Mobile Navigation Drawer
   // =========================================================================
@@ -30,7 +372,6 @@ document.addEventListener('DOMContentLoaded', () => {
   // =========================================================================
   // 2. Booking Modal & Direct WhatsApp Handoff
   // =========================================================================
-  const WHATSAPP_EG = '201080074617';
   const modal = document.getElementById('bookingModal');
   const closeModalBtn = document.getElementById('closeModalBtn');
   const serviceInput = document.getElementById('bookingServiceInput');
@@ -61,8 +402,12 @@ document.addEventListener('DOMContentLoaded', () => {
       const date = String(data.get('date') || '');
       const time = String(data.get('time') || '');
       const contact = String(data.get('contact') || '');
-      const msg = `Hello ELECTRICAL-SYSTEMS, I would like to book: ${svc} on ${date} at ${time}. Contact: ${contact}`;
-      bookingStatus.innerHTML = `Confirmed: ${svc} (${date} · ${time}). <a href="https://wa.me/${WHATSAPP_EG}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener" style="text-decoration:underline;">Open WhatsApp →</a>`;
+      const msg = currentLang === 'ar'
+        ? `مرحباً ELECTRICAL-SYSTEMS، أرغب في حجز: ${svc} بتاريخ ${date} الساعة ${time}. بيانات التواصل: ${contact}`
+        : `Hello ELECTRICAL-SYSTEMS, I would like to book: ${svc} on ${date} at ${time}. Contact: ${contact}`;
+      bookingStatus.innerHTML = currentLang === 'ar'
+        ? `تم تأكيد الطلب: ${svc} (${date} · ${time}). <a href="https://wa.me/${WHATSAPP_EG}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener" style="text-decoration:underline;">فتح واتساب ←</a>`
+        : `Confirmed: ${svc} (${date} · ${time}). <a href="https://wa.me/${WHATSAPP_EG}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener" style="text-decoration:underline;">Open WhatsApp →</a>`;
       window.open(`https://wa.me/${WHATSAPP_EG}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
       bookingForm.reset();
       if (serviceInput) serviceInput.value = svc;
@@ -81,7 +426,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const svc = String(data.get('service') || '');
       const details = String(data.get('details') || '');
       const msg = `ELECTRICAL-SYSTEMS Quote Request from ${firstName} ${lastName} (${email}) | Service: ${svc} | Details: ${details}`;
-      contactStatus.innerHTML = `Request ready for ${firstName}. <a href="https://wa.me/${WHATSAPP_EG}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener" style="text-decoration:underline;">Send directly on WhatsApp →</a>`;
+      contactStatus.innerHTML = currentLang === 'ar'
+        ? `تم تجهيز طلبك يا ${firstName}. <a href="https://wa.me/${WHATSAPP_EG}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener" style="text-decoration:underline;">إرسال عبر واتساب ←</a>`
+        : `Request ready for ${firstName}. <a href="https://wa.me/${WHATSAPP_EG}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener" style="text-decoration:underline;">Send directly on WhatsApp →</a>`;
       window.open(`https://wa.me/${WHATSAPP_EG}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
       contactForm.reset();
     });
@@ -113,9 +460,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (playPromise && typeof playPromise.then === 'function') {
       playPromise.then(() => {
         audioArmed = true;
-      }).catch(() => {
-        // Browsers require user interaction before unmuted audio plays
-      });
+      }).catch(() => {});
     }
   }
 
@@ -156,9 +501,7 @@ document.addEventListener('DOMContentLoaded', () => {
       filter.connect(gain);
       gain.connect(audioCtx.destination);
       src.start(now);
-    } catch (_) {
-      // Ignore audio context restriction errors
-    }
+    } catch (_) {}
   }
 
   function armAudioOnFirstGesture() {
@@ -166,12 +509,8 @@ document.addEventListener('DOMContentLoaded', () => {
     startAmbientAudio();
     try {
       const AudioContext = window.AudioContext || window.webkitAudioContext;
-      if (AudioContext && !audioCtx) {
-        audioCtx = new AudioContext();
-      }
-      if (audioCtx && audioCtx.state === 'suspended') {
-        audioCtx.resume();
-      }
+      if (AudioContext && !audioCtx) audioCtx = new AudioContext();
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
       audioArmed = true;
     } catch (_) {}
   }
@@ -198,7 +537,7 @@ document.addEventListener('DOMContentLoaded', () => {
   startAmbientAudio();
 
   // =========================================================================
-  // 4. Background Animated High-Voltage Lightning (from Elect-sys/Sys)
+  // 4. Background Animated High-Voltage Lightning
   // =========================================================================
   function initLightningCanvas() {
     const canvas = document.getElementById('lightningCanvas');
@@ -356,7 +695,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const vh = window.innerHeight || 800;
       const items = document.querySelectorAll('.motion-item');
 
-      // Subtle hero parallax depth
       if (heroPhoto) {
         const scrollRatio = clamp(window.scrollY / Math.max(vh, 1), 0, 1.2);
         heroPhoto.style.transform = `scale(${1.03 + scrollRatio * 0.07}) translateY(${scrollRatio * 24}px)`;
@@ -370,7 +708,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const noExit = el.hasAttribute('data-motion-no-exit');
         const staggerDelay = (stagger % 4) * 0.055;
 
-        // 1. Entering from bottom: slide in from the side and stack sequentially
         const enterStart = vh * (1.02 - staggerDelay);
         const enterEnd = vh * ((isHero ? 0.88 : 0.70) - staggerDelay);
         const enterRaw = isHero && window.scrollY < 40
@@ -378,7 +715,6 @@ document.addEventListener('DOMContentLoaded', () => {
           : clamp((enterStart - rect.top) / Math.max(enterStart - enterEnd, 1), 0, 1);
         const enter = easeOutCubic(enterRaw);
 
-        // 2. Scrolling further down: circular arc exit sweep (reverses smoothly on scroll up)
         let exit = 0;
         if (!noExit) {
           const exitStartY = isHero ? vh * 0.02 : vh * 0.14;
@@ -470,7 +806,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // =========================================================================
-  // 7. Home Smart Products Catalog (from الجديد/products.json)
+  // 7. Bilingual Smart Products Catalog (from products.json)
   // =========================================================================
   function initHomeCatalog() {
     const grid = document.getElementById('homeCatalogGrid');
@@ -487,40 +823,54 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function renderCatalog() {
+      if (!products.length) return;
+      const isAr = currentLang === 'ar';
       const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
       const filtered = products.filter((p) => {
         const catOk = activeCat === 'all' || p.category === activeCat;
         if (!catOk) return false;
         if (!q) return true;
-        const hay = `${p.name?.ar || ''} ${p.name?.en || ''} ${p.description?.ar || ''} ${p.system_type?.ar || ''} ${p.category || ''}`.toLowerCase();
+        const hay = `${p.name?.ar || ''} ${p.name?.en || ''} ${p.description?.ar || ''} ${p.description?.en || ''} ${p.system_type?.ar || ''} ${p.system_type?.en || ''} ${p.category || ''}`.toLowerCase();
         return hay.includes(q);
       });
 
       if (statusEl) {
-        statusEl.textContent = `عرض ${filtered.length} من أصل ${products.length} منتج ذكي بالكتالوج السحابي (الأسعار التقديرية بالجنيه المصري)`;
+        statusEl.textContent = isAr
+          ? `عرض ${filtered.length} من أصل ${products.length} منتج ذكي بالكتالوج السحابي (الأسعار التقديرية بالجنيه المصري)`
+          : `Showing ${filtered.length} of ${products.length} smart catalog products (Indicative EGP prices)`;
       }
 
       grid.innerHTML = filtered.map((p, idx) => {
         const dir = idx % 2 === 0 ? -1 : 1;
         const stagger = idx % 3;
-        const priceFormatted = new Intl.NumberFormat('ar-EG').format(p.price || 0);
-        const waMsg = encodeURIComponent(`استفسار عن ${p.name?.ar || p.id} من موقع Electrical Systems`);
+        const name = isAr ? (p.name?.ar || p.name?.en || '') : (p.name?.en || p.name?.ar || '');
+        const desc = isAr ? (p.description?.ar || p.description?.en || '') : (p.description?.en || p.description?.ar || '');
+        const badge = isAr ? (p.badge?.ar || '') : (p.badge?.en || '');
+        const sys = isAr ? (p.system_type?.ar || '') : (p.system_type?.en || '');
+        const priceFormatted = new Intl.NumberFormat(isAr ? 'ar-EG' : 'en-EG').format(p.price || 0);
+        const currency = isAr ? 'ج.م' : 'EGP';
+        const detailsLabel = isAr ? 'التفاصيل' : 'Details';
+        const quoteLabel = isAr ? 'طلب عرض سعر' : 'Quote';
+        const waMsg = encodeURIComponent(
+          isAr ? `استفسار عن ${name} من موقع Electrical Systems` : `Inquiry about ${name} from Electrical Systems`
+        );
+
         return `
           <article class="cat-card motion-item" data-motion-dir="${dir}" data-motion-stagger="${stagger}">
             <div>
               <div class="cat-card-media">
-                <img src="./${esc(p.image)}" alt="${esc(p.name?.ar || '')}" loading="lazy">
-                <span class="cat-card-badge">${esc(p.badge?.ar || '')}</span>
+                <img src="./${esc(p.image)}" alt="${esc(name)}" loading="lazy">
+                <span class="cat-card-badge">${esc(badge)}</span>
               </div>
-              <div class="cat-card-meta">${esc(p.system_type?.ar || '')}</div>
-              <h3>${esc(p.name?.ar || '')}</h3>
-              <p class="cat-card-desc">${esc(p.description?.ar || '')}</p>
+              <div class="cat-card-meta">${esc(sys)}</div>
+              <h3>${esc(name)}</h3>
+              <p class="cat-card-desc">${esc(desc)}</p>
             </div>
             <div class="cat-card-foot">
-              <span class="cat-card-price">${priceFormatted} ج.م</span>
+              <span class="cat-card-price">${priceFormatted} ${currency}</span>
               <div class="cat-card-actions">
-                <a href="./gallery.html?page=product&id=${encodeURIComponent(p.id)}" class="btn-white" style="padding:0.45rem 0.85rem;font-size:0.78rem;">التفاصيل</a>
-                <a href="https://wa.me/${WHATSAPP_EG}?text=${waMsg}" target="_blank" rel="noopener" class="btn-orange" style="padding:0.45rem 0.85rem;font-size:0.78rem;">طلب عرض سعر</a>
+                <a href="./gallery.html?page=product&id=${encodeURIComponent(p.id)}&lang=${currentLang}" class="btn-white" style="padding:0.45rem 0.85rem;font-size:0.78rem;">${detailsLabel}</a>
+                <a href="https://wa.me/${WHATSAPP_EG}?text=${waMsg}" target="_blank" rel="noopener" class="btn-orange" style="padding:0.45rem 0.85rem;font-size:0.78rem;">${quoteLabel}</a>
               </div>
             </div>
           </article>
@@ -529,6 +879,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       motionRefreshFn();
     }
+
+    renderCatalogFn = renderCatalog;
 
     if (filters) {
       filters.addEventListener('click', (e) => {
@@ -553,7 +905,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       })
       .catch(() => {
-        if (statusEl) statusEl.textContent = 'تعذر تحميل كتالوج المنتجات.';
+        if (statusEl) statusEl.textContent = currentLang === 'ar' ? 'تعذر تحميل كتالوج المنتجات.' : 'Failed to load smart catalog.';
       });
   }
 
@@ -561,4 +913,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initCinematicMotion();
   initCloudAndQR();
   initHomeCatalog();
+  applyLanguage(currentLang);
 });
