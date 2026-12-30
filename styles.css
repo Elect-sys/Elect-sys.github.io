@@ -817,6 +817,11 @@ html[dir="ltr"] .cat-card-badge {
   margin-bottom: 2rem;
 }
 
+.cloud-mesh-bar--qr-only {
+  justify-content: flex-start;
+  width: fit-content;
+}
+
 .cloud-mesh-info {
   display: flex;
   flex-direction: column;
