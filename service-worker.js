@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'electrical-platform-v5';
+const CACHE_NAME = 'electrical-platform-v6';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -14,17 +14,24 @@ const CORE_ASSETS = [
   './products.json',
   './manifest.json',
   './assets/logo-v6.svg',
+  './assets/logo-v6-transparent.png',
   './assets/favicon.svg',
   './assets/profile/es_logo.png',
-  './assets/products/app-relay.svg',
-  './assets/products/knx-actuator.svg',
-  './assets/products/dali-gateway.svg',
-  './assets/products/curtain-motor.svg',
-  './assets/products/bms-panel.svg',
-  './assets/products/cctv-camera.svg',
-  './assets/products/wifi-access-point.svg',
-  './assets/products/motion-sensor.svg',
-  './assets/products/dimmer-module.svg'
+  './assets/products/prod-wifi-relay.jpg',
+  './assets/products/prod-knx-actuator.jpg',
+  './assets/products/prod-dali-gateway.jpg',
+  './assets/products/prod-curtain-motor.jpg',
+  './assets/products/prod-bms-panel.jpg',
+  './assets/products/prod-cctv-camera.jpg',
+  './assets/products/prod-wifi-ap.jpg',
+  './assets/products/prod-pir-sensor.jpg',
+  './assets/products/prod-dali-dimmer.jpg',
+  './assets/products/prod-touch-switch.jpg',
+  './assets/products/prod-knx-keypad.jpg',
+  './assets/products/prod-shutter-ctrl.jpg',
+  './assets/products/prod-bms-temp.jpg',
+  './assets/products/prod-nvr-8ch.jpg',
+  './assets/products/prod-presence-detector.jpg'
 ];
 
 self.addEventListener('install', (event) => {
