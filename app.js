@@ -332,13 +332,11 @@ document.addEventListener('DOMContentLoaded', () => {
   // =========================================================================
   // 5. Cinematic Scroll Motion (Side-Stagger Stack In + Circular Arc Exit)
   // =========================================================================
+  let motionRefreshFn = () => {};
   function initCinematicMotion() {
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-    const items = Array.from(document.querySelectorAll('.motion-item'));
     const heroPhoto = document.querySelector('#heroStage .hero-photo');
-    if (!items.length) return;
-
     let ticking = false;
 
     function clamp(val, min, max) {
@@ -356,6 +354,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function updateMotion() {
       ticking = false;
       const vh = window.innerHeight || 800;
+      const items = document.querySelectorAll('.motion-item');
 
       // Subtle hero parallax depth
       if (heroPhoto) {
@@ -416,11 +415,150 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
+    motionRefreshFn = updateMotion;
+    window.refreshCinematicMotion = requestUpdate;
     window.addEventListener('scroll', requestUpdate, { passive: true });
     window.addEventListener('resize', requestUpdate, { passive: true });
     updateMotion();
   }
 
+  // =========================================================================
+  // 6. Cloud Ecosystem Sync & Scannable QR Code Renderer
+  // =========================================================================
+  function initCloudAndQR() {
+    if (window.ESQR) {
+      document.querySelectorAll('.qr-frame[data-qr-url]').forEach((box) => {
+        const url = box.getAttribute('data-qr-url');
+        if (!url) return;
+        try {
+          box.innerHTML = window.ESQR.toSvgString(url, { fg: '#0A0A0B', bg: '#FFFFFF', quiet: 2 });
+        } catch (err) {
+          box.textContent = 'QR';
+        }
+      });
+
+      document.querySelectorAll('.js-download-qr').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const url = btn.getAttribute('data-qr-url');
+          const fileName = btn.getAttribute('data-qr-name') || 'qr-code.svg';
+          if (!url) return;
+          const svg = window.ESQR.toSvgString(url, { fg: '#0A0A0B', bg: '#FFFFFF', quiet: 4 });
+          const blob = new Blob([svg], { type: 'image/svg+xml;charset=utf-8' });
+          const objUrl = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = objUrl;
+          a.download = fileName;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(objUrl), 2000);
+        });
+      });
+    }
+
+    const syncLabel = document.getElementById('cloudSyncStatus');
+    if (syncLabel && window.fetch) {
+      fetch('./cloud/apps-manifest.json', { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((manifest) => {
+          if (manifest && Array.isArray(manifest.apps)) {
+            syncLabel.textContent = `${manifest.ecosystemName} · ${manifest.apps.length} Apps Synced`;
+          }
+        })
+        .catch(() => {});
+    }
+  }
+
+  // =========================================================================
+  // 7. Home Smart Products Catalog (from الجديد/products.json)
+  // =========================================================================
+  function initHomeCatalog() {
+    const grid = document.getElementById('homeCatalogGrid');
+    const filters = document.getElementById('homeCatalogFilters');
+    const searchInput = document.getElementById('homeCatalogSearch');
+    const statusEl = document.getElementById('homeCatalogStatus');
+    if (!grid) return;
+
+    let products = [];
+    let activeCat = 'all';
+
+    function esc(str) {
+      return String(str ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function renderCatalog() {
+      const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+      const filtered = products.filter((p) => {
+        const catOk = activeCat === 'all' || p.category === activeCat;
+        if (!catOk) return false;
+        if (!q) return true;
+        const hay = `${p.name?.ar || ''} ${p.name?.en || ''} ${p.description?.ar || ''} ${p.system_type?.ar || ''} ${p.category || ''}`.toLowerCase();
+        return hay.includes(q);
+      });
+
+      if (statusEl) {
+        statusEl.textContent = `عرض ${filtered.length} من أصل ${products.length} منتج ذكي بالكتالوج السحابي (الأسعار التقديرية بالجنيه المصري)`;
+      }
+
+      grid.innerHTML = filtered.map((p, idx) => {
+        const dir = idx % 2 === 0 ? -1 : 1;
+        const stagger = idx % 3;
+        const priceFormatted = new Intl.NumberFormat('ar-EG').format(p.price || 0);
+        const waMsg = encodeURIComponent(`استفسار عن ${p.name?.ar || p.id} من موقع Electrical Systems`);
+        return `
+          <article class="cat-card motion-item" data-motion-dir="${dir}" data-motion-stagger="${stagger}">
+            <div>
+              <div class="cat-card-media">
+                <img src="./${esc(p.image)}" alt="${esc(p.name?.ar || '')}" loading="lazy">
+                <span class="cat-card-badge">${esc(p.badge?.ar || '')}</span>
+              </div>
+              <div class="cat-card-meta">${esc(p.system_type?.ar || '')}</div>
+              <h3>${esc(p.name?.ar || '')}</h3>
+              <p class="cat-card-desc">${esc(p.description?.ar || '')}</p>
+            </div>
+            <div class="cat-card-foot">
+              <span class="cat-card-price">${priceFormatted} ج.م</span>
+              <div class="cat-card-actions">
+                <a href="./gallery.html?page=product&id=${encodeURIComponent(p.id)}" class="btn-white" style="padding:0.45rem 0.85rem;font-size:0.78rem;">التفاصيل</a>
+                <a href="https://wa.me/${WHATSAPP_EG}?text=${waMsg}" target="_blank" rel="noopener" class="btn-orange" style="padding:0.45rem 0.85rem;font-size:0.78rem;">طلب عرض سعر</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      motionRefreshFn();
+    }
+
+    if (filters) {
+      filters.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-cat]');
+        if (!btn) return;
+        activeCat = btn.getAttribute('data-cat') || 'all';
+        filters.querySelectorAll('[data-cat]').forEach((b) => b.classList.toggle('is-active', b === btn));
+        renderCatalog();
+      });
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener('input', renderCatalog);
+    }
+
+    fetch('./products.json', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : []))
+      .then((list) => {
+        if (Array.isArray(list)) {
+          products = list;
+          renderCatalog();
+        }
+      })
+      .catch(() => {
+        if (statusEl) statusEl.textContent = 'تعذر تحميل كتالوج المنتجات.';
+      });
+  }
+
   initLightningCanvas();
   initCinematicMotion();
+  initCloudAndQR();
+  initHomeCatalog();
 });
