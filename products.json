@@ -1,324 +1,1502 @@
 [
-  {
-    "id": "wifi-app-relay-2ch",
-    "name": { "ar": "وحدة تحكم Wi-Fi ثنائية القناة", "en": "2-Channel Wi-Fi App Relay" },
-    "category": "app-remote",
-    "connection": "wifi",
-    "system_type": { "ar": "Wi-Fi مستقل — لا يحتاج Hub", "en": "Standalone Wi-Fi — No Hub Required" },
-    "price": 1850,
-    "price_is_estimate": true,
-    "badge": { "ar": "تحكم عبر التطبيق · يعمل دايركت", "en": "App Remote Control · Works Standalone" },
-    "image": "assets/products/app-relay.svg",
-    "description": { "ar": "وحدة ريليه ذكية للتحكم عن بُعد في دائرتين، مناسبة لتحديث دوائر الإنارة أو الأحمال المتوافقة مع إتاحة التحكم من الهاتف عبر شبكة Wi-Fi.", "en": "A smart two-channel relay for remote switching of compatible lighting or loads, with phone control over Wi-Fi." },
-    "app_compatibility": { "ar": "تحكم عبر التطبيق عند الاتصال بشبكة Wi-Fi والإنترنت حسب التطبيق والموديل. تحقق من توافق الحمل ومتطلبات الشبكة قبل التركيب.", "en": "App control is available over Wi-Fi and internet, subject to the selected app and model. Verify load and network requirements before installation." },
-    "features": { "ar": ["قناتان للتحكم المستقل", "تحكم محلي وعن بُعد حسب إعداد الشبكة", "مناسب لإعادة تأهيل بعض الدوائر القائمة"], "en": ["Two independently controlled channels", "Local and remote control subject to network setup", "Suitable for selected retrofit circuits"] },
-    "specifications": {
-      "channels": { "label": { "ar": "عدد القنوات", "en": "Channels" }, "value": { "ar": "2 قناة", "en": "2 channels" } },
-      "connection": { "label": { "ar": "الاتصال", "en": "Connectivity" }, "value": { "ar": "Wi-Fi 2.4 GHz (تحقق من إصدار المنتج)", "en": "2.4 GHz Wi-Fi (verify product revision)" } },
-      "installation": { "label": { "ar": "التركيب", "en": "Installation" }, "value": { "ar": "داخل علبة مناسبة وبواسطة فني مؤهل", "en": "In a suitable enclosure by a qualified installer" } },
-      "price": { "label": { "ar": "السعر", "en": "Price" }, "value": { "ar": "تقديري بالجنيه المصري، يتغير حسب الموديل", "en": "Indicative EGP estimate; varies by model" } }
+    {
+        "id":  "wifi-app-relay-2ch",
+        "name":  {
+                     "ar":  "وحدة تحكم Wi-Fi ثنائية القناة",
+                     "en":  "2-Channel Wi-Fi App Relay"
+                 },
+        "category":  "app-remote",
+        "connection":  "wifi",
+        "system_type":  {
+                            "ar":  "Wi-Fi مستقل — لا يحتاج Hub",
+                            "en":  "Standalone Wi-Fi — No Hub Required"
+                        },
+        "price":  1850,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "تحكم عبر التطبيق · يعمل دايركت",
+                      "en":  "App Remote Control · Works Standalone"
+                  },
+        "image":  "assets/products/prod-wifi-relay.jpg",
+        "description":  {
+                            "ar":  "وحدة ريليه ذكية للتحكم عن بُعد في دائرتين، مناسبة لتحديث دوائر الإنارة أو الأحمال المتوافقة مع إتاحة التحكم من الهاتف عبر شبكة Wi-Fi.",
+                            "en":  "A smart two-channel relay for remote switching of compatible lighting or loads, with phone control over Wi-Fi."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "تحكم عبر التطبيق عند الاتصال بشبكة Wi-Fi والإنترنت حسب التطبيق والموديل. تحقق من توافق الحمل ومتطلبات الشبكة قبل التركيب.",
+                                  "en":  "App control is available over Wi-Fi and internet, subject to the selected app and model. Verify load and network requirements before installation."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "قناتان للتحكم المستقل",
+                                    "تحكم محلي وعن بُعد حسب إعداد الشبكة",
+                                    "مناسب لإعادة تأهيل بعض الدوائر القائمة"
+                                ],
+                         "en":  [
+                                    "Two independently controlled channels",
+                                    "Local and remote control subject to network setup",
+                                    "Suitable for selected retrofit circuits"
+                                ]
+                     },
+        "specifications":  {
+                               "channels":  {
+                                                "label":  {
+                                                              "ar":  "عدد القنوات",
+                                                              "en":  "Channels"
+                                                          },
+                                                "value":  {
+                                                              "ar":  "2 قناة",
+                                                              "en":  "2 channels"
+                                                          }
+                                            },
+                               "connection":  {
+                                                  "label":  {
+                                                                "ar":  "الاتصال",
+                                                                "en":  "Connectivity"
+                                                            },
+                                                  "value":  {
+                                                                "ar":  "Wi-Fi 2.4 GHz (تحقق من إصدار المنتج)",
+                                                                "en":  "2.4 GHz Wi-Fi (verify product revision)"
+                                                            }
+                                              },
+                               "installation":  {
+                                                    "label":  {
+                                                                  "ar":  "التركيب",
+                                                                  "en":  "Installation"
+                                                              },
+                                                    "value":  {
+                                                                  "ar":  "داخل علبة مناسبة وبواسطة فني مؤهل",
+                                                                  "en":  "In a suitable enclosure by a qualified installer"
+                                                              }
+                                                },
+                               "price":  {
+                                             "label":  {
+                                                           "ar":  "السعر",
+                                                           "en":  "Price"
+                                                       },
+                                             "value":  {
+                                                           "ar":  "تقديري بالجنيه المصري، يتغير حسب الموديل",
+                                                           "en":  "Indicative EGP estimate; varies by model"
+                                                       }
+                                         }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "إنارة الشقق والمنازل",
+                                     "دوائر إنارة الفيلات",
+                                     "مكاتب صغيرة",
+                                     "تحديث بعض الدوائر القائمة"
+                                 ],
+                          "en":  [
+                                     "Apartment and home lighting",
+                                     "Villa lighting circuits",
+                                     "Small offices",
+                                     "Selected existing circuit upgrades"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["إنارة الشقق والمنازل", "دوائر إنارة الفيلات", "مكاتب صغيرة", "تحديث بعض الدوائر القائمة"], "en": ["Apartment and home lighting", "Villa lighting circuits", "Small offices", "Selected existing circuit upgrades"] },
-    "actions": { "quote": true, "add_to_project": true },
-    "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "knx-switch-actuator-8ch",
-    "name": { "ar": "مشغل مفاتيح KNX ثماني القنوات", "en": "8-Channel KNX Switch Actuator" },
-    "category": "knx",
-    "connection": "knx",
-    "system_type": { "ar": "KNX سلكي — ناقل بيانات مخصص", "en": "Wired KNX — Dedicated Bus" },
-    "price": 14800,
-    "price_is_estimate": true,
-    "badge": { "ar": "تحكم مركزي قابل للبرمجة", "en": "Programmable Central Control" },
-    "image": "assets/products/knx-actuator.svg",
-    "description": { "ar": "مشغل KNX للتحكم في دوائر إنارة أو أحمال متعددة ضمن مشروع أتمتة متكامل، مع قابلية الدمج مع لوحات المفاتيح والمشاهد حسب تصميم وبرمجة النظام.", "en": "A KNX actuator for controlling multiple lighting or load circuits in a building automation project, integrated with keypads and scenes according to system design." },
-    "app_compatibility": { "ar": "التحكم من التطبيق متاح عبر واجهة KNX/IP أو خادم/بوابة متوافقة تُضاف للنظام؛ الوحدة وحدها ليست جهاز Wi-Fi مستقلًا.", "en": "App control requires a compatible KNX/IP interface, server, or gateway; the actuator itself is not a standalone Wi-Fi device." },
-    "features": { "ar": ["تكامل مع ناقل KNX", "تحكم متعدد القنوات", "يدعم برمجة المشاهد والمنطق حسب المنظومة"], "en": ["KNX bus integration", "Multi-channel switching", "Scene and logic programming subject to system configuration"] },
-    "specifications": {
-      "channels": { "label": { "ar": "القنوات", "en": "Channels" }, "value": { "ar": "8 مخارج تبديل (حسب الموديل)", "en": "8 switching outputs (model-dependent)" } },
-      "bus": { "label": { "ar": "ناقل النظام", "en": "System bus" }, "value": { "ar": "KNX TP", "en": "KNX TP" } },
-      "app": { "label": { "ar": "التحكم بالتطبيق", "en": "App control" }, "value": { "ar": "عبر واجهة أو خادم KNX متوافق", "en": "Through a compatible KNX interface or server" } },
-      "installation": { "label": { "ar": "التركيب", "en": "Installation" }, "value": { "ar": "لوحة DIN بواسطة فني KNX مؤهل", "en": "DIN-rail panel by a qualified KNX installer" } }
+    {
+        "id":  "knx-switch-actuator-8ch",
+        "name":  {
+                     "ar":  "مشغل مفاتيح KNX ثماني القنوات",
+                     "en":  "8-Channel KNX Switch Actuator"
+                 },
+        "category":  "knx",
+        "connection":  "knx",
+        "system_type":  {
+                            "ar":  "KNX سلكي — ناقل بيانات مخصص",
+                            "en":  "Wired KNX — Dedicated Bus"
+                        },
+        "price":  14800,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "تحكم مركزي قابل للبرمجة",
+                      "en":  "Programmable Central Control"
+                  },
+        "image":  "assets/products/prod-knx-actuator.jpg",
+        "description":  {
+                            "ar":  "مشغل KNX للتحكم في دوائر إنارة أو أحمال متعددة ضمن مشروع أتمتة متكامل، مع قابلية الدمج مع لوحات المفاتيح والمشاهد حسب تصميم وبرمجة النظام.",
+                            "en":  "A KNX actuator for controlling multiple lighting or load circuits in a building automation project, integrated with keypads and scenes according to system design."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "التحكم من التطبيق متاح عبر واجهة KNX/IP أو خادم/بوابة متوافقة تُضاف للنظام؛ الوحدة وحدها ليست جهاز Wi-Fi مستقلًا.",
+                                  "en":  "App control requires a compatible KNX/IP interface, server, or gateway; the actuator itself is not a standalone Wi-Fi device."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "تكامل مع ناقل KNX",
+                                    "تحكم متعدد القنوات",
+                                    "يدعم برمجة المشاهد والمنطق حسب المنظومة"
+                                ],
+                         "en":  [
+                                    "KNX bus integration",
+                                    "Multi-channel switching",
+                                    "Scene and logic programming subject to system configuration"
+                                ]
+                     },
+        "specifications":  {
+                               "channels":  {
+                                                "label":  {
+                                                              "ar":  "القنوات",
+                                                              "en":  "Channels"
+                                                          },
+                                                "value":  {
+                                                              "ar":  "8 مخارج تبديل (حسب الموديل)",
+                                                              "en":  "8 switching outputs (model-dependent)"
+                                                          }
+                                            },
+                               "bus":  {
+                                           "label":  {
+                                                         "ar":  "ناقل النظام",
+                                                         "en":  "System bus"
+                                                     },
+                                           "value":  {
+                                                         "ar":  "KNX TP",
+                                                         "en":  "KNX TP"
+                                                     }
+                                       },
+                               "app":  {
+                                           "label":  {
+                                                         "ar":  "التحكم بالتطبيق",
+                                                         "en":  "App control"
+                                                     },
+                                           "value":  {
+                                                         "ar":  "عبر واجهة أو خادم KNX متوافق",
+                                                         "en":  "Through a compatible KNX interface or server"
+                                                     }
+                                       },
+                               "installation":  {
+                                                    "label":  {
+                                                                  "ar":  "التركيب",
+                                                                  "en":  "Installation"
+                                                              },
+                                                    "value":  {
+                                                                  "ar":  "لوحة DIN بواسطة فني KNX مؤهل",
+                                                                  "en":  "DIN-rail panel by a qualified KNX installer"
+                                                              }
+                                                }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "إنارة الفيلات",
+                                     "المباني السكنية متعددة المناطق",
+                                     "المكاتب وغرف الاجتماعات",
+                                     "المشاريع التي تتطلب مشاهد تحكم"
+                                 ],
+                          "en":  [
+                                     "Villa lighting",
+                                     "Multi-zone residential buildings",
+                                     "Offices and meeting rooms",
+                                     "Projects requiring control scenes"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["إنارة الفيلات", "المباني السكنية متعددة المناطق", "المكاتب وغرف الاجتماعات", "المشاريع التي تتطلب مشاهد تحكم"], "en": ["Villa lighting", "Multi-zone residential buildings", "Offices and meeting rooms", "Projects requiring control scenes"] },
-    "actions": { "quote": true, "add_to_project": true },
-    "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "dali-broadcast-gateway",
-    "name": { "ar": "بوابة تحكم وإنارة DALI", "en": "DALI Lighting Control Gateway" },
-    "category": "dali",
-    "connection": "dali",
-    "system_type": { "ar": "DALI سلكي — ناقل تحكم للإنارة", "en": "Wired DALI — Lighting Control Bus" },
-    "price": 11200,
-    "price_is_estimate": true,
-    "badge": { "ar": "تحكم وتعتيم الإنارة", "en": "Lighting Control & Dimming" },
-    "image": "assets/products/dali-gateway.svg",
-    "description": { "ar": "حل تحكم للإنارة المتوافقة مع DALI لإدارة وحدات التشغيل والتعتيم ومجموعات الإضاءة، ويُحدد أسلوب التشغيل والربط حسب تصميم المشروع ومكونات النظام.", "en": "A DALI lighting-control solution for compatible drivers, dimming, and lighting groups; operation and integration depend on the project design and system components." },
-    "app_compatibility": { "ar": "يتطلب واجهة أو بوابة متوافقة إذا كان التحكم عبر التطبيق مطلوبًا؛ يجب التحقق من توافق وحدات التشغيل والإنارة قبل الاختيار.", "en": "A compatible interface or gateway is required for app control. Check driver and luminaire compatibility before selection." },
-    "features": { "ar": ["إدارة مجموعات الإنارة", "إمكانية التعتيم مع الأجهزة المتوافقة", "قابل للربط مع أنظمة تحكم أوسع حسب التصميم"], "en": ["Lighting group management", "Dimming with compatible devices", "Can integrate with wider control systems subject to design"] },
-    "specifications": {
-      "protocol": { "label": { "ar": "البروتوكول", "en": "Protocol" }, "value": { "ar": "DALI / DALI-2 حسب الموديل", "en": "DALI / DALI-2 depending on model" } },
-      "bus": { "label": { "ar": "التوصيل", "en": "Wiring" }, "value": { "ar": "ناقل DALI سلكي", "en": "Wired DALI bus" } },
-      "control": { "label": { "ar": "وظائف التحكم", "en": "Control functions" }, "value": { "ar": "مجموعات ومشاهد وتعتيم حسب التوافق", "en": "Groups, scenes, and dimming subject to compatibility" } },
-      "integration": { "label": { "ar": "ربط التطبيق", "en": "App integration" }, "value": { "ar": "يتطلب واجهة إضافية متوافقة", "en": "Requires an additional compatible interface" } }
+    {
+        "id":  "dali-broadcast-gateway",
+        "name":  {
+                     "ar":  "بوابة تحكم وإنارة DALI",
+                     "en":  "DALI Lighting Control Gateway"
+                 },
+        "category":  "dali",
+        "connection":  "dali",
+        "system_type":  {
+                            "ar":  "DALI سلكي — ناقل تحكم للإنارة",
+                            "en":  "Wired DALI — Lighting Control Bus"
+                        },
+        "price":  11200,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "تحكم وتعتيم الإنارة",
+                      "en":  "Lighting Control \u0026 Dimming"
+                  },
+        "image":  "assets/products/prod-dali-gateway.jpg",
+        "description":  {
+                            "ar":  "حل تحكم للإنارة المتوافقة مع DALI لإدارة وحدات التشغيل والتعتيم ومجموعات الإضاءة، ويُحدد أسلوب التشغيل والربط حسب تصميم المشروع ومكونات النظام.",
+                            "en":  "A DALI lighting-control solution for compatible drivers, dimming, and lighting groups; operation and integration depend on the project design and system components."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "يتطلب واجهة أو بوابة متوافقة إذا كان التحكم عبر التطبيق مطلوبًا؛ يجب التحقق من توافق وحدات التشغيل والإنارة قبل الاختيار.",
+                                  "en":  "A compatible interface or gateway is required for app control. Check driver and luminaire compatibility before selection."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "إدارة مجموعات الإنارة",
+                                    "إمكانية التعتيم مع الأجهزة المتوافقة",
+                                    "قابل للربط مع أنظمة تحكم أوسع حسب التصميم"
+                                ],
+                         "en":  [
+                                    "Lighting group management",
+                                    "Dimming with compatible devices",
+                                    "Can integrate with wider control systems subject to design"
+                                ]
+                     },
+        "specifications":  {
+                               "protocol":  {
+                                                "label":  {
+                                                              "ar":  "البروتوكول",
+                                                              "en":  "Protocol"
+                                                          },
+                                                "value":  {
+                                                              "ar":  "DALI / DALI-2 حسب الموديل",
+                                                              "en":  "DALI / DALI-2 depending on model"
+                                                          }
+                                            },
+                               "bus":  {
+                                           "label":  {
+                                                         "ar":  "التوصيل",
+                                                         "en":  "Wiring"
+                                                     },
+                                           "value":  {
+                                                         "ar":  "ناقل DALI سلكي",
+                                                         "en":  "Wired DALI bus"
+                                                     }
+                                       },
+                               "control":  {
+                                               "label":  {
+                                                             "ar":  "وظائف التحكم",
+                                                             "en":  "Control functions"
+                                                         },
+                                               "value":  {
+                                                             "ar":  "مجموعات ومشاهد وتعتيم حسب التوافق",
+                                                             "en":  "Groups, scenes, and dimming subject to compatibility"
+                                                         }
+                                           },
+                               "integration":  {
+                                                   "label":  {
+                                                                 "ar":  "ربط التطبيق",
+                                                                 "en":  "App integration"
+                                                             },
+                                                   "value":  {
+                                                                 "ar":  "يتطلب واجهة إضافية متوافقة",
+                                                                 "en":  "Requires an additional compatible interface"
+                                                             }
+                                               }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "إنارة الفيلات والمنازل",
+                                     "المكاتب وقاعات الاجتماعات",
+                                     "الممرات ومناطق الاستقبال",
+                                     "مشاريع الإنارة القابلة للتعتيم"
+                                 ],
+                          "en":  [
+                                     "Villa and home lighting",
+                                     "Offices and meeting rooms",
+                                     "Corridors and reception areas",
+                                     "Dimmable lighting projects"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["إنارة الفيلات والمنازل", "المكاتب وقاعات الاجتماعات", "الممرات ومناطق الاستقبال", "مشاريع الإنارة القابلة للتعتيم"], "en": ["Villa and home lighting", "Offices and meeting rooms", "Corridors and reception areas", "Dimmable lighting projects"] },
-    "actions": { "quote": true, "add_to_project": true },
-    "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "smart-curtain-motor-kit",
-    "name": { "ar": "محرك ستائر ذكي مع وحدة تحكم", "en": "Smart Curtain Motor & Control Kit" },
-    "category": "curtain-shutter",
-    "connection": "wifi",
-    "system_type": { "ar": "Wi-Fi / تكامل KNX اختياري حسب الوحدة", "en": "Wi-Fi / Optional KNX integration by controller" },
-    "price": 9600,
-    "price_is_estimate": true,
-    "badge": { "ar": "ستائر وتحكم بالتطبيق", "en": "App-Controlled Curtains" },
-    "image": "assets/products/curtain-motor.svg",
-    "description": { "ar": "مجموعة محرك ستائر للتحكم في الفتح والإغلاق، مع إمكانات الجدولة أو التحكم بالتطبيق وفق وحدة التحكم والموديل المختار.", "en": "A curtain motor kit for opening and closing, with scheduling or app control depending on the selected controller and model." },
-    "app_compatibility": { "ar": "قد يتطلب تطبيقًا أو بوابة خاصة بالموديل. لا يُفترض التوافق مع KNX أو Wi-Fi مباشرة قبل مراجعة بيانات وحدة التحكم.", "en": "May require a model-specific app or gateway. KNX or direct Wi-Fi compatibility must be confirmed from the controller specifications." },
-    "features": { "ar": ["تحكم آلي في حركة الستارة", "إمكانية الجدولة حسب وحدة التحكم", "تكامل اختياري مع نظام المبنى عند التوافق"], "en": ["Automated curtain movement", "Scheduling subject to controller", "Optional building-system integration when compatible"] },
-    "specifications": {
-      "application": { "label": { "ar": "الاستخدام", "en": "Application" }, "value": { "ar": "ستائر داخلية متوافقة", "en": "Compatible indoor curtains" } },
-      "control": { "label": { "ar": "التحكم", "en": "Control" }, "value": { "ar": "وحدة/تطبيق حسب الموديل", "en": "Controller/app varies by model" } },
-      "integration": { "label": { "ar": "التكامل", "en": "Integration" }, "value": { "ar": "KNX أو Wi-Fi عند دعم وحدة التحكم", "en": "KNX or Wi-Fi if supported by the controller" } },
-      "measure": { "label": { "ar": "قبل الطلب", "en": "Before ordering" }, "value": { "ar": "تأكيد مقاس ومسار الستارة", "en": "Confirm curtain dimensions and track" } }
+    {
+        "id":  "smart-curtain-motor-kit",
+        "name":  {
+                     "ar":  "محرك ستائر ذكي مع وحدة تحكم",
+                     "en":  "Smart Curtain Motor \u0026 Control Kit"
+                 },
+        "category":  "curtain-shutter",
+        "connection":  "wifi",
+        "system_type":  {
+                            "ar":  "Wi-Fi / تكامل KNX اختياري حسب الوحدة",
+                            "en":  "Wi-Fi / Optional KNX integration by controller"
+                        },
+        "price":  9600,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "ستائر وتحكم بالتطبيق",
+                      "en":  "App-Controlled Curtains"
+                  },
+        "image":  "assets/products/prod-curtain-motor.jpg",
+        "description":  {
+                            "ar":  "مجموعة محرك ستائر للتحكم في الفتح والإغلاق، مع إمكانات الجدولة أو التحكم بالتطبيق وفق وحدة التحكم والموديل المختار.",
+                            "en":  "A curtain motor kit for opening and closing, with scheduling or app control depending on the selected controller and model."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "قد يتطلب تطبيقًا أو بوابة خاصة بالموديل. لا يُفترض التوافق مع KNX أو Wi-Fi مباشرة قبل مراجعة بيانات وحدة التحكم.",
+                                  "en":  "May require a model-specific app or gateway. KNX or direct Wi-Fi compatibility must be confirmed from the controller specifications."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "تحكم آلي في حركة الستارة",
+                                    "إمكانية الجدولة حسب وحدة التحكم",
+                                    "تكامل اختياري مع نظام المبنى عند التوافق"
+                                ],
+                         "en":  [
+                                    "Automated curtain movement",
+                                    "Scheduling subject to controller",
+                                    "Optional building-system integration when compatible"
+                                ]
+                     },
+        "specifications":  {
+                               "application":  {
+                                                   "label":  {
+                                                                 "ar":  "الاستخدام",
+                                                                 "en":  "Application"
+                                                             },
+                                                   "value":  {
+                                                                 "ar":  "ستائر داخلية متوافقة",
+                                                                 "en":  "Compatible indoor curtains"
+                                                             }
+                                               },
+                               "control":  {
+                                               "label":  {
+                                                             "ar":  "التحكم",
+                                                             "en":  "Control"
+                                                         },
+                                               "value":  {
+                                                             "ar":  "وحدة/تطبيق حسب الموديل",
+                                                             "en":  "Controller/app varies by model"
+                                                         }
+                                           },
+                               "integration":  {
+                                                   "label":  {
+                                                                 "ar":  "التكامل",
+                                                                 "en":  "Integration"
+                                                             },
+                                                   "value":  {
+                                                                 "ar":  "KNX أو Wi-Fi عند دعم وحدة التحكم",
+                                                                 "en":  "KNX or Wi-Fi if supported by the controller"
+                                                             }
+                                               },
+                               "measure":  {
+                                               "label":  {
+                                                             "ar":  "قبل الطلب",
+                                                             "en":  "Before ordering"
+                                                         },
+                                               "value":  {
+                                                             "ar":  "تأكيد مقاس ومسار الستارة",
+                                                             "en":  "Confirm curtain dimensions and track"
+                                                         }
+                                           }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "نوافذ الفيلات والمنازل",
+                                     "غرف النوم والمعيشة",
+                                     "المكاتب وغرف الاجتماعات",
+                                     "المشاريع التي تتطلب تحكمًا مركزيًا"
+                                 ],
+                          "en":  [
+                                     "Villa and home windows",
+                                     "Bedrooms and living rooms",
+                                     "Offices and meeting rooms",
+                                     "Projects requiring centralized control"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["نوافذ الفيلات والمنازل", "غرف النوم والمعيشة", "المكاتب وغرف الاجتماعات", "المشاريع التي تتطلب تحكمًا مركزيًا"], "en": ["Villa and home windows", "Bedrooms and living rooms", "Offices and meeting rooms", "Projects requiring centralized control"] },
-    "actions": { "quote": true, "add_to_project": true },
-    "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "bms-ddc-controller-panel",
-    "name": { "ar": "لوحة تحكم BMS / DDC", "en": "BMS / DDC Control Panel" },
-    "category": "bms-ddc",
-    "connection": "wired",
-    "system_type": { "ar": "BMS / DDC سلكي — تكوين حسب المشروع", "en": "Wired BMS / DDC — Project Configured" },
-    "price": 38500,
-    "price_is_estimate": true,
-    "badge": { "ar": "حل مخصص للمشروع", "en": "Project-Specific Solution" },
-    "image": "assets/products/bms-panel.svg",
-    "description": { "ar": "لوحة تحكم ومراقبة للمباني تُكوّن وفق نقاط الإدخال والإخراج والأجهزة الميدانية المطلوبة، مع إمكانية إعداد واجهة متابعة مركزية حسب منصة المشروع.", "en": "A building monitoring and control panel configured to required I/O points and field devices, with centralized supervision subject to the project platform." },
-    "app_compatibility": { "ar": "المتابعة من التطبيق أو الويب تعتمد على خادم BMS وواجهة المستخدم وصلاحيات الشبكة التي تُحدد ضمن التصميم.", "en": "App or web supervision depends on the BMS server, user interface, and network permissions specified in the design." },
-    "features": { "ar": ["تكوين نقاط حسب جداول المشروع", "تجميع إشارات ومعدات المبنى", "قابل للربط مع واجهة تشغيل مركزية"], "en": ["I/O configuration from project schedules", "Building equipment signal consolidation", "Integration with a central operator interface"] },
-    "specifications": {
-      "controller": { "label": { "ar": "وحدة التحكم", "en": "Controller" }, "value": { "ar": "DDC حسب قائمة النقاط", "en": "DDC sized to the point schedule" } },
-      "protocols": { "label": { "ar": "البروتوكولات", "en": "Protocols" }, "value": { "ar": "تُحدد حسب الأجهزة والمنصة", "en": "Defined by devices and platform" } },
-      "panel": { "label": { "ar": "اللوحة", "en": "Panel" }, "value": { "ar": "تصميم وتجميع حسب المشروع", "en": "Designed and assembled per project" } },
-      "app": { "label": { "ar": "الوصول عن بُعد", "en": "Remote access" }, "value": { "ar": "من خلال خادم وواجهة BMS معتمدين", "en": "Through an approved BMS server and interface" } }
+    {
+        "id":  "bms-ddc-controller-panel",
+        "name":  {
+                     "ar":  "لوحة تحكم BMS / DDC",
+                     "en":  "BMS / DDC Control Panel"
+                 },
+        "category":  "bms-ddc",
+        "connection":  "wired",
+        "system_type":  {
+                            "ar":  "BMS / DDC سلكي — تكوين حسب المشروع",
+                            "en":  "Wired BMS / DDC — Project Configured"
+                        },
+        "price":  38500,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "حل مخصص للمشروع",
+                      "en":  "Project-Specific Solution"
+                  },
+        "image":  "assets/products/prod-bms-panel.jpg",
+        "description":  {
+                            "ar":  "لوحة تحكم ومراقبة للمباني تُكوّن وفق نقاط الإدخال والإخراج والأجهزة الميدانية المطلوبة، مع إمكانية إعداد واجهة متابعة مركزية حسب منصة المشروع.",
+                            "en":  "A building monitoring and control panel configured to required I/O points and field devices, with centralized supervision subject to the project platform."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "المتابعة من التطبيق أو الويب تعتمد على خادم BMS وواجهة المستخدم وصلاحيات الشبكة التي تُحدد ضمن التصميم.",
+                                  "en":  "App or web supervision depends on the BMS server, user interface, and network permissions specified in the design."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "تكوين نقاط حسب جداول المشروع",
+                                    "تجميع إشارات ومعدات المبنى",
+                                    "قابل للربط مع واجهة تشغيل مركزية"
+                                ],
+                         "en":  [
+                                    "I/O configuration from project schedules",
+                                    "Building equipment signal consolidation",
+                                    "Integration with a central operator interface"
+                                ]
+                     },
+        "specifications":  {
+                               "controller":  {
+                                                  "label":  {
+                                                                "ar":  "وحدة التحكم",
+                                                                "en":  "Controller"
+                                                            },
+                                                  "value":  {
+                                                                "ar":  "DDC حسب قائمة النقاط",
+                                                                "en":  "DDC sized to the point schedule"
+                                                            }
+                                              },
+                               "protocols":  {
+                                                 "label":  {
+                                                               "ar":  "البروتوكولات",
+                                                               "en":  "Protocols"
+                                                           },
+                                                 "value":  {
+                                                               "ar":  "تُحدد حسب الأجهزة والمنصة",
+                                                               "en":  "Defined by devices and platform"
+                                                           }
+                                             },
+                               "panel":  {
+                                             "label":  {
+                                                           "ar":  "اللوحة",
+                                                           "en":  "Panel"
+                                                       },
+                                             "value":  {
+                                                           "ar":  "تصميم وتجميع حسب المشروع",
+                                                           "en":  "Designed and assembled per project"
+                                                       }
+                                         },
+                               "app":  {
+                                           "label":  {
+                                                         "ar":  "الوصول عن بُعد",
+                                                         "en":  "Remote access"
+                                                     },
+                                           "value":  {
+                                                         "ar":  "من خلال خادم وواجهة BMS معتمدين",
+                                                         "en":  "Through an approved BMS server and interface"
+                                                     }
+                                       }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "المباني الإدارية",
+                                     "الفيلات الكبيرة",
+                                     "غرف الخدمات والمعدات",
+                                     "مشروعات التكييف والإنذار والمراقبة"
+                                 ],
+                          "en":  [
+                                     "Administrative buildings",
+                                     "Large villas",
+                                     "Plant and equipment rooms",
+                                     "HVAC, alarm, and monitoring projects"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["المباني الإدارية", "الفيلات الكبيرة", "غرف الخدمات والمعدات", "مشروعات التكييف والإنذار والمراقبة"], "en": ["Administrative buildings", "Large villas", "Plant and equipment rooms", "HVAC, alarm, and monitoring projects"] },
-    "actions": { "quote": true, "add_to_project": true },
-    "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "ip-cctv-camera-poe",
-    "name": { "ar": "كاميرا مراقبة شبكية PoE", "en": "PoE Network CCTV Camera" },
-    "category": "cctv-security",
-    "connection": "poe",
-    "system_type": { "ar": "كاميرا IP سلكية عبر الشبكة", "en": "Wired IP Camera over Network" },
-    "price": 4250,
-    "price_is_estimate": true,
-    "badge": { "ar": "مراقبة عبر الشبكة", "en": "Network Monitoring" },
-    "image": "assets/products/cctv-camera.svg",
-    "description": { "ar": "كاميرا IP للاستخدام ضمن نظام مراقبة شبكي. يتحدد التسجيل والتخزين والعرض عن بُعد بحسب جهاز التسجيل والتطبيق وإعدادات الأمان المعتمدة.", "en": "An IP camera for network video surveillance. Recording, storage, and remote viewing depend on the recorder, app, and approved security configuration." },
-    "app_compatibility": { "ar": "المشاهدة عبر التطبيق تتطلب مسجلًا أو منصة متوافقة وإعدادًا آمنًا للاتصال؛ لا تُفتح منافذ الشبكة دون مراجعة فنية.", "en": "App viewing requires a compatible recorder or platform and secure connectivity. Do not expose network ports without technical review." },
-    "features": { "ar": ["اتصال شبكة سلكي", "تغذية PoE عند دعم الكاميرا ومفتاح الشبكة", "تسجيل وعرض وفق تكوين النظام"], "en": ["Wired network connection", "PoE when supported by camera and switch", "Recording and viewing based on system setup"] },
-    "specifications": {
-      "type": { "label": { "ar": "نوع الجهاز", "en": "Device type" }, "value": { "ar": "كاميرا IP (الموديل يحدد الخصائص)", "en": "IP camera (features vary by model)" } },
-      "power": { "label": { "ar": "التغذية", "en": "Power" }, "value": { "ar": "PoE أو مصدر معتمد حسب الموديل", "en": "PoE or approved supply depending on model" } },
-      "recording": { "label": { "ar": "التسجيل", "en": "Recording" }, "value": { "ar": "يتطلب NVR أو منصة متوافقة", "en": "Requires a compatible NVR or platform" } },
-      "network": { "label": { "ar": "الشبكة", "en": "Network" }, "value": { "ar": "تكوين آمن ومراجع", "en": "Secure, reviewed configuration" } }
+    {
+        "id":  "ip-cctv-camera-poe",
+        "name":  {
+                     "ar":  "كاميرا مراقبة شبكية PoE",
+                     "en":  "PoE Network CCTV Camera"
+                 },
+        "category":  "cctv-security",
+        "connection":  "poe",
+        "system_type":  {
+                            "ar":  "كاميرا IP سلكية عبر الشبكة",
+                            "en":  "Wired IP Camera over Network"
+                        },
+        "price":  4250,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "مراقبة عبر الشبكة",
+                      "en":  "Network Monitoring"
+                  },
+        "image":  "assets/products/prod-cctv-camera.jpg",
+        "description":  {
+                            "ar":  "كاميرا IP للاستخدام ضمن نظام مراقبة شبكي. يتحدد التسجيل والتخزين والعرض عن بُعد بحسب جهاز التسجيل والتطبيق وإعدادات الأمان المعتمدة.",
+                            "en":  "An IP camera for network video surveillance. Recording, storage, and remote viewing depend on the recorder, app, and approved security configuration."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "المشاهدة عبر التطبيق تتطلب مسجلًا أو منصة متوافقة وإعدادًا آمنًا للاتصال؛ لا تُفتح منافذ الشبكة دون مراجعة فنية.",
+                                  "en":  "App viewing requires a compatible recorder or platform and secure connectivity. Do not expose network ports without technical review."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "اتصال شبكة سلكي",
+                                    "تغذية PoE عند دعم الكاميرا ومفتاح الشبكة",
+                                    "تسجيل وعرض وفق تكوين النظام"
+                                ],
+                         "en":  [
+                                    "Wired network connection",
+                                    "PoE when supported by camera and switch",
+                                    "Recording and viewing based on system setup"
+                                ]
+                     },
+        "specifications":  {
+                               "type":  {
+                                            "label":  {
+                                                          "ar":  "نوع الجهاز",
+                                                          "en":  "Device type"
+                                                      },
+                                            "value":  {
+                                                          "ar":  "كاميرا IP (الموديل يحدد الخصائص)",
+                                                          "en":  "IP camera (features vary by model)"
+                                                      }
+                                        },
+                               "power":  {
+                                             "label":  {
+                                                           "ar":  "التغذية",
+                                                           "en":  "Power"
+                                                       },
+                                             "value":  {
+                                                           "ar":  "PoE أو مصدر معتمد حسب الموديل",
+                                                           "en":  "PoE or approved supply depending on model"
+                                                       }
+                                         },
+                               "recording":  {
+                                                 "label":  {
+                                                               "ar":  "التسجيل",
+                                                               "en":  "Recording"
+                                                           },
+                                                 "value":  {
+                                                               "ar":  "يتطلب NVR أو منصة متوافقة",
+                                                               "en":  "Requires a compatible NVR or platform"
+                                                           }
+                                             },
+                               "network":  {
+                                               "label":  {
+                                                             "ar":  "الشبكة",
+                                                             "en":  "Network"
+                                                         },
+                                               "value":  {
+                                                             "ar":  "تكوين آمن ومراجع",
+                                                             "en":  "Secure, reviewed configuration"
+                                                         }
+                                           }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "مداخل المنازل والفيلات",
+                                     "المكاتب والاستقبال",
+                                     "الممرات ومناطق الخدمة",
+                                     "أنظمة مراقبة شبكية قائمة"
+                                 ],
+                          "en":  [
+                                     "Home and villa entrances",
+                                     "Offices and reception",
+                                     "Corridors and service areas",
+                                     "Existing network surveillance systems"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["مداخل المنازل والفيلات", "المكاتب والاستقبال", "الممرات ومناطق الخدمة", "أنظمة مراقبة شبكية قائمة"], "en": ["Home and villa entrances", "Offices and reception", "Corridors and service areas", "Existing network surveillance systems"] },
-    "actions": { "quote": true, "add_to_project": true },
-    "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "dual-band-wifi-access-point",
-    "name": { "ar": "نقطة وصول Wi-Fi للمنازل والمكاتب", "en": "Home & Office Wi-Fi Access Point" },
-    "category": "networking-wifi",
-    "connection": "poe",
-    "system_type": { "ar": "شبكة Wi-Fi مع ربط Ethernet / PoE حسب الموديل", "en": "Wi-Fi Network with Ethernet / PoE by Model" },
-    "price": 5900,
-    "price_is_estimate": true,
-    "badge": { "ar": "تغطية شبكية محسّنة", "en": "Expanded Network Coverage" },
-    "image": "assets/products/wifi-access-point.svg",
-    "description": { "ar": "نقطة وصول لتوسيع تغطية الشبكة اللاسلكية ضمن منزل أو مكتب، ويُختار عددها وموقعها بعد تقدير المساحة والعوائق وأجهزة الشبكة الحالية.", "en": "A wireless access point to extend Wi-Fi coverage at home or in an office. Quantity and placement should be planned around space, obstructions, and existing network equipment." },
-    "app_compatibility": { "ar": "الإدارة عبر التطبيق تختلف حسب الشركة والموديل؛ بعض المنتجات تحتاج وحدة تحكم أو إعدادًا محليًا.", "en": "App management varies by brand and model; some products require a controller or local setup." },
-    "features": { "ar": ["توسيع تغطية Wi-Fi", "ربط شبكي سلكي حسب التصميم", "إدارة مركزية عند دعم المنصة"], "en": ["Extends Wi-Fi coverage", "Wired network uplink subject to design", "Central management when supported"] },
-    "specifications": {
-      "bands": { "label": { "ar": "النطاقات", "en": "Bands" }, "value": { "ar": "تُحدد حسب الموديل", "en": "Model-dependent" } },
-      "uplink": { "label": { "ar": "الربط", "en": "Uplink" }, "value": { "ar": "Ethernet؛ PoE عند دعم المنتج", "en": "Ethernet; PoE if supported" } },
-      "management": { "label": { "ar": "الإدارة", "en": "Management" }, "value": { "ar": "تطبيق أو منصة حسب الموديل", "en": "App or platform varies by model" } },
-      "planning": { "label": { "ar": "التخطيط", "en": "Planning" }, "value": { "ar": "يتطلب معاينة تغطية الموقع", "en": "Site coverage assessment recommended" } }
+    {
+        "id":  "dual-band-wifi-access-point",
+        "name":  {
+                     "ar":  "نقطة وصول Wi-Fi للمنازل والمكاتب",
+                     "en":  "Home \u0026 Office Wi-Fi Access Point"
+                 },
+        "category":  "networking-wifi",
+        "connection":  "poe",
+        "system_type":  {
+                            "ar":  "شبكة Wi-Fi مع ربط Ethernet / PoE حسب الموديل",
+                            "en":  "Wi-Fi Network with Ethernet / PoE by Model"
+                        },
+        "price":  5900,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "تغطية شبكية محسّنة",
+                      "en":  "Expanded Network Coverage"
+                  },
+        "image":  "assets/products/prod-wifi-ap.jpg",
+        "description":  {
+                            "ar":  "نقطة وصول لتوسيع تغطية الشبكة اللاسلكية ضمن منزل أو مكتب، ويُختار عددها وموقعها بعد تقدير المساحة والعوائق وأجهزة الشبكة الحالية.",
+                            "en":  "A wireless access point to extend Wi-Fi coverage at home or in an office. Quantity and placement should be planned around space, obstructions, and existing network equipment."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "الإدارة عبر التطبيق تختلف حسب الشركة والموديل؛ بعض المنتجات تحتاج وحدة تحكم أو إعدادًا محليًا.",
+                                  "en":  "App management varies by brand and model; some products require a controller or local setup."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "توسيع تغطية Wi-Fi",
+                                    "ربط شبكي سلكي حسب التصميم",
+                                    "إدارة مركزية عند دعم المنصة"
+                                ],
+                         "en":  [
+                                    "Extends Wi-Fi coverage",
+                                    "Wired network uplink subject to design",
+                                    "Central management when supported"
+                                ]
+                     },
+        "specifications":  {
+                               "bands":  {
+                                             "label":  {
+                                                           "ar":  "النطاقات",
+                                                           "en":  "Bands"
+                                                       },
+                                             "value":  {
+                                                           "ar":  "تُحدد حسب الموديل",
+                                                           "en":  "Model-dependent"
+                                                       }
+                                         },
+                               "uplink":  {
+                                              "label":  {
+                                                            "ar":  "الربط",
+                                                            "en":  "Uplink"
+                                                        },
+                                              "value":  {
+                                                            "ar":  "Ethernet؛ PoE عند دعم المنتج",
+                                                            "en":  "Ethernet; PoE if supported"
+                                                        }
+                                          },
+                               "management":  {
+                                                  "label":  {
+                                                                "ar":  "الإدارة",
+                                                                "en":  "Management"
+                                                            },
+                                                  "value":  {
+                                                                "ar":  "تطبيق أو منصة حسب الموديل",
+                                                                "en":  "App or platform varies by model"
+                                                            }
+                                              },
+                               "planning":  {
+                                                "label":  {
+                                                              "ar":  "التخطيط",
+                                                              "en":  "Planning"
+                                                          },
+                                                "value":  {
+                                                              "ar":  "يتطلب معاينة تغطية الموقع",
+                                                              "en":  "Site coverage assessment recommended"
+                                                          }
+                                            }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "المنازل متعددة الطوابق",
+                                     "الفيلات والحدائق المغطاة",
+                                     "المكاتب ومساحات العمل",
+                                     "المداخل والاستقبال"
+                                 ],
+                          "en":  [
+                                     "Multi-storey homes",
+                                     "Villas and covered outdoor areas",
+                                     "Offices and workspaces",
+                                     "Entrances and reception"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["المنازل متعددة الطوابق", "الفيلات والحدائق المغطاة", "المكاتب ومساحات العمل", "المداخل والاستقبال"], "en": ["Multi-storey homes", "Villas and covered outdoor areas", "Offices and workspaces", "Entrances and reception"] },
-    "actions": { "quote": true, "add_to_project": true },
-    "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "pir-motion-stair-sensor",
-    "name": { "ar": "حساس حركة PIR للسلالم والمداخل", "en": "PIR Motion Sensor for Stairs & Entrances" },
-    "category": "motion-sensors",
-    "connection": "pir",
-    "system_type": { "ar": "حساس PIR — تشغيل مستقل أو ربط بلوحة", "en": "PIR Sensor — Standalone or Panel Input" },
-    "price": 780,
-    "price_is_estimate": true,
-    "badge": { "ar": "تشغيل تلقائي عند الحركة", "en": "Automatic Motion Activation" },
-    "image": "assets/products/motion-sensor.svg",
-    "description": { "ar": "حساس حركة لتشغيل الإنارة تلقائيًا في مناطق المرور، مع ضبط نطاق الاستشعار وزمن التشغيل ومستوى الإضاءة حسب الموديل وطريقة التوصيل.", "en": "A motion sensor for automatic lighting in circulation areas, with detection range, hold time, and light threshold adjusted according to model and wiring." },
-    "app_compatibility": { "ar": "لا يدعم التطبيق بذاته عادةً؛ يمكن إظهار الحالة أو التحكم عبر نظام KNX/BMS أو وحدة ذكية متوافقة عند توفر واجهة مناسبة.", "en": "Usually not app-enabled by itself. Status or control can be exposed through KNX/BMS or a compatible smart module when a suitable interface is provided." },
-    "features": { "ar": ["استشعار الحركة للمناطق المشتركة", "إعدادات حساسية وزمن حسب الموديل", "يمكن دمجه مع دوائر إنارة أو أنظمة مبانٍ"], "en": ["Motion detection for shared areas", "Sensitivity and hold-time settings vary by model", "Can integrate with lighting circuits or building systems"] },
-    "specifications": {
-      "technology": { "label": { "ar": "تقنية الاستشعار", "en": "Sensing technology" }, "value": { "ar": "PIR (حسب الموديل)", "en": "PIR (model-dependent)" } },
-      "mounting": { "label": { "ar": "التركيب", "en": "Mounting" }, "value": { "ar": "سقفي أو جداري حسب النوع", "en": "Ceiling or wall depending on type" } },
-      "settings": { "label": { "ar": "الضبط", "en": "Settings" }, "value": { "ar": "حساسية وزمن ومستوى ضوء حسب الموديل", "en": "Sensitivity, hold time, and light level vary by model" } },
-      "integration": { "label": { "ar": "التكامل", "en": "Integration" }, "value": { "ar": "توصيل مباشر أو مدخل نظام حسب النوع", "en": "Direct switching or system input by type" } }
+    {
+        "id":  "pir-motion-stair-sensor",
+        "name":  {
+                     "ar":  "حساس حركة PIR للسلالم والمداخل",
+                     "en":  "PIR Motion Sensor for Stairs \u0026 Entrances"
+                 },
+        "category":  "motion-sensors",
+        "connection":  "pir",
+        "system_type":  {
+                            "ar":  "حساس PIR — تشغيل مستقل أو ربط بلوحة",
+                            "en":  "PIR Sensor — Standalone or Panel Input"
+                        },
+        "price":  780,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "تشغيل تلقائي عند الحركة",
+                      "en":  "Automatic Motion Activation"
+                  },
+        "image":  "assets/products/prod-pir-sensor.jpg",
+        "description":  {
+                            "ar":  "حساس حركة لتشغيل الإنارة تلقائيًا في مناطق المرور، مع ضبط نطاق الاستشعار وزمن التشغيل ومستوى الإضاءة حسب الموديل وطريقة التوصيل.",
+                            "en":  "A motion sensor for automatic lighting in circulation areas, with detection range, hold time, and light threshold adjusted according to model and wiring."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "لا يدعم التطبيق بذاته عادةً؛ يمكن إظهار الحالة أو التحكم عبر نظام KNX/BMS أو وحدة ذكية متوافقة عند توفر واجهة مناسبة.",
+                                  "en":  "Usually not app-enabled by itself. Status or control can be exposed through KNX/BMS or a compatible smart module when a suitable interface is provided."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "استشعار الحركة للمناطق المشتركة",
+                                    "إعدادات حساسية وزمن حسب الموديل",
+                                    "يمكن دمجه مع دوائر إنارة أو أنظمة مبانٍ"
+                                ],
+                         "en":  [
+                                    "Motion detection for shared areas",
+                                    "Sensitivity and hold-time settings vary by model",
+                                    "Can integrate with lighting circuits or building systems"
+                                ]
+                     },
+        "specifications":  {
+                               "technology":  {
+                                                  "label":  {
+                                                                "ar":  "تقنية الاستشعار",
+                                                                "en":  "Sensing technology"
+                                                            },
+                                                  "value":  {
+                                                                "ar":  "PIR (حسب الموديل)",
+                                                                "en":  "PIR (model-dependent)"
+                                                            }
+                                              },
+                               "mounting":  {
+                                                "label":  {
+                                                              "ar":  "التركيب",
+                                                              "en":  "Mounting"
+                                                          },
+                                                "value":  {
+                                                              "ar":  "سقفي أو جداري حسب النوع",
+                                                              "en":  "Ceiling or wall depending on type"
+                                                          }
+                                            },
+                               "settings":  {
+                                                "label":  {
+                                                              "ar":  "الضبط",
+                                                              "en":  "Settings"
+                                                          },
+                                                "value":  {
+                                                              "ar":  "حساسية وزمن ومستوى ضوء حسب الموديل",
+                                                              "en":  "Sensitivity, hold time, and light level vary by model"
+                                                          }
+                                            },
+                               "integration":  {
+                                                   "label":  {
+                                                                 "ar":  "التكامل",
+                                                                 "en":  "Integration"
+                                                             },
+                                                   "value":  {
+                                                                 "ar":  "توصيل مباشر أو مدخل نظام حسب النوع",
+                                                                 "en":  "Direct switching or system input by type"
+                                                             }
+                                               }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "السلالم والممرات",
+                                     "مداخل العمارات والفيلات",
+                                     "مكاتب وغرف خدمات",
+                                     "مناطق الإنارة المؤقتة"
+                                 ],
+                          "en":  [
+                                     "Staircases and corridors",
+                                     "Apartment and villa entrances",
+                                     "Offices and service rooms",
+                                     "Temporary-use lighting areas"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["السلالم والممرات", "مداخل العمارات والفيلات", "مكاتب وغرف خدمات", "مناطق الإنارة المؤقتة"], "en": ["Staircases and corridors", "Apartment and villa entrances", "Offices and service rooms", "Temporary-use lighting areas"] },
-    "actions": { "quote": true, "add_to_project": true },
-    "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "dali-dimming-module",
-    "name": { "ar": "وحدة تعتيم وتحكم DALI", "en": "DALI Dimming Control Module" },
-    "category": "dali",
-    "connection": "dali",
-    "system_type": { "ar": "DALI سلكي — تحكم بإنارة متوافقة", "en": "Wired DALI — Compatible Lighting Control" },
-    "price": 6800,
-    "price_is_estimate": true,
-    "badge": { "ar": "تعتيم ذكي للإنارة", "en": "Smart Lighting Dimming" },
-    "image": "assets/products/dimmer-module.svg",
-    "description": { "ar": "وحدة تحكم للإنارة المتوافقة تتيح وظائف التعتيم والمشاهد عند دمجها مع مكونات DALI المناسبة، مع ضرورة مطابقة خصائص وحدات التشغيل والأحمال.", "en": "A lighting control module for compatible fixtures, enabling dimming and scenes when paired with appropriate DALI components. Driver and load compatibility must be verified." },
-    "app_compatibility": { "ar": "التطبيق يحتاج إلى واجهة أو بوابة DALI متوافقة؛ الوحدة ليست اتصال Wi-Fi مباشرًا ما لم يذكر الموديل خلاف ذلك.", "en": "App operation requires a compatible DALI interface or gateway; this module is not direct Wi-Fi unless the model explicitly supports it." },
-    "features": { "ar": ["تعتيم وحدات إنارة متوافقة", "مشاهد ومجموعات حسب تصميم النظام", "تكامل مع تحكم مركزي عبر بوابة"], "en": ["Dimming for compatible luminaires", "Scenes and groups according to system design", "Central control integration through a gateway"] },
-    "specifications": {
-      "protocol": { "label": { "ar": "البروتوكول", "en": "Protocol" }, "value": { "ar": "DALI (إصدار الموديل يحدد التوافق)", "en": "DALI (revision determines compatibility)" } },
-      "load": { "label": { "ar": "نوع الحمل", "en": "Load type" }, "value": { "ar": "وحدات تشغيل DALI متوافقة", "en": "Compatible DALI drivers" } },
-      "control": { "label": { "ar": "التحكم", "en": "Control" }, "value": { "ar": "تعتيم ومجموعات وفق المكونات", "en": "Dimming and groups subject to components" } },
-      "app": { "label": { "ar": "واجهة التطبيق", "en": "App interface" }, "value": { "ar": "بوابة DALI متوافقة مطلوبة", "en": "Compatible DALI gateway required" } }
+    {
+        "id":  "dali-dimming-module",
+        "name":  {
+                     "ar":  "وحدة تعتيم وتحكم DALI",
+                     "en":  "DALI Dimming Control Module"
+                 },
+        "category":  "dali",
+        "connection":  "dali",
+        "system_type":  {
+                            "ar":  "DALI سلكي — تحكم بإنارة متوافقة",
+                            "en":  "Wired DALI — Compatible Lighting Control"
+                        },
+        "price":  6800,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "تعتيم ذكي للإنارة",
+                      "en":  "Smart Lighting Dimming"
+                  },
+        "image":  "assets/products/prod-dali-dimmer.jpg",
+        "description":  {
+                            "ar":  "وحدة تحكم للإنارة المتوافقة تتيح وظائف التعتيم والمشاهد عند دمجها مع مكونات DALI المناسبة، مع ضرورة مطابقة خصائص وحدات التشغيل والأحمال.",
+                            "en":  "A lighting control module for compatible fixtures, enabling dimming and scenes when paired with appropriate DALI components. Driver and load compatibility must be verified."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "التطبيق يحتاج إلى واجهة أو بوابة DALI متوافقة؛ الوحدة ليست اتصال Wi-Fi مباشرًا ما لم يذكر الموديل خلاف ذلك.",
+                                  "en":  "App operation requires a compatible DALI interface or gateway; this module is not direct Wi-Fi unless the model explicitly supports it."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "تعتيم وحدات إنارة متوافقة",
+                                    "مشاهد ومجموعات حسب تصميم النظام",
+                                    "تكامل مع تحكم مركزي عبر بوابة"
+                                ],
+                         "en":  [
+                                    "Dimming for compatible luminaires",
+                                    "Scenes and groups according to system design",
+                                    "Central control integration through a gateway"
+                                ]
+                     },
+        "specifications":  {
+                               "protocol":  {
+                                                "label":  {
+                                                              "ar":  "البروتوكول",
+                                                              "en":  "Protocol"
+                                                          },
+                                                "value":  {
+                                                              "ar":  "DALI (إصدار الموديل يحدد التوافق)",
+                                                              "en":  "DALI (revision determines compatibility)"
+                                                          }
+                                            },
+                               "load":  {
+                                            "label":  {
+                                                          "ar":  "نوع الحمل",
+                                                          "en":  "Load type"
+                                                      },
+                                            "value":  {
+                                                          "ar":  "وحدات تشغيل DALI متوافقة",
+                                                          "en":  "Compatible DALI drivers"
+                                                      }
+                                        },
+                               "control":  {
+                                               "label":  {
+                                                             "ar":  "التحكم",
+                                                             "en":  "Control"
+                                                         },
+                                               "value":  {
+                                                             "ar":  "تعتيم ومجموعات وفق المكونات",
+                                                             "en":  "Dimming and groups subject to components"
+                                                         }
+                                           },
+                               "app":  {
+                                           "label":  {
+                                                         "ar":  "واجهة التطبيق",
+                                                         "en":  "App interface"
+                                                     },
+                                           "value":  {
+                                                         "ar":  "بوابة DALI متوافقة مطلوبة",
+                                                         "en":  "Compatible DALI gateway required"
+                                                     }
+                                       }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "إنارة غرف المعيشة",
+                                     "مكاتب وقاعات",
+                                     "الفلل والمنازل الذكية",
+                                     "واجهات استقبال قابلة للتعتيم"
+                                 ],
+                          "en":  [
+                                     "Living-room lighting",
+                                     "Offices and halls",
+                                     "Smart homes and villas",
+                                     "Dimmable reception areas"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["إنارة غرف المعيشة", "مكاتب وقاعات", "الفلل والمنازل الذكية", "واجهات استقبال قابلة للتعتيم"], "en": ["Living-room lighting", "Offices and halls", "Smart homes and villas", "Dimmable reception areas"] },
-    "actions": { "quote": true, "add_to_project": true },
-    "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "wifi-app-touch-switch-2gang",
-    "name": { "ar": "مفتاح لمس ذكي ثنائي", "en": "2-Gang App-Controlled Touch Switch" },
-    "category": "app-remote", "connection": "wifi",
-    "system_type": { "ar": "Wi-Fi مستقل — لا يحتاج Hub عند دعم الموديل", "en": "Standalone Wi-Fi — No Hub Required on supported models" },
-    "price": 2150, "price_is_estimate": true,
-    "badge": { "ar": "تحكم بالتطبيق واللمس", "en": "App & Touch Control" },
-    "image": "assets/products/app-relay.svg",
-    "description": { "ar": "مفتاح لمس ذكي لدائرتي إنارة، يجمع التشغيل اليدوي مع التحكم عن بُعد والجدولة حسب التطبيق والموديل، ويحتاج مراجعة توافق التوصيلات قبل الاستبدال.", "en": "A two-circuit touch switch combining manual operation with remote control and scheduling subject to its app and model. Verify wiring compatibility before replacement." },
-    "app_compatibility": { "ar": "تحكم بالتطبيق عند توفر اتصال Wi-Fi وتوافق التطبيق؛ تحقق من احتياج السلك المحايد ونوع الحمل قبل التركيب.", "en": "App control requires compatible Wi-Fi and app support. Confirm neutral-wire and load requirements before installation." },
-    "specifications": {
-      "gangs": { "label": { "ar": "عدد المفاتيح", "en": "Gangs" }, "value": { "ar": "2 دائرة (حسب الموديل)", "en": "2 circuits (model-dependent)" } },
-      "network": { "label": { "ar": "الاتصال", "en": "Connectivity" }, "value": { "ar": "Wi-Fi؛ راجع نطاق التردد", "en": "Wi-Fi; verify supported band" } },
-      "wiring": { "label": { "ar": "التوصيل", "en": "Wiring" }, "value": { "ar": "يُراجع احتياج المحايد والحمل", "en": "Neutral and load requirements must be checked" } }
+    {
+        "id":  "wifi-app-touch-switch-2gang",
+        "name":  {
+                     "ar":  "مفتاح لمس ذكي ثنائي",
+                     "en":  "2-Gang App-Controlled Touch Switch"
+                 },
+        "category":  "app-remote",
+        "connection":  "wifi",
+        "system_type":  {
+                            "ar":  "Wi-Fi مستقل — لا يحتاج Hub عند دعم الموديل",
+                            "en":  "Standalone Wi-Fi — No Hub Required on supported models"
+                        },
+        "price":  2150,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "تحكم بالتطبيق واللمس",
+                      "en":  "App \u0026 Touch Control"
+                  },
+        "image":  "assets/products/prod-touch-switch.jpg",
+        "description":  {
+                            "ar":  "مفتاح لمس ذكي لدائرتي إنارة، يجمع التشغيل اليدوي مع التحكم عن بُعد والجدولة حسب التطبيق والموديل، ويحتاج مراجعة توافق التوصيلات قبل الاستبدال.",
+                            "en":  "A two-circuit touch switch combining manual operation with remote control and scheduling subject to its app and model. Verify wiring compatibility before replacement."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "تحكم بالتطبيق عند توفر اتصال Wi-Fi وتوافق التطبيق؛ تحقق من احتياج السلك المحايد ونوع الحمل قبل التركيب.",
+                                  "en":  "App control requires compatible Wi-Fi and app support. Confirm neutral-wire and load requirements before installation."
+                              },
+        "specifications":  {
+                               "gangs":  {
+                                             "label":  {
+                                                           "ar":  "عدد المفاتيح",
+                                                           "en":  "Gangs"
+                                                       },
+                                             "value":  {
+                                                           "ar":  "2 دائرة (حسب الموديل)",
+                                                           "en":  "2 circuits (model-dependent)"
+                                                       }
+                                         },
+                               "network":  {
+                                               "label":  {
+                                                             "ar":  "الاتصال",
+                                                             "en":  "Connectivity"
+                                                         },
+                                               "value":  {
+                                                             "ar":  "Wi-Fi؛ راجع نطاق التردد",
+                                                             "en":  "Wi-Fi; verify supported band"
+                                                         }
+                                           },
+                               "wiring":  {
+                                              "label":  {
+                                                            "ar":  "التوصيل",
+                                                            "en":  "Wiring"
+                                                        },
+                                              "value":  {
+                                                            "ar":  "يُراجع احتياج المحايد والحمل",
+                                                            "en":  "Neutral and load requirements must be checked"
+                                                        }
+                                          }
+                           },
+        "features":  {
+                         "ar":  [
+                                    "تحكم لمس وتشغيل عن بُعد",
+                                    "جدولة حسب التطبيق",
+                                    "تصميم لاستبدال مفتاح جداري متوافق"
+                                ],
+                         "en":  [
+                                    "Touch and remote operation",
+                                    "Scheduling through the app",
+                                    "Designed to replace a compatible wall switch"
+                                ]
+                     },
+        "use_cases":  {
+                          "ar":  [
+                                     "غرف النوم والمعيشة",
+                                     "المداخل والممرات",
+                                     "المكاتب الصغيرة",
+                                     "تحديث مفاتيح جدارية متوافقة"
+                                 ],
+                          "en":  [
+                                     "Bedrooms and living rooms",
+                                     "Entrances and corridors",
+                                     "Small offices",
+                                     "Upgrading compatible wall switches"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "features": { "ar": ["تحكم لمس وتشغيل عن بُعد", "جدولة حسب التطبيق", "تصميم لاستبدال مفتاح جداري متوافق"], "en": ["Touch and remote operation", "Scheduling through the app", "Designed to replace a compatible wall switch"] },
-    "use_cases": { "ar": ["غرف النوم والمعيشة", "المداخل والممرات", "المكاتب الصغيرة", "تحديث مفاتيح جدارية متوافقة"], "en": ["Bedrooms and living rooms", "Entrances and corridors", "Small offices", "Upgrading compatible wall switches"] },
-    "actions": { "quote": true, "add_to_project": true }, "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "knx-room-keypad-4button",
-    "name": { "ar": "لوحة مفاتيح KNX رباعية الوظائف", "en": "4-Function KNX Room Keypad" },
-    "category": "knx", "connection": "knx",
-    "system_type": { "ar": "KNX TP سلكي — يتطلب برمجة النظام", "en": "Wired KNX TP — System Programming Required" },
-    "price": 6400, "price_is_estimate": true,
-    "badge": { "ar": "مشاهد وتحكم جداري", "en": "Wall Control & Scenes" },
-    "image": "assets/products/knx-actuator.svg",
-    "description": { "ar": "لوحة تحكم جدارية لربط أوامر الإنارة والمشاهد والوظائف المختارة بناقل KNX، ويحدد عدد الأزرار والوظائف الفعلية حسب الموديل وبرمجة المشروع.", "en": "A wall keypad for lighting commands, scenes, and selected KNX functions. Button count and behavior depend on model and project programming." },
-    "app_compatibility": { "ar": "اللوحة تحكم جداري؛ التحكم بالتطبيق يتطلب خادم أو واجهة KNX/IP منفصلة ومتوافقة.", "en": "This is a wall controller; app control requires a separate compatible KNX/IP interface or server." },
-    "features": { "ar": ["أوامر ومشاهد قابلة للبرمجة", "ربط مباشر بناقل KNX", "إمكانية مؤشرات حالة حسب الموديل"], "en": ["Programmable commands and scenes", "Direct KNX bus integration", "Status indicators on supported models"] },
-    "specifications": {
-      "bus": { "label": { "ar": "ناقل النظام", "en": "System bus" }, "value": { "ar": "KNX TP", "en": "KNX TP" } },
-      "functions": { "label": { "ar": "الوظائف", "en": "Functions" }, "value": { "ar": "تحدد أثناء برمجة المشروع", "en": "Defined during project programming" } },
-      "app": { "label": { "ar": "التطبيق", "en": "App" }, "value": { "ar": "يتطلب واجهة KNX/IP إضافية", "en": "Requires an additional KNX/IP interface" } }
+    {
+        "id":  "knx-room-keypad-4button",
+        "name":  {
+                     "ar":  "لوحة مفاتيح KNX رباعية الوظائف",
+                     "en":  "4-Function KNX Room Keypad"
+                 },
+        "category":  "knx",
+        "connection":  "knx",
+        "system_type":  {
+                            "ar":  "KNX TP سلكي — يتطلب برمجة النظام",
+                            "en":  "Wired KNX TP — System Programming Required"
+                        },
+        "price":  6400,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "مشاهد وتحكم جداري",
+                      "en":  "Wall Control \u0026 Scenes"
+                  },
+        "image":  "assets/products/prod-knx-keypad.jpg",
+        "description":  {
+                            "ar":  "لوحة تحكم جدارية لربط أوامر الإنارة والمشاهد والوظائف المختارة بناقل KNX، ويحدد عدد الأزرار والوظائف الفعلية حسب الموديل وبرمجة المشروع.",
+                            "en":  "A wall keypad for lighting commands, scenes, and selected KNX functions. Button count and behavior depend on model and project programming."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "اللوحة تحكم جداري؛ التحكم بالتطبيق يتطلب خادم أو واجهة KNX/IP منفصلة ومتوافقة.",
+                                  "en":  "This is a wall controller; app control requires a separate compatible KNX/IP interface or server."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "أوامر ومشاهد قابلة للبرمجة",
+                                    "ربط مباشر بناقل KNX",
+                                    "إمكانية مؤشرات حالة حسب الموديل"
+                                ],
+                         "en":  [
+                                    "Programmable commands and scenes",
+                                    "Direct KNX bus integration",
+                                    "Status indicators on supported models"
+                                ]
+                     },
+        "specifications":  {
+                               "bus":  {
+                                           "label":  {
+                                                         "ar":  "ناقل النظام",
+                                                         "en":  "System bus"
+                                                     },
+                                           "value":  {
+                                                         "ar":  "KNX TP",
+                                                         "en":  "KNX TP"
+                                                     }
+                                       },
+                               "functions":  {
+                                                 "label":  {
+                                                               "ar":  "الوظائف",
+                                                               "en":  "Functions"
+                                                           },
+                                                 "value":  {
+                                                               "ar":  "تحدد أثناء برمجة المشروع",
+                                                               "en":  "Defined during project programming"
+                                                           }
+                                             },
+                               "app":  {
+                                           "label":  {
+                                                         "ar":  "التطبيق",
+                                                         "en":  "App"
+                                                     },
+                                           "value":  {
+                                                         "ar":  "يتطلب واجهة KNX/IP إضافية",
+                                                         "en":  "Requires an additional KNX/IP interface"
+                                                     }
+                                       }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "غرف الفيلات",
+                                     "المداخل الرئيسية",
+                                     "المكاتب وغرف الاجتماعات",
+                                     "التحكم في مشاهد الإنارة"
+                                 ],
+                          "en":  [
+                                     "Villa rooms",
+                                     "Main entrances",
+                                     "Offices and meeting rooms",
+                                     "Lighting scene control"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["غرف الفيلات", "المداخل الرئيسية", "المكاتب وغرف الاجتماعات", "التحكم في مشاهد الإنارة"], "en": ["Villa rooms", "Main entrances", "Offices and meeting rooms", "Lighting scene control"] },
-    "actions": { "quote": true, "add_to_project": true }, "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "motorized-shutter-controller",
-    "name": { "ar": "وحدة تحكم بمحرك الشتر والستائر", "en": "Motorized Shutter & Curtain Controller" },
-    "category": "curtain-shutter", "connection": "knx",
-    "system_type": { "ar": "تحكم سلكي KNX أو وحدة مرحلات حسب التصميم", "en": "Wired KNX or Relay Module, Design Dependent" },
-    "price": 5300, "price_is_estimate": true,
-    "badge": { "ar": "تحكم فتح وإغلاق", "en": "Open & Close Control" },
-    "image": "assets/products/curtain-motor.svg",
-    "description": { "ar": "وحدة تحكم لحركة الستائر أو الشتر بمحرك، مع أوامر الفتح والإغلاق وإمكانية دمجها بمشاهد المبنى وفق نوع المحرك ومخطط التوصيل.", "en": "A motor controller for curtain or shutter movement, with open/close commands and optional scene integration based on motor type and wiring design." },
-    "app_compatibility": { "ar": "التحكم بالتطبيق يتطلب واجهة للنظام أو وحدة ذكية متوافقة؛ يلزم التأكد من توافق المحرك ومفاتيح نهاية المشوار.", "en": "App control requires a compatible system interface or smart module. Verify motor and limit-switch compatibility." },
-    "features": { "ar": ["أوامر حركة متعاكسة ومتعاشقة", "إمكانية ربط بمشاهد KNX", "مناسبة للشتر أو الستائر حسب المحرك"], "en": ["Interlocked directional movement", "Optional KNX scene integration", "For shutters or curtains subject to motor type"] },
-    "specifications": {
-      "motor": { "label": { "ar": "المحرك", "en": "Motor" }, "value": { "ar": "يجب مطابقته مع الوحدة", "en": "Must match the controller" } },
-      "control": { "label": { "ar": "الأوامر", "en": "Commands" }, "value": { "ar": "فتح / إيقاف / إغلاق", "en": "Open / Stop / Close" } },
-      "integration": { "label": { "ar": "الدمج", "en": "Integration" }, "value": { "ar": "KNX أو مرحلات حسب المخطط", "en": "KNX or relays per design" } }
+    {
+        "id":  "motorized-shutter-controller",
+        "name":  {
+                     "ar":  "وحدة تحكم بمحرك الشتر والستائر",
+                     "en":  "Motorized Shutter \u0026 Curtain Controller"
+                 },
+        "category":  "curtain-shutter",
+        "connection":  "knx",
+        "system_type":  {
+                            "ar":  "تحكم سلكي KNX أو وحدة مرحلات حسب التصميم",
+                            "en":  "Wired KNX or Relay Module, Design Dependent"
+                        },
+        "price":  5300,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "تحكم فتح وإغلاق",
+                      "en":  "Open \u0026 Close Control"
+                  },
+        "image":  "assets/products/prod-shutter-ctrl.jpg",
+        "description":  {
+                            "ar":  "وحدة تحكم لحركة الستائر أو الشتر بمحرك، مع أوامر الفتح والإغلاق وإمكانية دمجها بمشاهد المبنى وفق نوع المحرك ومخطط التوصيل.",
+                            "en":  "A motor controller for curtain or shutter movement, with open/close commands and optional scene integration based on motor type and wiring design."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "التحكم بالتطبيق يتطلب واجهة للنظام أو وحدة ذكية متوافقة؛ يلزم التأكد من توافق المحرك ومفاتيح نهاية المشوار.",
+                                  "en":  "App control requires a compatible system interface or smart module. Verify motor and limit-switch compatibility."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "أوامر حركة متعاكسة ومتعاشقة",
+                                    "إمكانية ربط بمشاهد KNX",
+                                    "مناسبة للشتر أو الستائر حسب المحرك"
+                                ],
+                         "en":  [
+                                    "Interlocked directional movement",
+                                    "Optional KNX scene integration",
+                                    "For shutters or curtains subject to motor type"
+                                ]
+                     },
+        "specifications":  {
+                               "motor":  {
+                                             "label":  {
+                                                           "ar":  "المحرك",
+                                                           "en":  "Motor"
+                                                       },
+                                             "value":  {
+                                                           "ar":  "يجب مطابقته مع الوحدة",
+                                                           "en":  "Must match the controller"
+                                                       }
+                                         },
+                               "control":  {
+                                               "label":  {
+                                                             "ar":  "الأوامر",
+                                                             "en":  "Commands"
+                                                         },
+                                               "value":  {
+                                                             "ar":  "فتح / إيقاف / إغلاق",
+                                                             "en":  "Open / Stop / Close"
+                                                         }
+                                           },
+                               "integration":  {
+                                                   "label":  {
+                                                                 "ar":  "الدمج",
+                                                                 "en":  "Integration"
+                                                             },
+                                                   "value":  {
+                                                                 "ar":  "KNX أو مرحلات حسب المخطط",
+                                                                 "en":  "KNX or relays per design"
+                                                             }
+                                               }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "شتر واجهات الفيلات",
+                                     "ستائر غرف النوم",
+                                     "مكاتب وقاعات",
+                                     "مشاهد تحكم للمباني"
+                                 ],
+                          "en":  [
+                                     "Villa facade shutters",
+                                     "Bedroom curtains",
+                                     "Offices and halls",
+                                     "Building control scenes"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["شتر واجهات الفيلات", "ستائر غرف النوم", "مكاتب وقاعات", "مشاهد تحكم للمباني"], "en": ["Villa facade shutters", "Bedroom curtains", "Offices and halls", "Building control scenes"] },
-    "actions": { "quote": true, "add_to_project": true }, "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "bms-room-temperature-sensor",
-    "name": { "ar": "حساس حرارة الغرفة لنظام BMS", "en": "BMS Room Temperature Sensor" },
-    "category": "bms-ddc", "connection": "wired",
-    "system_type": { "ar": "حساس سلكي — تكامل DDC حسب المدخل", "en": "Wired Sensor — DDC Input Dependent" },
-    "price": 1850, "price_is_estimate": true,
-    "badge": { "ar": "قياس ومراقبة الغرف", "en": "Room Monitoring" },
-    "image": "assets/products/bms-panel.svg",
-    "description": { "ar": "حساس قياس لدرجة حرارة الغرفة لربطه بوحدة تحكم أو لوحة DDC متوافقة، ويختار نوع الإشارة ومكان التركيب وفق مخطط نظام التكييف والمبنى.", "en": "A room temperature sensor for a compatible DDC controller or panel. Signal type and location should follow the HVAC and building-control design." },
-    "app_compatibility": { "ar": "عرض القراءات عبر التطبيق يتطلب ربط الحساس بوحدة DDC ومنصة BMS ذات واجهة مستخدم.", "en": "App viewing requires the sensor to connect to a DDC controller and a BMS platform with a user interface." },
-    "features": { "ar": ["قراءة حرارة منطقة الغرفة", "أنواع خرج متعددة حسب الموديل", "مناسب للربط بنظام BMS"], "en": ["Room-zone temperature measurement", "Multiple output types depending on model", "Suitable for BMS integration"] },
-    "specifications": {
-      "signal": { "label": { "ar": "نوع الإشارة", "en": "Signal type" }, "value": { "ar": "يحدد حسب الموديل ومدخل DDC", "en": "Model and DDC input dependent" } },
-      "mounting": { "label": { "ar": "التركيب", "en": "Mounting" }, "value": { "ar": "جداري داخل المنطقة المقاسة", "en": "Wall-mounted in the measured zone" } },
-      "display": { "label": { "ar": "واجهة التطبيق", "en": "App interface" }, "value": { "ar": "من خلال منصة BMS متوافقة", "en": "Through a compatible BMS platform" } }
+    {
+        "id":  "bms-room-temperature-sensor",
+        "name":  {
+                     "ar":  "حساس حرارة الغرفة لنظام BMS",
+                     "en":  "BMS Room Temperature Sensor"
+                 },
+        "category":  "bms-ddc",
+        "connection":  "wired",
+        "system_type":  {
+                            "ar":  "حساس سلكي — تكامل DDC حسب المدخل",
+                            "en":  "Wired Sensor — DDC Input Dependent"
+                        },
+        "price":  1850,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "قياس ومراقبة الغرف",
+                      "en":  "Room Monitoring"
+                  },
+        "image":  "assets/products/prod-bms-temp.jpg",
+        "description":  {
+                            "ar":  "حساس قياس لدرجة حرارة الغرفة لربطه بوحدة تحكم أو لوحة DDC متوافقة، ويختار نوع الإشارة ومكان التركيب وفق مخطط نظام التكييف والمبنى.",
+                            "en":  "A room temperature sensor for a compatible DDC controller or panel. Signal type and location should follow the HVAC and building-control design."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "عرض القراءات عبر التطبيق يتطلب ربط الحساس بوحدة DDC ومنصة BMS ذات واجهة مستخدم.",
+                                  "en":  "App viewing requires the sensor to connect to a DDC controller and a BMS platform with a user interface."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "قراءة حرارة منطقة الغرفة",
+                                    "أنواع خرج متعددة حسب الموديل",
+                                    "مناسب للربط بنظام BMS"
+                                ],
+                         "en":  [
+                                    "Room-zone temperature measurement",
+                                    "Multiple output types depending on model",
+                                    "Suitable for BMS integration"
+                                ]
+                     },
+        "specifications":  {
+                               "signal":  {
+                                              "label":  {
+                                                            "ar":  "نوع الإشارة",
+                                                            "en":  "Signal type"
+                                                        },
+                                              "value":  {
+                                                            "ar":  "يحدد حسب الموديل ومدخل DDC",
+                                                            "en":  "Model and DDC input dependent"
+                                                        }
+                                          },
+                               "mounting":  {
+                                                "label":  {
+                                                              "ar":  "التركيب",
+                                                              "en":  "Mounting"
+                                                          },
+                                                "value":  {
+                                                              "ar":  "جداري داخل المنطقة المقاسة",
+                                                              "en":  "Wall-mounted in the measured zone"
+                                                          }
+                                            },
+                               "display":  {
+                                               "label":  {
+                                                             "ar":  "واجهة التطبيق",
+                                                             "en":  "App interface"
+                                                         },
+                                               "value":  {
+                                                             "ar":  "من خلال منصة BMS متوافقة",
+                                                             "en":  "Through a compatible BMS platform"
+                                                         }
+                                           }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "غرف المكاتب",
+                                     "الفيلات والمنازل",
+                                     "غرف الاجتماعات",
+                                     "مناطق التكييف المستقلة"
+                                 ],
+                          "en":  [
+                                     "Office rooms",
+                                     "Villas and homes",
+                                     "Meeting rooms",
+                                     "Individually controlled HVAC zones"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["غرف المكاتب", "الفيلات والمنازل", "غرف الاجتماعات", "مناطق التكييف المستقلة"], "en": ["Office rooms", "Villas and homes", "Meeting rooms", "Individually controlled HVAC zones"] },
-    "actions": { "quote": true, "add_to_project": true }, "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "network-video-recorder-8ch",
-    "name": { "ar": "مسجل كاميرات شبكي 8 قنوات", "en": "8-Channel Network Video Recorder" },
-    "category": "cctv-security", "connection": "poe",
-    "system_type": { "ar": "مسجل IP — ربط شبكة وتطبيق حسب الموديل", "en": "IP Recorder — Network and App Support by Model" },
-    "price": 9200, "price_is_estimate": true,
-    "badge": { "ar": "تسجيل ومراجعة محلية", "en": "Local Recording & Review" },
-    "image": "assets/products/cctv-camera.svg",
-    "description": { "ar": "مسجل فيديو شبكي لإدارة قنوات كاميرات IP المتوافقة والتسجيل والمراجعة، مع مراعاة توافق الكاميرات والسعة التخزينية وسياسة الوصول عن بُعد.", "en": "A network video recorder for managing compatible IP cameras and reviewing footage. Verify camera compatibility, storage capacity, and remote-access policy." },
-    "app_compatibility": { "ar": "المشاهدة عن بُعد تعتمد على برنامج الشركة وإعداد الشبكة الآمن؛ يلزم تغيير بيانات الدخول الافتراضية وتحديث الجهاز دوريًا.", "en": "Remote viewing depends on vendor software and secure network setup. Change default credentials and keep the device updated." },
-    "features": { "ar": ["إدارة عدة قنوات كاميرات", "تسجيل ومراجعة وفق التخزين", "واجهة تطبيق عند دعم الشركة والموديل"], "en": ["Manages multiple camera channels", "Recording and playback subject to storage", "App interface when supported by brand and model"] },
-    "specifications": {
-      "channels": { "label": { "ar": "القنوات", "en": "Channels" }, "value": { "ar": "حتى 8 (تأكد من مواصفات الطراز)", "en": "Up to 8 (confirm exact model)" } },
-      "storage": { "label": { "ar": "التخزين", "en": "Storage" }, "value": { "ar": "السعة ونوع القرص حسب الموديل", "en": "Drive type and capacity vary by model" } },
-      "network": { "label": { "ar": "الوصول", "en": "Access" }, "value": { "ar": "تطبيق الشركة بعد الإعداد الآمن", "en": "Vendor app after secure setup" } }
+    {
+        "id":  "network-video-recorder-8ch",
+        "name":  {
+                     "ar":  "مسجل كاميرات شبكي 8 قنوات",
+                     "en":  "8-Channel Network Video Recorder"
+                 },
+        "category":  "cctv-security",
+        "connection":  "poe",
+        "system_type":  {
+                            "ar":  "مسجل IP — ربط شبكة وتطبيق حسب الموديل",
+                            "en":  "IP Recorder — Network and App Support by Model"
+                        },
+        "price":  9200,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "تسجيل ومراجعة محلية",
+                      "en":  "Local Recording \u0026 Review"
+                  },
+        "image":  "assets/products/prod-nvr-8ch.jpg",
+        "description":  {
+                            "ar":  "مسجل فيديو شبكي لإدارة قنوات كاميرات IP المتوافقة والتسجيل والمراجعة، مع مراعاة توافق الكاميرات والسعة التخزينية وسياسة الوصول عن بُعد.",
+                            "en":  "A network video recorder for managing compatible IP cameras and reviewing footage. Verify camera compatibility, storage capacity, and remote-access policy."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "المشاهدة عن بُعد تعتمد على برنامج الشركة وإعداد الشبكة الآمن؛ يلزم تغيير بيانات الدخول الافتراضية وتحديث الجهاز دوريًا.",
+                                  "en":  "Remote viewing depends on vendor software and secure network setup. Change default credentials and keep the device updated."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "إدارة عدة قنوات كاميرات",
+                                    "تسجيل ومراجعة وفق التخزين",
+                                    "واجهة تطبيق عند دعم الشركة والموديل"
+                                ],
+                         "en":  [
+                                    "Manages multiple camera channels",
+                                    "Recording and playback subject to storage",
+                                    "App interface when supported by brand and model"
+                                ]
+                     },
+        "specifications":  {
+                               "channels":  {
+                                                "label":  {
+                                                              "ar":  "القنوات",
+                                                              "en":  "Channels"
+                                                          },
+                                                "value":  {
+                                                              "ar":  "حتى 8 (تأكد من مواصفات الطراز)",
+                                                              "en":  "Up to 8 (confirm exact model)"
+                                                          }
+                                            },
+                               "storage":  {
+                                               "label":  {
+                                                             "ar":  "التخزين",
+                                                             "en":  "Storage"
+                                                         },
+                                               "value":  {
+                                                             "ar":  "السعة ونوع القرص حسب الموديل",
+                                                             "en":  "Drive type and capacity vary by model"
+                                                         }
+                                           },
+                               "network":  {
+                                               "label":  {
+                                                             "ar":  "الوصول",
+                                                             "en":  "Access"
+                                                         },
+                                               "value":  {
+                                                             "ar":  "تطبيق الشركة بعد الإعداد الآمن",
+                                                             "en":  "Vendor app after secure setup"
+                                                         }
+                                           }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "منازل وفيلات",
+                                     "المكاتب والاستقبال",
+                                     "مداخل وممرات المباني",
+                                     "أنظمة كاميرات IP"
+                                 ],
+                          "en":  [
+                                     "Homes and villas",
+                                     "Offices and reception",
+                                     "Building entrances and corridors",
+                                     "IP camera systems"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
     },
-    "use_cases": { "ar": ["منازل وفيلات", "المكاتب والاستقبال", "مداخل وممرات المباني", "أنظمة كاميرات IP"], "en": ["Homes and villas", "Offices and reception", "Building entrances and corridors", "IP camera systems"] },
-    "actions": { "quote": true, "add_to_project": true }, "affiliate": { "enabled": false, "url": "" }
-  },
-  {
-    "id": "dual-tech-presence-detector",
-    "name": { "ar": "حساس حضور للمكاتب والممرات", "en": "Office & Corridor Presence Detector" },
-    "category": "motion-sensors", "connection": "pir",
-    "system_type": { "ar": "حساس حضور سلكي — ربط إنارة أو KNX/BMS", "en": "Wired Presence Sensor — Lighting or KNX/BMS Input" },
-    "price": 1450, "price_is_estimate": true,
-    "badge": { "ar": "استشعار للمساحات الداخلية", "en": "Indoor Presence Detection" },
-    "image": "assets/products/motion-sensor.svg",
-    "description": { "ar": "حساس حضور لتشغيل أو إدارة الإنارة في المساحات الداخلية، ويحدد نوع الاستشعار والتغطية وزمن التأخير حسب الموديل ومخطط الاستخدام.", "en": "An occupancy sensor for lighting control in indoor areas. Detection technology, coverage, and time delay depend on model and application design." },
-    "app_compatibility": { "ar": "لا يتصل التطبيق بالحساس مباشرة عادةً؛ يتطلب وحدة تحكم أو بوابة متوافقة لعرض الحالة والتحكم بها.", "en": "The sensor usually does not connect directly to an app; a compatible controller or gateway is needed for status and control." },
-    "features": { "ar": ["تشغيل تلقائي للإنارة", "خيارات سقفية أو جدارية حسب الموديل", "إمكانية دمج مع KNX أو BMS"], "en": ["Automatic lighting control", "Ceiling or wall options by model", "Optional KNX or BMS integration"] },
-    "specifications": {
-      "sensor": { "label": { "ar": "نوع الاستشعار", "en": "Sensing type" }, "value": { "ar": "يحدد حسب الموديل (PIR أو غيره)", "en": "Model-dependent (PIR or other)" } },
-      "coverage": { "label": { "ar": "نطاق التغطية", "en": "Coverage" }, "value": { "ar": "حسب العدسة والارتفاع ومخطط المكان", "en": "Depends on lens, mounting height, and room layout" } },
-      "integration": { "label": { "ar": "التكامل", "en": "Integration" }, "value": { "ar": "دخل نظام أو دائرة إنارة حسب الطراز", "en": "System input or lighting circuit by model" } }
-    },
-    "use_cases": { "ar": ["المكاتب ومساحات العمل", "المداخل والسلالم", "الممرات ودورات المياه", "غرف الخدمات"], "en": ["Offices and workspaces", "Entrances and staircases", "Corridors and washrooms", "Service rooms"] },
-    "actions": { "quote": true, "add_to_project": true }, "affiliate": { "enabled": false, "url": "" }
-  }
+    {
+        "id":  "dual-tech-presence-detector",
+        "name":  {
+                     "ar":  "حساس حضور للمكاتب والممرات",
+                     "en":  "Office \u0026 Corridor Presence Detector"
+                 },
+        "category":  "motion-sensors",
+        "connection":  "pir",
+        "system_type":  {
+                            "ar":  "حساس حضور سلكي — ربط إنارة أو KNX/BMS",
+                            "en":  "Wired Presence Sensor — Lighting or KNX/BMS Input"
+                        },
+        "price":  1450,
+        "price_is_estimate":  true,
+        "badge":  {
+                      "ar":  "استشعار للمساحات الداخلية",
+                      "en":  "Indoor Presence Detection"
+                  },
+        "image":  "assets/products/prod-presence-detector.jpg",
+        "description":  {
+                            "ar":  "حساس حضور لتشغيل أو إدارة الإنارة في المساحات الداخلية، ويحدد نوع الاستشعار والتغطية وزمن التأخير حسب الموديل ومخطط الاستخدام.",
+                            "en":  "An occupancy sensor for lighting control in indoor areas. Detection technology, coverage, and time delay depend on model and application design."
+                        },
+        "app_compatibility":  {
+                                  "ar":  "لا يتصل التطبيق بالحساس مباشرة عادةً؛ يتطلب وحدة تحكم أو بوابة متوافقة لعرض الحالة والتحكم بها.",
+                                  "en":  "The sensor usually does not connect directly to an app; a compatible controller or gateway is needed for status and control."
+                              },
+        "features":  {
+                         "ar":  [
+                                    "تشغيل تلقائي للإنارة",
+                                    "خيارات سقفية أو جدارية حسب الموديل",
+                                    "إمكانية دمج مع KNX أو BMS"
+                                ],
+                         "en":  [
+                                    "Automatic lighting control",
+                                    "Ceiling or wall options by model",
+                                    "Optional KNX or BMS integration"
+                                ]
+                     },
+        "specifications":  {
+                               "sensor":  {
+                                              "label":  {
+                                                            "ar":  "نوع الاستشعار",
+                                                            "en":  "Sensing type"
+                                                        },
+                                              "value":  {
+                                                            "ar":  "يحدد حسب الموديل (PIR أو غيره)",
+                                                            "en":  "Model-dependent (PIR or other)"
+                                                        }
+                                          },
+                               "coverage":  {
+                                                "label":  {
+                                                              "ar":  "نطاق التغطية",
+                                                              "en":  "Coverage"
+                                                          },
+                                                "value":  {
+                                                              "ar":  "حسب العدسة والارتفاع ومخطط المكان",
+                                                              "en":  "Depends on lens, mounting height, and room layout"
+                                                          }
+                                            },
+                               "integration":  {
+                                                   "label":  {
+                                                                 "ar":  "التكامل",
+                                                                 "en":  "Integration"
+                                                             },
+                                                   "value":  {
+                                                                 "ar":  "دخل نظام أو دائرة إنارة حسب الطراز",
+                                                                 "en":  "System input or lighting circuit by model"
+                                                             }
+                                               }
+                           },
+        "use_cases":  {
+                          "ar":  [
+                                     "المكاتب ومساحات العمل",
+                                     "المداخل والسلالم",
+                                     "الممرات ودورات المياه",
+                                     "غرف الخدمات"
+                                 ],
+                          "en":  [
+                                     "Offices and workspaces",
+                                     "Entrances and staircases",
+                                     "Corridors and washrooms",
+                                     "Service rooms"
+                                 ]
+                      },
+        "actions":  {
+                        "quote":  true,
+                        "add_to_project":  true
+                    },
+        "affiliate":  {
+                          "enabled":  false,
+                          "url":  ""
+                      }
+    }
 ]
-
