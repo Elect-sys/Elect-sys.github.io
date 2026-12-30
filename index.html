@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ELECTRICAL-SYSTEMS | Powering Your World — Ahmed Mahran Gharabil</title>
-  <meta name="description" content="ELECTRICAL-SYSTEMS — Expert electrical engineering, KNX/DALI/BMS smart automation, smart products catalog, MDB/PLC panels, architectural lighting, earthing, IT/ELV, QA/QC, EV chargers, and Cloud Apps.">
-  <meta property="og:title" content="ELECTRICAL-SYSTEMS | Powering Your World">
+  <title>ELECTRICAL-SYSTEMS | نُضيء عالمك — مهندس أحمد غرابيل</title>
+  <meta name="description" content="ELECTRICAL-SYSTEMS — الهندسة الكهربائية، أنظمة المنازل الذكية KNX/DALI/BMS، لوحات القوى والتحكم، كتالوج المنتجات الذكية، والتطبيقات السحابية بإشراف مهندس أحمد غرابيل.">
+  <meta property="og:title" content="ELECTRICAL-SYSTEMS | Powering Your World — Eng. Ahmed Gharabil">
   <meta property="og:description" content="Precision electrical engineering, KNX smart-home automation, smart products catalog, and Ministry-approved supervision in Egypt, KSA &amp; Kuwait.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0A0A0B">
@@ -32,24 +32,34 @@
       </a>
 
       <nav class="main-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#catalog">Products</a>
-        <a href="./gallery.html">Gallery</a>
-        <a href="#team">Credentials</a>
-        <a href="#apps">Apps &amp; QR</a>
-        <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer">Store ↗</a>
-        <a href="#contact">Contact</a>
+        <a href="#about" data-i18n="nav.about">نبذة عنا</a>
+        <a href="#services" data-i18n="nav.services">الخدمات</a>
+        <a href="#catalog" data-i18n="nav.products">المنتجات</a>
+        <a href="./gallery.html" id="navGalleryLink" data-i18n="nav.gallery">المعرض</a>
+        <a href="#team" data-i18n="nav.credentials">الاعتمادات</a>
+        <a href="#apps" data-i18n="nav.apps">التطبيقات وQR</a>
+        <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" data-i18n="nav.store">المتجر ↗</a>
+        <a href="#contact" data-i18n="nav.contact">تواصل معنا</a>
+
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-pill is-active" data-lang="ar" aria-pressed="true">AR</button>
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
         <button type="button" class="sound-toggle" id="soundToggleBtn" aria-pressed="true" title="Toggle subtle background thunder audio">
           <span class="sound-dot" aria-hidden="true"></span>
           <span class="sound-label">Thunder FX</span>
         </button>
         <button type="button" class="btn-orange js-open-booking" data-service="General Engineering Consultation">
-          Book Now <span class="sq-dot" aria-hidden="true"></span>
+          <span data-i18n="nav.book">احجز الآن</span> <span class="sq-dot" aria-hidden="true"></span>
         </button>
       </nav>
 
       <div class="mobile-actions">
+        <div class="lang-toggle lang-toggle--compact" role="group" aria-label="Language switch mobile">
+          <button type="button" class="lang-pill is-active" data-lang="ar" aria-pressed="true">AR</button>
+          <button type="button" class="lang-pill" data-lang="en" aria-pressed="false">EN</button>
+        </div>
         <button type="button" class="sound-toggle sound-toggle--compact" id="soundToggleMobileBtn" aria-pressed="true" aria-label="Toggle subtle thunder audio">
           <span class="sound-dot" aria-hidden="true"></span>
         </button>
@@ -60,17 +70,17 @@
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#catalog">Smart Products Catalog</a>
-      <a href="./gallery.html">Full Gallery Page</a>
-      <a href="#team">Credentials</a>
-      <a href="#apps">Apps &amp; QR</a>
-      <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer">Beealy Store ↗</a>
-      <a href="#contact">Contact</a>
-      <a href="https://elect-sys.github.io/Sys/?page=home" target="_blank" rel="noopener noreferrer">Full Archive &amp; CV ↗</a>
+      <a href="#about" data-i18n="nav.about">نبذة عنا</a>
+      <a href="#services" data-i18n="nav.services">الخدمات</a>
+      <a href="#catalog" data-i18n="drawer.catalog">كتالوج المنتجات الذكية</a>
+      <a href="./gallery.html" id="drawerGalleryLink" data-i18n="drawer.gallery">صفحة المعرض الكاملة</a>
+      <a href="#team" data-i18n="nav.credentials">الاعتمادات</a>
+      <a href="#apps" data-i18n="nav.apps">التطبيقات وQR</a>
+      <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" data-i18n="drawer.store">متجر Beealy ↗</a>
+      <a href="#contact" data-i18n="nav.contact">تواصل معنا</a>
+      <a href="https://elect-sys.github.io/Sys/?page=home" target="_blank" rel="noopener noreferrer" data-i18n="drawer.archive">الأرشيف والسيرة الذاتية ↗</a>
       <button type="button" class="btn-orange js-open-booking" data-service="General Engineering Consultation">
-        Book Now <span class="sq-dot" aria-hidden="true"></span>
+        <span data-i18n="nav.book">احجز الآن</span> <span class="sq-dot" aria-hidden="true"></span>
       </button>
     </div>
   </header>
@@ -84,21 +94,21 @@
         <div class="hero-beam-right" aria-hidden="true"></div>
         <div class="hero-stage-badge">
           <span class="orange-sq"></span>
-          <span>Saudi Ministry of Energy Approved · MEAC-23-045</span>
+          <span data-i18n="hero.badge">معتمد من وزارة الطاقة السعودية · MEAC-23-045</span>
         </div>
       </div>
 
       <div class="hero-grid">
         <div class="hero-headline-col motion-item" data-motion-dir="-1" data-motion-stagger="0" data-motion-hero="true">
-          <h1>Powering<br>Your World</h1>
-          <p class="hero-supervisor">Led by <strong>Ahmed Mahran Gebril Gharabil</strong> · Senior Electrical Supervisor</p>
+          <h1 data-i18n-html="hero.h1">نُضيء<br>عالمك</h1>
+          <p class="hero-supervisor" data-i18n-html="hero.supervisor">بإشراف: <strong>مهندس أحمد غرابيل</strong> · مشرف كهرباء أول</p>
         </div>
         <div class="hero-copy-col motion-item" data-motion-dir="1" data-motion-stagger="1" data-motion-hero="true">
-          <p>Expert electrical engineering, KNX/DALI/BMS smart automation, power &amp; control panels, smart hardware catalog, and precision installations across Egypt, Saudi Arabia &amp; Kuwait.</p>
+          <p data-i18n="hero.desc">هندسة كهربائية متكاملة، أتمتة المباني الذكية (KNX/DALI/BMS)، لوحات القوى والتحكم، كتالوج المنتجات الذكية، وتنفيذ دقيق في مصر والسعودية والكويت.</p>
           <div class="hero-cta-row">
-            <a href="#services" class="text-cta">Book an Electrician <span class="arrow">→</span></a>
-            <a href="./gallery.html" class="text-cta text-cta--muted">Smart Products Gallery ↗</a>
-            <a href="https://elect-sys.github.io/Sys/?page=home" target="_blank" rel="noopener" class="text-cta text-cta--muted">Full CV &amp; Certificates ↗</a>
+            <a href="#services" class="text-cta" data-i18n-html="hero.ctaServices">احجز مهندس كهرباء <span class="arrow">→</span></a>
+            <a href="./gallery.html" id="heroGalleryLink" class="text-cta text-cta--muted" data-i18n="hero.ctaGallery">معرض المنتجات الذكية ↗</a>
+            <a href="https://elect-sys.github.io/Sys/?page=home" target="_blank" rel="noopener" class="text-cta text-cta--muted" data-i18n="hero.ctaCv">السيرة الذاتية والشهادات ↗</a>
           </div>
         </div>
       </div>
@@ -107,21 +117,21 @@
     <!-- About / Key Metrics -->
     <section class="about-section" id="about">
       <div class="section-header-bar motion-item" data-motion-dir="-1" data-motion-stagger="0">
-        <span class="kicker"><span class="orange-sq"></span> Engineered Precision</span>
+        <span class="kicker"><span class="orange-sq"></span> <span data-i18n="about.kicker">دقة هندسية معتمدة</span></span>
         <span class="kicker-muted">KNX · DALI · BMS · MDB · IT/ELV · EV</span>
       </div>
       <div class="about-grid">
         <div class="about-stat motion-item" data-motion-dir="-1" data-motion-stagger="0">
           <span class="stat-val">15+</span>
-          <span class="stat-label">Years Field Experience across Egypt, Saudi Arabia &amp; Kuwait</span>
+          <span class="stat-label" data-i18n="about.stat1">عاماً من الخبرة الميدانية في مصر والمملكة العربية السعودية والكويت</span>
         </div>
         <div class="about-stat motion-item" data-motion-dir="1" data-motion-stagger="1">
           <span class="stat-val">12+</span>
-          <span class="stat-label">Major Mega-Projects — Playa North Coast, New Capital R7, Jeddah Stadium &amp; Ministry HQ</span>
+          <span class="stat-label" data-i18n="about.stat2">مشروعاً كبرى — بلايا الساحل الشمالي، العاصمة الإدارية R7، استاد جدة، ومقر وزارة الطاقة</span>
         </div>
         <div class="about-stat motion-item" data-motion-dir="-1" data-motion-stagger="2">
           <span class="stat-val">100%</span>
-          <span class="stat-label">QA/QC &amp; Saudi Ministry of Energy Approved Supervision (Very Good / Suitable)</span>
+          <span class="stat-label" data-i18n="about.stat3">معايير الجودة QA/QC واعتماد وزارة الطاقة السعودية (تقييم جيد جداً / مناسب)</span>
         </div>
       </div>
     </section>
@@ -129,8 +139,8 @@
     <!-- Services Section (Real Photos + EGP Pricing) -->
     <section class="services-section" id="services">
       <div class="section-header-bar motion-item" data-motion-dir="-1" data-motion-stagger="0">
-        <span class="kicker"><span class="orange-sq"></span> Services &amp; EGP Rates</span>
-        <h2 class="section-title-sm">Precision Installations (100 – 150 ج.م / ساعة)</h2>
+        <span class="kicker"><span class="orange-sq"></span> <span data-i18n="services.kicker">الخدمات والتسعير بالجنيه المصري</span></span>
+        <h2 class="section-title-sm" data-i18n="services.title">تركيبات هندسية دقيقة (100 – 150 ج.م / ساعة)</h2>
       </div>
 
       <div class="service-list">
@@ -139,13 +149,13 @@
             <img src="./assets/photos/srv_knx_dali.jpg" alt="KNX and DALI Smart Building Automation actuators and touch keypad" loading="lazy">
           </div>
           <div class="service-info">
-            <h3>KNX Smart Home &amp; Building Automation (KNX · DALI · BMS)</h3>
-            <p class="service-desc">Installation, wiring, and commissioning of DIN-rail KNX actuators, DALI lighting gateways, smart touch keypads, HVAC/shading scenes, and BMS integration.</p>
+            <h3 data-i18n="srv1.title">أتمتة المنازل والمباني الذكية (KNX · DALI · BMS)</h3>
+            <p class="service-desc" data-i18n="srv1.desc">تركيب وتوصيل وبرمجة مشغلات KNX على قضيب DIN، بوابات إضاءة DALI، لوحات اللمس الذكية، مشاهد التكييف والستائر، والربط مع BMS.</p>
             <div class="service-meta">
-              <span>150 ج.م / ساعة (150 EGP/hr)</span>
-              <span>Turnkey BOQ Available</span>
+              <span data-i18n="srv1.price">150 ج.م / ساعة (150 EGP/hr)</span>
+              <span data-i18n="srv1.meta">تتوفر مقايسات مشاريع كاملة</span>
             </div>
-            <button type="button" class="btn-white js-open-booking" data-service="KNX Smart Home & Building Automation (150 ج.م/ساعة)">Book Now</button>
+            <button type="button" class="btn-white js-open-booking" data-service="KNX Smart Home & Building Automation (150 ج.م/ساعة)" data-i18n="btn.bookNow">احجز الآن</button>
           </div>
         </article>
 
@@ -154,13 +164,13 @@
             <img src="./assets/photos/srv_control_panels.jpg" alt="Power Distribution and Control Panels MDB SMDB PLC VFD" loading="lazy">
           </div>
           <div class="service-info">
-            <h3>Power &amp; Control Panels (MDB · SMDB · PLC · VFD)</h3>
-            <p class="service-desc">Assembly, termination, busbar dressing, and commissioning of MDB/SMDB power boards, industrial control cabinets, VFD drives, and 4–20 mA PLC loops.</p>
+            <h3 data-i18n="srv2.title">لوحات القوى والتحكم (MDB · SMDB · PLC · VFD)</h3>
+            <p class="service-desc" data-i18n="srv2.desc">تجميع وتوصيل وتنظيم البارات النحاسية واختبار لوحات التوزيع الرئيسية والفرعية، خزائن التحكم الصناعية، محركات التردد VFD، وحلقات PLC (4-20 mA).</p>
             <div class="service-meta">
-              <span>150 ج.م / ساعة (150 EGP/hr)</span>
-              <span>Specialist Panel Execution</span>
+              <span data-i18n="srv2.price">150 ج.م / ساعة (150 EGP/hr)</span>
+              <span data-i18n="srv2.meta">تنفيذ وإشراف لوحات متخصص</span>
             </div>
-            <button type="button" class="btn-white js-open-booking" data-service="Power & Control Panels MDB/PLC/VFD (150 ج.م/ساعة)">Book Now</button>
+            <button type="button" class="btn-white js-open-booking" data-service="Power & Control Panels MDB/PLC/VFD (150 ج.م/ساعة)" data-i18n="btn.bookNow">احجز الآن</button>
           </div>
         </article>
 
@@ -169,13 +179,13 @@
             <img src="./assets/photos/srv_lighting.jpg" alt="Architectural Linear LED and Custom Lighting Design" loading="lazy">
           </div>
           <div class="service-info">
-            <h3>Architectural Lighting, First-Fix &amp; Finishing</h3>
-            <p class="service-desc">Precision installation of recessed linear LED profiles, magnetic track spotlights, architectural luminaires, conduit rough-in, and scheduled villa/commercial maintenance.</p>
+            <h3 data-i18n="srv3.title">الإنارة المعمارية والتأسيس والتشطيبات</h3>
+            <p class="service-desc" data-i18n="srv3.desc">تركيب دقيق لبروفايلات الليد الغاطسة، كشافات التراك المغناطيسي، وحدات الإضاءة المعمارية، التأسيس الكهربائي، والصيانة الدورية للفلل والمحلات.</p>
             <div class="service-meta">
-              <span>100 ج.م / ساعة (100 EGP/hr)</span>
-              <span>Installation &amp; Maintenance</span>
+              <span data-i18n="srv3.price">100 ج.م / ساعة (100 EGP/hr)</span>
+              <span data-i18n="srv3.meta">تركيب وصيانة وتأسيس</span>
             </div>
-            <button type="button" class="btn-white js-open-booking" data-service="Architectural Lighting & Finishing (100 ج.م/ساعة)">Book Now</button>
+            <button type="button" class="btn-white js-open-booking" data-service="Architectural Lighting & Finishing (100 ج.م/ساعة)" data-i18n="btn.bookNow">احجز الآن</button>
           </div>
         </article>
 
@@ -184,13 +194,13 @@
             <img src="./assets/photos/srv_earthing.jpg" alt="Copper Earthing Busbars and Surge Lightning Protection System" loading="lazy">
           </div>
           <div class="service-info">
-            <h3>Earthing &amp; Lightning Protection Systems (Earthing &amp; SPD)</h3>
-            <p class="service-desc">Copper earthing busbars, grounding rods and clamps, braided copper straps, air terminals, surge protection devices (SPD), and earth resistance verification.</p>
+            <h3 data-i18n="srv4.title">أنظمة التأريض والحماية من الصواعق (Earthing &amp; SPD)</h3>
+            <p class="service-desc" data-i18n="srv4.desc">تجهيز بارات التأريض النحاسية، أوتاد ومرابط التأريض، الضفائر النحاسية، مانعات الصواعق، موانع الاندفاع المفاجئ SPD، وقياس مقاومة الأرضي.</p>
             <div class="service-meta">
-              <span>150 ج.م / ساعة (150 EGP/hr)</span>
-              <span>Bahra &amp; Code Compliant</span>
+              <span data-i18n="srv4.price">150 ج.م / ساعة (150 EGP/hr)</span>
+              <span data-i18n="srv4.meta">مطابق لكود بحرة والمواصفات</span>
             </div>
-            <button type="button" class="btn-white js-open-booking" data-service="Earthing & Lightning Protection SPD (150 ج.م/ساعة)">Book Now</button>
+            <button type="button" class="btn-white js-open-booking" data-service="Earthing & Lightning Protection SPD (150 ج.م/ساعة)" data-i18n="btn.bookNow">احجز الآن</button>
           </div>
         </article>
 
@@ -199,13 +209,13 @@
             <img src="./assets/photos/srv_it_elv.jpg" alt="IT Networks and ELV Structured Cabling Server Rack" loading="lazy">
           </div>
           <div class="service-info">
-            <h3>IT Networks &amp; ELV Structured Cabling</h3>
-            <p class="service-desc">Cat6A copper and fiber-optic cabling, network rack dressing, patch panel termination, PoE switches, CCTV, access control, and ELV integration.</p>
+            <h3 data-i18n="srv5.title">شبكات المعلومات والتيار الخفيف (IT Networks &amp; ELV)</h3>
+            <p class="service-desc" data-i18n="srv5.desc">تمديد كابلات Cat6A والألياف البصرية، تنظيم راكات الشبكات وPatch Panels، سويتشات PoE، كاميرات المراقبة، التحكم بالدخول، وتكامل الأنظمة.</p>
             <div class="service-meta">
-              <span>150 ج.م / ساعة (150 EGP/hr)</span>
-              <span>Structured IT &amp; ELV</span>
+              <span data-i18n="srv5.price">150 ج.م / ساعة (150 EGP/hr)</span>
+              <span data-i18n="srv5.meta">بنية شبكية وتيار خفيف</span>
             </div>
-            <button type="button" class="btn-white js-open-booking" data-service="IT Networks & ELV Cabling (150 ج.م/ساعة)">Book Now</button>
+            <button type="button" class="btn-white js-open-booking" data-service="IT Networks & ELV Cabling (150 ج.م/ساعة)" data-i18n="btn.bookNow">احجز الآن</button>
           </div>
         </article>
 
@@ -214,13 +224,13 @@
             <img src="./assets/photos/srv_qa_qc.jpg" alt="Electrical Inspection Megger Testing and QA/QC Commissioning" loading="lazy">
           </div>
           <div class="service-info">
-            <h3>Electrical Inspection, Testing &amp; QA/QC Handover</h3>
-            <p class="service-desc">Insulation resistance (Megger), continuity and load testing, shop drawing verification, BOQ material take-offs, and consultant handover documentation.</p>
+            <h3 data-i18n="srv6.title">الفحص الهندسي واختبارات التشغيل (QA/QC &amp; Testing)</h3>
+            <p class="service-desc" data-i18n="srv6.desc">اختبارات مقاومة العزل (Megger) والاستمرارية والأحمال، مراجعة المخططات التنفيذية Shop Drawings، حصر الكميات BOQ، وإعداد ملفات التسليم للاستشاري.</p>
             <div class="service-meta">
-              <span>150 ج.م / ساعة (150 EGP/hr)</span>
-              <span>QA/QC &amp; Handover</span>
+              <span data-i18n="srv6.price">150 ج.م / ساعة (150 EGP/hr)</span>
+              <span data-i18n="srv6.meta">فحص وتسليم استشاري</span>
             </div>
-            <button type="button" class="btn-white js-open-booking" data-service="Electrical Inspection & QA/QC Testing (150 ج.م/ساعة)">Book Now</button>
+            <button type="button" class="btn-white js-open-booking" data-service="Electrical Inspection & QA/QC Testing (150 ج.م/ساعة)" data-i18n="btn.bookNow">احجز الآن</button>
           </div>
         </article>
 
@@ -229,132 +239,132 @@
             <img src="./assets/photos/srv_ev_charger.jpg" alt="Smart Wall-Mounted EV Charger Station with Burnt Orange LED" loading="lazy">
           </div>
           <div class="service-info">
-            <h3>EV Charger &amp; Smart Load Management</h3>
-            <p class="service-desc">Dedicated Level 2 &amp; smart load-balanced EV charging stations with dedicated RCD/RCBO protection for private residences and commercial garages.</p>
+            <h3 data-i18n="srv7.title">شواحن السيارات الكهربائية وإدارة الأحمال الذكية</h3>
+            <p class="service-desc" data-i18n="srv7.desc">تركيب محطات شحن السيارات الكهربائية Level 2 مع موازنة الأحمال الذكية وحماية RCD/RCBO مخصصة للمنازل والجراجات التجارية.</p>
             <div class="service-meta">
-              <span>150 ج.م / ساعة (150 EGP/hr)</span>
-              <span>Home &amp; Commercial EV</span>
+              <span data-i18n="srv7.price">150 ج.م / ساعة (150 EGP/hr)</span>
+              <span data-i18n="srv7.meta">شواحن منزلية وتجارية</span>
             </div>
-            <button type="button" class="btn-white js-open-booking" data-service="EV Charger Installation (150 ج.م/ساعة)">Book Now</button>
+            <button type="button" class="btn-white js-open-booking" data-service="EV Charger Installation (150 ج.م/ساعة)" data-i18n="btn.bookNow">احجز الآن</button>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- NEW SECTION (from الجديد): Smart Systems Products Catalog & Beealy Store -->
+    <!-- Smart Systems Products Catalog & Beealy Store -->
     <section class="catalog-section" id="catalog">
       <div class="section-header-bar motion-item" data-motion-dir="-1" data-motion-stagger="0">
-        <span class="kicker"><span class="orange-sq"></span> كتالوج منتجات الأنظمة الذكية · Smart Catalog</span>
+        <span class="kicker"><span class="orange-sq"></span> <span data-i18n="cat.kicker">كتالوج منتجات الأنظمة الذكية</span></span>
         <div class="catalog-top-actions">
-          <a href="./gallery.html" class="btn-white">عرض المعرض الكامل ←</a>
+          <a href="./gallery.html" id="catGalleryLink" class="btn-white" data-i18n="cat.openGallery">عرض المعرض الكامل ←</a>
           <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" class="btn-orange">
-            متجر Beealy <span class="sq-dot" aria-hidden="true"></span>
+            <span data-i18n="cat.storeBtn">متجر Beealy</span> <span class="sq-dot" aria-hidden="true"></span>
           </a>
         </div>
       </div>
 
       <div class="catalog-controls motion-item" data-motion-dir="1" data-motion-stagger="0">
-        <input type="search" id="homeCatalogSearch" class="catalog-search-input" placeholder="ابحث في المنتجات الذكية (KNX, DALI, Wi-Fi, BMS, CCTV)..." aria-label="Search smart products">
+        <input type="search" id="homeCatalogSearch" class="catalog-search-input" data-i18n-placeholder="cat.searchPlaceholder" placeholder="ابحث في المنتجات الذكية (KNX, DALI, Wi-Fi, BMS, CCTV)..." aria-label="Search smart products">
         <div class="catalog-chip-bar" id="homeCatalogFilters" role="tablist" aria-label="Filter smart products">
-          <button type="button" class="cat-chip is-active" data-cat="all">الكل</button>
-          <button type="button" class="cat-chip" data-cat="app-remote">Wi-Fi / App</button>
+          <button type="button" class="cat-chip is-active" data-cat="all" data-i18n="cat.all">الكل</button>
+          <button type="button" class="cat-chip" data-cat="app-remote" data-i18n="cat.wifi">تحكم بالتطبيق / Wi-Fi</button>
           <button type="button" class="cat-chip" data-cat="knx">KNX</button>
           <button type="button" class="cat-chip" data-cat="dali">DALI</button>
-          <button type="button" class="cat-chip" data-cat="curtain-shutter">ستائر وشتر</button>
+          <button type="button" class="cat-chip" data-cat="curtain-shutter" data-i18n="cat.curtain">ستائر وشتر</button>
           <button type="button" class="cat-chip" data-cat="bms-ddc">BMS / DDC</button>
-          <button type="button" class="cat-chip" data-cat="cctv-security">كاميرات CCTV</button>
-          <button type="button" class="cat-chip" data-cat="networking-wifi">شبكات Wi-Fi</button>
-          <button type="button" class="cat-chip" data-cat="motion-sensors">حساسات حركة</button>
+          <button type="button" class="cat-chip" data-cat="cctv-security" data-i18n="cat.cctv">كاميرات CCTV</button>
+          <button type="button" class="cat-chip" data-cat="networking-wifi" data-i18n="cat.net">شبكات Wi-Fi</button>
+          <button type="button" class="cat-chip" data-cat="motion-sensors" data-i18n="cat.pir">حساسات حركة</button>
         </div>
       </div>
 
-      <p class="catalog-count-line" id="homeCatalogStatus">Loading smart catalog...</p>
+      <p class="catalog-count-line" id="homeCatalogStatus">جاري تحميل الكتالوج السحابي...</p>
       <div class="catalog-cards-grid" id="homeCatalogGrid"></div>
     </section>
 
     <!-- Verified Highlights (Sparks of Praise) -->
     <section class="testimonials-section">
-      <p class="eyebrow-center motion-item" data-motion-dir="-1" data-motion-stagger="0">Verified Approvals &amp; Project Highlights</p>
+      <p class="eyebrow-center motion-item" data-motion-dir="-1" data-motion-stagger="0" data-i18n="quotes.eyebrow">اعتمادات موثقة وإنجازات ميدانية</p>
       <div class="quotes-stack">
         <blockquote class="quote-item motion-item" data-motion-dir="-1" data-motion-stagger="0">
-          <cite><span class="orange-sq"></span> Saudi Ministry of Energy &amp; Consultancy Group (MEAC-23-045 · WAJA Co.)</cite>
-          <p>“Approved Senior Electrical Supervisor for the Ministry of Energy HQ Fit-Out Project in Dhahran — Overall Rating: Very Good / Suitable.”</p>
+          <cite><span class="orange-sq"></span> <span data-i18n="q1.cite">وزارة الطاقة السعودية والمجموعة الاستشارية (MEAC-23-045 · شركة وجا)</span></cite>
+          <p data-i18n="q1.text">«اعتماد رسمي كمشرف كهرباء لمشروع تجهيز مبنى وزارة الطاقة بالظهران — التقييم العام: جيد جداً / مناسب.»</p>
         </blockquote>
         <blockquote class="quote-item motion-item" data-motion-dir="1" data-motion-stagger="1">
-          <cite><span class="orange-sq"></span> CRCC-SAMA / Al-Mannai Co. — Jeddah Stadium &amp; Villages</cite>
-          <p>“Precision supervision of electrical packages, shop drawings, earthing systems, and Bahra Cables lightning protection compliance.”</p>
+          <cite><span class="orange-sq"></span> <span data-i18n="q2.cite">CRCC-SAMA / شركة المناعي — استاد جدة والقرى المحيطة</span></cite>
+          <p data-i18n="q2.text">«إشراف دقيق على حزم الأعمال الكهربائية، المخططات التنفيذية، أنظمة التأريض، والالتزام بمعايير كابلات بحرة للحماية من الصواعق.»</p>
         </blockquote>
         <blockquote class="quote-item motion-item" data-motion-dir="-1" data-motion-stagger="2">
-          <cite><span class="orange-sq"></span> ANDMAR / PETCO / El Salam — Major Infrastructure (EG / KSA / KW)</cite>
-          <p>“15+ years delivering Playa North Coast, New Capital R7, Hyde Park Fifth Settlement, Palm Hills 6th of October &amp; Damanhour Hospital.”</p>
+          <cite><span class="orange-sq"></span> <span data-i18n="q3.cite">أندمار / بيتكو / السلام — مشاريع كبرى (مصر · السعودية · الكويت)</span></cite>
+          <p data-i18n="q3.text">«أكثر من 15 عاماً في تنفيذ مشروعات بلايا الساحل الشمالي، العاصمة الإدارية R7، هايد بارك التجمع الخامس، بالم هيلز أكتوبر، ومستشفى دمنهور.»</p>
         </blockquote>
       </div>
     </section>
 
     <!-- Credentials & Leadership (3-Column Architectural Grid) -->
     <section class="team-section" id="team">
-      <p class="eyebrow-center motion-item" data-motion-dir="1" data-motion-stagger="0">Leadership, Official Approval &amp; Credentials</p>
+      <p class="eyebrow-center motion-item" data-motion-dir="1" data-motion-stagger="0" data-i18n="team.eyebrow">القيادة والاعتماد الرسمي والشهادات</p>
       <div class="team-grid">
         <div class="team-card motion-item" data-motion-dir="-1" data-motion-stagger="0">
           <div class="team-head">
-            <span class="role"><span class="orange-sq"></span> Senior Electrical Supervisor · 15+ Yrs</span>
-            <h3>Ahmed Mahran Gharabil</h3>
+            <span class="role"><span class="orange-sq"></span> <span data-i18n="team1.role">مشرف كهرباء أول · خبرة +15 سنة</span></span>
+            <h3 data-i18n="team1.name">مهندس أحمد غرابيل</h3>
           </div>
           <div class="team-media">
             <img src="./assets/photos/ministry_of_energy_approval.jpg" alt="Saudi Ministry of Energy Official Approval Document" loading="lazy">
-            <span class="media-tag">Ministry of Energy Approval · 2023</span>
+            <span class="media-tag" data-i18n="team1.tag">اعتماد وزارة الطاقة · 2023</span>
           </div>
         </div>
 
         <div class="team-card motion-item" data-motion-dir="1" data-motion-stagger="1">
           <div class="team-head">
             <span class="role"><span class="orange-sq"></span> KNX · Alison (86%) · Bahra Cables</span>
-            <h3>Certified Automation</h3>
+            <h3 data-i18n="team2.name">أنظمة ذكية معتمدة</h3>
           </div>
           <div class="team-media">
             <img src="./assets/photos/srv_knx_dali.jpg" alt="KNX System Design and DALI Smart Hardware" loading="lazy">
-            <span class="media-tag">KNX System Design · Diploma 2007</span>
+            <span class="media-tag" data-i18n="team2.tag">تصميم KNX · دبلوم صناعي 2007</span>
           </div>
         </div>
 
         <div class="team-card motion-item" data-motion-dir="-1" data-motion-stagger="2">
           <div class="team-head">
-            <span class="role"><span class="orange-sq"></span> Egypt · Saudi Arabia · Kuwait</span>
-            <h3>12+ Mega-Projects</h3>
+            <span class="role"><span class="orange-sq"></span> <span data-i18n="team3.role">مصر · السعودية · الكويت</span></span>
+            <h3 data-i18n="team3.name">+12 مشروعاً كبرى</h3>
           </div>
           <div class="team-media">
             <img src="./assets/photos/hero_pavilion.jpg" alt="Architectural Electrical Engineering Portfolio Showcase" loading="lazy">
-            <a href="https://elect-sys.github.io/Sys/?page=experience" target="_blank" rel="noopener" class="media-tag media-tag--link">View Full CV &amp; Archive ↗</a>
+            <a href="https://elect-sys.github.io/Sys/?page=experience" target="_blank" rel="noopener" class="media-tag media-tag--link" data-i18n="team3.tag">عرض السيرة والأرشيف الكامل ↗</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Cloud-Linked Apps & QR Download Hub (All Platform & Project Apps) -->
+    <!-- Cloud-Linked Apps & QR Download Hub -->
     <section class="apps-section" id="apps">
       <div class="section-header-bar motion-item" data-motion-dir="-1" data-motion-stagger="0">
-        <span class="kicker"><span class="orange-sq"></span> Cloud Ecosystem &amp; Mobile/Desktop Apps</span>
-        <h2 class="section-title-sm">Scan QR to Download Anywhere</h2>
+        <span class="kicker"><span class="orange-sq"></span> <span data-i18n="apps.kicker">المنظومة السحابية وتطبيقات الهاتف والكمبيوتر</span></span>
+        <h2 class="section-title-sm" data-i18n="apps.title">امسح كود QR للتحميل من أي مكان</h2>
       </div>
 
       <div class="cloud-mesh-bar motion-item" data-motion-dir="1" data-motion-stagger="0">
         <div class="cloud-mesh-info">
-          <span class="cloud-status-pill"><span class="orange-sq"></span> Cloud Sync: <strong id="cloudSyncStatus">elect-sys-cloud-v1 · Online</strong></span>
+          <span class="cloud-status-pill"><span class="orange-sq"></span> <span data-i18n="apps.syncLabel">حالة الربط السحابي:</span> <strong id="cloudSyncStatus">elect-sys-cloud-v1 · Online</strong></span>
           <span class="cloud-mesh-links">
-            Linked Nodes:
+            <span data-i18n="apps.nodesLabel">العقد المتصلة:</span>
             <a href="./cloud/apps-manifest.json" target="_blank" rel="noopener">apps-manifest.json</a> ·
             <a href="./cloud/sync.json" target="_blank" rel="noopener">sync.json</a> ·
             <a href="./products.json" target="_blank" rel="noopener">products.json</a> ·
-            <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer">Beealy Store ↗</a> ·
-            <a href="https://elect-sys.github.io/Sys/?page=home" target="_blank" rel="noopener">Portfolio Archive ↗</a>
+            <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" data-i18n="apps.storeLink">متجر Beealy ↗</a> ·
+            <a href="https://elect-sys.github.io/Sys/?page=home" target="_blank" rel="noopener" data-i18n="apps.archiveLink">أرشيف البورتفوليو ↗</a>
           </span>
         </div>
         <div class="hub-qr-box">
           <div class="qr-frame qr-frame--sm" data-qr-url="https://elect-sys.github.io/#apps" aria-label="QR Code for All Apps Hub"></div>
           <div class="hub-qr-meta">
-            <strong>Master Apps QR</strong>
-            <span>Scan to open all 5 apps &amp; store from any device</span>
-            <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/#apps" data-qr-name="elect-sys-apps-hub-qr.svg">Save QR (SVG)</button>
+            <strong data-i18n="apps.masterQrTitle">كود QR المجمع</strong>
+            <span data-i18n="apps.masterQrDesc">امسح لفتح جميع البرامج والمتجر من أي جهاز</span>
+            <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/#apps" data-qr-name="elect-sys-apps-hub-qr.svg" data-i18n="apps.saveQr">حفظ QR (SVG)</button>
           </div>
         </div>
       </div>
@@ -366,19 +376,19 @@
             <img src="./assets/profile/es_logo.png" alt="Electrical Systems Android App" class="app-icon">
             <div>
               <span class="app-badge"><span class="orange-sq"></span> v1.0.0 · 24.6 MB · Android APK</span>
-              <h3>Electrical Systems (Android)</h3>
+              <h3 data-i18n="app1.title">Electrical Systems (أندرويد)</h3>
               <p class="app-pkg">com.electricalsystems.ahmedmahran · Cloud Synced</p>
             </div>
           </div>
-          <p class="app-desc">تطبيق Electrical Systems للأندرويد — يتزامن تلقائياً مع كتالوج المنتجات الذكية (products.json) والخدمات والأسعار بالجنيه المصري.</p>
+          <p class="app-desc" data-i18n="app1.desc">تطبيق Electrical Systems للأندرويد — يتزامن تلقائياً مع كتالوج المنتجات الذكية (products.json) والخدمات والأسعار بالجنيه المصري.</p>
           <div class="app-qr-row">
             <div class="qr-frame" data-qr-url="https://elect-sys.github.io/d/es-android.html" aria-label="QR Code for Electrical Systems Android"></div>
             <div class="app-actions-col">
               <a href="https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/Electrical-Systems-Android.apk" class="btn-orange btn-full" download>
-                تحميل Android APK <span class="sq-dot" aria-hidden="true"></span>
+                <span data-i18n="app1.dl">تحميل Android APK</span> <span class="sq-dot" aria-hidden="true"></span>
               </a>
-              <a href="./d/es-android.html" class="btn-white btn-full" style="text-align:center;">Direct QR Page ↗</a>
-              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/d/es-android.html" data-qr-name="electrical-systems-android-qr.svg">Download QR SVG</button>
+              <a href="./d/es-android.html" class="btn-white btn-full" style="text-align:center;" data-i18n="apps.directPage">صفحة التحميل المباشر ↗</a>
+              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/d/es-android.html" data-qr-name="electrical-systems-android-qr.svg" data-i18n="apps.dlQr">تنزيل صورة QR SVG</button>
             </div>
           </div>
         </article>
@@ -389,19 +399,19 @@
             <img src="./assets/profile/es_logo.png" alt="Electrical Systems Windows Setup" class="app-icon">
             <div>
               <span class="app-badge"><span class="orange-sq"></span> v1.0.0 · 106.3 MB · Windows 64-bit</span>
-              <h3>Electrical Systems (Windows)</h3>
+              <h3 data-i18n="app2.title">Electrical Systems (ويندوز)</h3>
               <p class="app-pkg">NSIS Setup · Desktop Electron + Cloud Sync</p>
             </div>
           </div>
-          <p class="app-desc">برنامج سطح المكتب لأجهزة Windows 64-bit — إدارة ومتابعة الخدمات والكتالوج الذكي ومتجر Beealy مع التحديث التلقائي عبر السحابة.</p>
+          <p class="app-desc" data-i18n="app2.desc">برنامج سطح المكتب لأجهزة Windows 64-bit — إدارة ومتابعة الخدمات والكتالوج الذكي ومتجر Beealy مع التحديث التلقائي عبر السحابة.</p>
           <div class="app-qr-row">
             <div class="qr-frame" data-qr-url="https://elect-sys.github.io/d/es-win.html" aria-label="QR Code for Electrical Systems Windows"></div>
             <div class="app-actions-col">
               <a href="https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/Electrical-Systems-Windows-Setup.exe" class="btn-orange btn-full" download>
-                تحميل Windows EXE <span class="sq-dot" aria-hidden="true"></span>
+                <span data-i18n="app2.dl">تحميل Windows EXE</span> <span class="sq-dot" aria-hidden="true"></span>
               </a>
-              <a href="./d/es-win.html" class="btn-white btn-full" style="text-align:center;">Direct QR Page ↗</a>
-              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/d/es-win.html" data-qr-name="electrical-systems-windows-qr.svg">Download QR SVG</button>
+              <a href="./d/es-win.html" class="btn-white btn-full" style="text-align:center;" data-i18n="apps.directPage">صفحة التحميل المباشر ↗</a>
+              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/d/es-win.html" data-qr-name="electrical-systems-windows-qr.svg" data-i18n="apps.dlQr">تنزيل صورة QR SVG</button>
             </div>
           </div>
         </article>
@@ -412,88 +422,42 @@
             <img src="./assets/apps/salatuk-icon.png" alt="صلاتك مقرأة نور القرآن" class="app-icon">
             <div>
               <span class="app-badge"><span class="orange-sq"></span> v1.2.0 · 22.1 MB · Signed APK</span>
-              <h3>صلاتك • مقرأة نور القرآن</h3>
+              <h3 data-i18n="app3.title">صلاتك • مقرأة نور القرآن</h3>
               <p class="app-pkg">com.maqraa.salatuk · Cloud Linked</p>
             </div>
           </div>
-          <p class="app-desc">مواقيت الصلاة والأذان، المصحف الشريف، الأذكار، اتجاه القبلة، والسبحة الإلكترونية — مقرأة نور القرآن لتحفيظ القرآن الكريم.</p>
+          <p class="app-desc" data-i18n="app3.desc">مواقيت الصلاة والأذان، المصحف الشريف، الأذكار، اتجاه القبلة، والسبحة الإلكترونية — مقرأة نور القرآن لتحفيظ القرآن الكريم.</p>
           <div class="app-qr-row">
             <div class="qr-frame" data-qr-url="https://elect-sys.github.io/d/salatuk.html" aria-label="QR Code for Salatuk Noor Al-Quran"></div>
             <div class="app-actions-col">
               <a href="https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/salatuk-noor-alquran.apk" class="btn-orange btn-full" download>
-                تحميل البرنامج (APK) <span class="sq-dot" aria-hidden="true"></span>
+                <span data-i18n="app3.dl">تحميل البرنامج (APK)</span> <span class="sq-dot" aria-hidden="true"></span>
               </a>
-              <a href="./d/salatuk.html" class="btn-white btn-full" style="text-align:center;">Direct QR Page ↗</a>
-              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/d/salatuk.html" data-qr-name="salatuk-noor-alquran-qr.svg">Download QR SVG</button>
-            </div>
-          </div>
-        </article>
-
-        <!-- App 4: Quran & Islamic Sciences Education -->
-        <article class="app-card motion-item" data-motion-dir="1" data-motion-stagger="0">
-          <div class="app-card-head">
-            <div class="app-icon app-icon--monogram">نور</div>
-            <div>
-              <span class="app-badge"><span class="orange-sq"></span> v1.0.0 · 41.4 MB · Android APK</span>
-              <h3>القرآن الكريم والعلوم الشرعية والأذكار</h3>
-              <p class="app-pkg">com.saeida.quranedu · Cloud Linked</p>
-            </div>
-          </div>
-          <p class="app-desc">المصحف الشريف (114 سورة / 30 جزءاً)، المصحف المعلم للشيخ الحصري، التفسير الميسر، أحكام التلاوة والتجويد والفقه، وتعليم الصلاة للأطفال.</p>
-          <div class="app-qr-row">
-            <div class="qr-frame" data-qr-url="https://elect-sys.github.io/d/noor.html" aria-label="QR Code for Noor Al-Quran Education"></div>
-            <div class="app-actions-col">
-              <a href="https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/noor-alquran-edu.apk" class="btn-orange btn-full" download>
-                تحميل البرنامج (APK) <span class="sq-dot" aria-hidden="true"></span>
-              </a>
-              <a href="./d/noor.html" class="btn-white btn-full" style="text-align:center;">Direct QR Page ↗</a>
-              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/d/noor.html" data-qr-name="noor-alquran-edu-qr.svg">Download QR SVG</button>
-            </div>
-          </div>
-        </article>
-
-        <!-- App 5: Galabeyat Zaman -->
-        <article class="app-card motion-item" data-motion-dir="-1" data-motion-stagger="1">
-          <div class="app-card-head">
-            <img src="./assets/favicon.svg" alt="جلابيات زمان" class="app-icon">
-            <div>
-              <span class="app-badge"><span class="orange-sq"></span> v1.0.0 · 1.75 MB · APK + Web</span>
-              <h3>جلابيات زمان وإسدال دلوقتي</h3>
-              <p class="app-pkg">com.galabeyat.zaman · Cloud Linked</p>
-            </div>
-          </div>
-          <p class="app-desc">تطبيق وجولة تفاعلية 360° لعرض تشكيلة الجلابيات والإسدالات — متاح للتحميل كتطبيق أندرويد أو التشغيل الفوري عبر السحابة.</p>
-          <div class="app-qr-row">
-            <div class="qr-frame" data-qr-url="https://elect-sys.github.io/d/galabeyat.html" aria-label="QR Code for Galabeyat Zaman"></div>
-            <div class="app-actions-col">
-              <a href="https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/Galabeyat-Zaman.apk" class="btn-orange btn-full" download>
-                تحميل البرنامج (APK) <span class="sq-dot" aria-hidden="true"></span>
-              </a>
-              <a href="./apps/galabeyat-zaman.html" target="_blank" rel="noopener" class="btn-white btn-full" style="text-align:center;">Open Web App 360° ↗</a>
-              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/d/galabeyat.html" data-qr-name="galabeyat-zaman-qr.svg">Download QR SVG</button>
+              <a href="./d/salatuk.html" class="btn-white btn-full" style="text-align:center;" data-i18n="apps.directPage">صفحة التحميل المباشر ↗</a>
+              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.github.io/d/salatuk.html" data-qr-name="salatuk-noor-alquran-qr.svg" data-i18n="apps.dlQr">تنزيل صورة QR SVG</button>
             </div>
           </div>
         </article>
 
         <!-- Store Card: Beealy Online Storefront -->
-        <article class="app-card motion-item" data-motion-dir="1" data-motion-stagger="2">
+        <article class="app-card motion-item" data-motion-dir="1" data-motion-stagger="0">
           <div class="app-card-head">
             <img src="./assets/profile/es_logo.png" alt="متجر Electrical Systems" class="app-icon">
             <div>
               <span class="app-badge"><span class="orange-sq"></span> Beealy Storefront · Cloud Catalog</span>
-              <h3>متجر Electrical Systems</h3>
-              <p class="app-pkg">elect-sys.beealy.com/shop · iPhone Ready Note</p>
+              <h3 data-i18n="storeCard.title">متجر Electrical Systems</h3>
+              <p class="app-pkg">elect-sys.beealy.com/shop · Cloud Catalog</p>
             </div>
           </div>
-          <p class="app-desc">تسوق أجهزة الأنظمة الذكية والكهربائية أونلاين عبر متجر Beealy، أو تصفّح الكتالوج المحلي المتزامن من أي هاتف (Android / iOS Web).</p>
+          <p class="app-desc" data-i18n="storeCard.desc">تسوق أجهزة الأنظمة الذكية والكهربائية أونلاين عبر متجر Beealy، أو تصفّح الكتالوج المحلي المتزامن من أي هاتف (Android / iOS Web).</p>
           <div class="app-qr-row">
             <div class="qr-frame" data-qr-url="https://elect-sys.beealy.com/shop" aria-label="QR Code for Beealy Store"></div>
             <div class="app-actions-col">
               <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" class="btn-orange btn-full">
-                زيارة المتجر الآن <span class="sq-dot" aria-hidden="true"></span>
+                <span data-i18n="storeCard.visit">زيارة المتجر الآن</span> <span class="sq-dot" aria-hidden="true"></span>
               </a>
-              <a href="./gallery.html" class="btn-white btn-full" style="text-align:center;">تصفح الكتالوج الكامل ↗</a>
-              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.beealy.com/shop" data-qr-name="beealy-store-qr.svg">Download QR SVG</button>
+              <a href="./gallery.html" id="storeCardGalleryLink" class="btn-white btn-full" style="text-align:center;" data-i18n="storeCard.catalog">تصفح الكتالوج الكامل ↗</a>
+              <button type="button" class="qr-dl-link js-download-qr" data-qr-url="https://elect-sys.beealy.com/shop" data-qr-name="beealy-store-qr.svg" data-i18n="apps.dlQr">تنزيل صورة QR SVG</button>
             </div>
           </div>
         </article>
@@ -506,33 +470,33 @@
         <div class="contact-visual">
           <img src="./assets/photos/footer_control_panel.jpg" alt="Custom precision electrical control panel and copper busbar enclosure" loading="lazy">
           <div class="contact-direct-bar">
-            <div><span class="orange-sq"></span> Egypt: <a href="tel:+201080074617">+20 108 007 4617</a></div>
-            <div><span class="orange-sq"></span> KSA: <a href="tel:+966575451198">+966 57 545 1198</a></div>
-            <div><span class="orange-sq"></span> Mail: <a href="mailto:ahmed.mahran@electrical-systems.org">ahmed.mahran@electrical-systems.org</a></div>
+            <div><span class="orange-sq"></span> <span data-i18n="contact.eg">مصر:</span> <a href="tel:+201080074617">+20 108 007 4617</a></div>
+            <div><span class="orange-sq"></span> <span data-i18n="contact.ksa">السعودية:</span> <a href="tel:+966575451198">+966 57 545 1198</a></div>
+            <div><span class="orange-sq"></span> <span data-i18n="contact.mail">البريد:</span> <a href="mailto:ahmed.mahran@electrical-systems.org">ahmed.mahran@electrical-systems.org</a></div>
           </div>
         </div>
 
         <div class="contact-form-panel">
-          <h2>Secure Your<br>Connection</h2>
-          <p class="form-sub">Request a BOQ quote (EGP / SAR) or schedule direct site supervision today.</p>
+          <h2 data-i18n-html="contact.title">أمّن<br>اتصالك</h2>
+          <p class="form-sub" data-i18n="contact.sub">اطلب مقايسة أسعار (ج.م / ر.س) أو احجز إشرافاً هندسياً مباشراً في موقعك اليوم.</p>
 
           <form id="contactForm" class="es-form">
             <div class="form-row-2">
               <label>
-                <span>First name *</span>
-                <input type="text" name="firstName" required placeholder="Ahmed">
+                <span data-i18n="form.first">الاسم الأول *</span>
+                <input type="text" name="firstName" required data-i18n-placeholder="form.firstPh" placeholder="أحمد">
               </label>
               <label>
-                <span>Last name *</span>
-                <input type="text" name="lastName" required placeholder="Hassan">
+                <span data-i18n="form.last">اسم العائلة *</span>
+                <input type="text" name="lastName" required data-i18n-placeholder="form.lastPh" placeholder="غرابيل">
               </label>
             </div>
             <label>
-              <span>Email or Phone *</span>
+              <span data-i18n="form.email">البريد الإلكتروني أو الهاتف *</span>
               <input type="text" name="email" required placeholder="01080074617 or name@email.com">
             </label>
             <label>
-              <span>Service Needed</span>
+              <span data-i18n="form.service">الخدمة المطلوبة</span>
               <select name="service">
                 <option value="KNX Smart Home & Building Automation (150 ج.م/ساعة)">KNX Smart Home &amp; Building Automation (150 ج.م/ساعة)</option>
                 <option value="Power & Control Panels MDB/PLC/VFD (150 ج.م/ساعة)">Power &amp; Control Panels MDB/PLC/VFD (150 ج.م/ساعة)</option>
@@ -544,11 +508,11 @@
               </select>
             </label>
             <label>
-              <span>Project Details</span>
-              <textarea name="details" rows="3" placeholder="Describe your site location, panel scope, or BOQ request..."></textarea>
+              <span data-i18n="form.details">تفاصيل المشروع</span>
+              <textarea name="details" rows="3" data-i18n-placeholder="form.detailsPh" placeholder="صف موقع المشروع، نطاق اللوحات، أو تفاصيل المقايسة..."></textarea>
             </label>
             <button type="submit" class="btn-orange btn-full">
-              Send via WhatsApp &amp; Log Request <span class="sq-dot" aria-hidden="true"></span>
+              <span data-i18n="form.submit">إرسال عبر واتساب وتسجيل الطلب</span> <span class="sq-dot" aria-hidden="true"></span>
             </button>
             <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
           </form>
@@ -562,17 +526,17 @@
     <div class="footer-top">
       <img src="./assets/logo-v6.svg" alt="ELECTRICAL-SYSTEMS" class="brand-logo" width="240" height="45">
       <div class="footer-links">
-        <a href="./gallery.html">Smart Gallery</a>
-        <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer">Beealy Store</a>
-        <a href="https://wa.me/201080074617" target="_blank" rel="noopener">WhatsApp (EG)</a>
-        <a href="https://wa.me/966575451198" target="_blank" rel="noopener">WhatsApp (KSA)</a>
-        <a href="mailto:ahmed.mahran@electrical-systems.org">Official Mail</a>
-        <a href="https://elect-sys.github.io/Sys/?page=home" target="_blank" rel="noopener">Full CV &amp; Archive</a>
+        <a href="./gallery.html" id="footerGalleryLink" data-i18n="footer.gallery">المعرض الذكي</a>
+        <a href="https://elect-sys.beealy.com/shop" target="_blank" rel="noopener noreferrer" data-i18n="footer.store">متجر Beealy</a>
+        <a href="https://wa.me/201080074617" target="_blank" rel="noopener" data-i18n="footer.waEg">واتساب (مصر)</a>
+        <a href="https://wa.me/966575451198" target="_blank" rel="noopener" data-i18n="footer.waKsa">واتساب (السعودية)</a>
+        <a href="mailto:ahmed.mahran@electrical-systems.org" data-i18n="footer.mail">البريد الرسمي</a>
+        <a href="https://elect-sys.github.io/Sys/?page=home" target="_blank" rel="noopener" data-i18n="footer.archive">الأرشيف والسيرة الذاتية</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span id="yearSpan">2026</span> ELECTRICAL-SYSTEMS — Ahmed Mahran Gebril Gharabil. All rights reserved.</span>
-      <span class="footer-badge"><span class="orange-sq"></span> Egypt · Saudi Arabia · Kuwait</span>
+      <span data-i18n-html="footer.copy">© <span id="yearSpan">2026</span> ELECTRICAL-SYSTEMS — مهندس أحمد غرابيل. جميع الحقوق محفوظة.</span>
+      <span class="footer-badge"><span class="orange-sq"></span> <span data-i18n="footer.regions">مصر · السعودية · الكويت</span></span>
     </div>
   </footer>
 
@@ -580,21 +544,21 @@
   <div class="modal-backdrop" id="bookingModal" hidden>
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <div class="modal-header">
-        <h3 id="modalTitle">Schedule Service</h3>
+        <h3 id="modalTitle" data-i18n="modal.title">جدولة وحجز الخدمة</h3>
         <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close">×</button>
       </div>
       <form id="bookingForm" class="es-form">
         <label>
-          <span>Selected Service</span>
+          <span data-i18n="modal.selected">الخدمة المختارة</span>
           <input type="text" id="bookingServiceInput" name="service" readonly>
         </label>
         <div class="form-row-2">
           <label>
-            <span>Preferred Date *</span>
+            <span data-i18n="modal.date">التاريخ المفضل *</span>
             <input type="date" name="date" required>
           </label>
           <label>
-            <span>Preferred Time *</span>
+            <span data-i18n="modal.time">الوقت المفضل *</span>
             <select name="time" required>
               <option value="09:00 AM">09:00 AM</option>
               <option value="12:00 PM">12:00 PM</option>
@@ -604,11 +568,11 @@
           </label>
         </div>
         <label>
-          <span>Your Phone or Email *</span>
+          <span data-i18n="modal.contact">رقم الهاتف أو البريد *</span>
           <input type="text" name="contact" required placeholder="01080074617 or name@email.com">
         </label>
         <button type="submit" class="btn-orange btn-full">
-          Confirm Booking via WhatsApp <span class="sq-dot" aria-hidden="true"></span>
+          <span data-i18n="modal.confirm">تأكيد الحجز عبر واتساب</span> <span class="sq-dot" aria-hidden="true"></span>
         </button>
         <p class="form-status" id="bookingStatus" role="status" aria-live="polite"></p>
       </form>
