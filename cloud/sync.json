@@ -1,0 +1,58 @@
+{
+  "cloudMesh": "elect-sys-cloud-v1",
+  "status": "online",
+  "nodes": [
+    {
+      "id": "electrical-systems-web",
+      "role": "Primary Cloud Portal & Engineering Hub",
+      "url": "https://elect-sys.github.io/"
+    },
+    {
+      "id": "smart-products-catalog",
+      "role": "Shared Smart Systems Products Catalog (JSON + Gallery)",
+      "url": "https://elect-sys.github.io/gallery.html"
+    },
+    {
+      "id": "beealy-store",
+      "role": "Official Beealy Online Storefront",
+      "url": "https://elect-sys.beealy.com/shop"
+    },
+    {
+      "id": "portfolio-archive",
+      "role": "Credentials, Certificates & Supervisor CV",
+      "url": "https://elect-sys.github.io/Sys/?page=home"
+    },
+    {
+      "id": "electrical-systems-android",
+      "role": "Mobile App — Electrical Systems Android",
+      "url": "https://elect-sys.github.io/d/es-android.html"
+    },
+    {
+      "id": "electrical-systems-windows",
+      "role": "Desktop App — Electrical Systems Windows",
+      "url": "https://elect-sys.github.io/d/es-win.html"
+    },
+    {
+      "id": "salatuk-noor-alquran",
+      "role": "Mobile App — Prayer Times & Maqraa",
+      "url": "https://elect-sys.github.io/d/salatuk.html"
+    },
+    {
+      "id": "noor-alquran-edu",
+      "role": "Mobile App — Quran & Islamic Education",
+      "url": "https://elect-sys.github.io/d/noor.html"
+    },
+    {
+      "id": "galabeyat-zaman",
+      "role": "Mobile App & Interactive Web Tour",
+      "url": "https://elect-sys.github.io/d/galabeyat.html"
+    }
+  ],
+  "sharedContacts": {
+    "engineeringWhatsappEG": "+201080074617",
+    "engineeringWhatsappKSA": "+966575451198",
+    "engineeringEmail": "ahmed.mahran@electrical-systems.org",
+    "maqraaPhone": "01004203037",
+    "maqraaEmail": "Saeida.bdr@gmail.com"
+  }
+}
