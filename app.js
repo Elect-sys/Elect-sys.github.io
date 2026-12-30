@@ -18,7 +18,9 @@ document.addEventListener('DOMContentLoaded', () => {
       'nav.apps': 'التطبيقات وQR',
       'nav.store': 'المتجر ↗',
       'nav.contact': 'تواصل معنا',
-      'nav.book': 'احجز الآن',
+      'nav.book': 'احجز معنا',
+      'nav.home': 'الرئيسية',
+      'nav.backHome': 'العودة للرئيسية ←',
       'drawer.catalog': 'كتالوج المنتجات الذكية',
       'drawer.gallery': 'صفحة المعرض الكاملة',
       'drawer.store': 'متجر Beealy ↗',
@@ -27,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'hero.h1': 'نُضيء<br>عالمك',
       'hero.supervisor': 'بإشراف: <strong>مهندس أحمد غرابيل</strong> · مشرف كهرباء أول',
       'hero.desc': 'هندسة كهربائية متكاملة، أتمتة المباني الذكية (KNX/DALI/BMS)، لوحات القوى والتحكم، كتالوج المنتجات الذكية، وتنفيذ دقيق في مصر والسعودية والكويت.',
-      'hero.ctaServices': 'احجز مهندس كهرباء <span class="arrow">←</span>',
+      'hero.ctaServices': 'احجز معنا <span class="arrow">←</span>',
       'hero.ctaGallery': 'معرض المنتجات الذكية ↗',
       'hero.ctaCv': 'السيرة الذاتية والشهادات ↗',
       'about.kicker': 'دقة هندسية معتمدة',
@@ -36,6 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'about.stat3': 'معايير الجودة QA/QC واعتماد وزارة الطاقة السعودية (تقييم جيد جداً / مناسب)',
       'services.kicker': 'الخدمات والتسعير',
       'services.title': 'تركيبات هندسية دقيقة (ساعة/مقايسة)',
+      'services.ourServices': 'خدماتنا ←',
       'srv1.title': 'أتمتة المنازل والمباني الذكية (KNX · DALI · BMS)',
       'srv1.desc': 'تركيب وتوصيل وبرمجة مشغلات KNX على قضيب DIN، بوابات إضاءة DALI، لوحات اللمس الذكية، مشاهد التكييف والستائر، والربط مع BMS.',
       'srv1.price': '(ساعة/مقايسة)',
@@ -87,11 +90,12 @@ document.addEventListener('DOMContentLoaded', () => {
       'team1.name': 'مهندس أحمد غرابيل',
       'team1.tag': 'اعتماد وزارة الطاقة · 2023',
       'team2.name': 'أنظمة ذكية معتمدة',
-      'team2.tag': 'تصميم KNX · دبلوم صناعي 2007',
+      'team2.tag': 'تصميم KNX · Diploma on Electrical Studies',
       'team3.role': 'مصر · السعودية · الكويت',
       'team3.name': '+12 مشروعاً كبرى',
       'team3.tag': 'عرض السيرة والأرشيف الكامل ↗',
       'apps.title': 'امسح كود QR للتحميل من أي مكان',
+      'apps.openApps': 'تطبيقاتنا ←',
       'apps.masterQrTitle': 'كود QR المجمع',
       'apps.masterQrDesc': 'امسح لفتح جميع البرامج والمتجر من أي جهاز',
       'apps.saveQr': 'حفظ QR (SVG)',
@@ -112,6 +116,8 @@ document.addEventListener('DOMContentLoaded', () => {
       'storeCard.catalog': 'تصفح الكتالوج الكامل ↗',
       'contact.eg': 'الهاتف والواتساب:',
       'contact.mail': 'البريد:',
+      'contact.outlook': 'أوتلوك:',
+      'contact.gmail': 'جيميل:',
       'contact.title': 'أمّن<br>اتصالك',
       'contact.sub': 'اطلب مقايسة أسعار (ساعة/مقايسة) أو احجز إشرافاً هندسياً مباشراً في موقعك اليوم.',
       'form.first': 'الاسم الأول *',
@@ -147,7 +153,9 @@ document.addEventListener('DOMContentLoaded', () => {
       'nav.apps': 'Apps & QR',
       'nav.store': 'Store ↗',
       'nav.contact': 'Contact',
-      'nav.book': 'Book Now',
+      'nav.book': 'Book With Us',
+      'nav.home': 'Home',
+      'nav.backHome': '← Back to Home',
       'drawer.catalog': 'Smart Products Catalog',
       'drawer.gallery': 'Full Gallery Page',
       'drawer.store': 'Beealy Store ↗',
@@ -156,7 +164,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'hero.h1': 'Powering<br>Your World',
       'hero.supervisor': 'Led by <strong>Eng. Ahmed Gharabil</strong> · Senior Electrical Supervisor',
       'hero.desc': 'Expert electrical engineering, KNX/DALI/BMS smart automation, power & control panels, smart hardware catalog, and precision installations across Egypt, Saudi Arabia & Kuwait.',
-      'hero.ctaServices': 'Book an Electrician <span class="arrow">→</span>',
+      'hero.ctaServices': 'Book With Us <span class="arrow">→</span>',
       'hero.ctaGallery': 'Smart Products Gallery ↗',
       'hero.ctaCv': 'Full CV & Certificates ↗',
       'about.kicker': 'Engineered Precision',
@@ -165,6 +173,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'about.stat3': 'QA/QC & Saudi Ministry of Energy Approved Supervision (Very Good / Suitable)',
       'services.kicker': 'Services & Pricing',
       'services.title': 'Precision Installations (Hour / BOQ)',
+      'services.ourServices': 'Our Services →',
       'srv1.title': 'KNX Smart Home & Building Automation (KNX · DALI · BMS)',
       'srv1.desc': 'Installation, wiring, and commissioning of DIN-rail KNX actuators, DALI lighting gateways, smart touch keypads, HVAC/shading scenes, and BMS integration.',
       'srv1.price': '(Hour / BOQ)',
@@ -216,11 +225,12 @@ document.addEventListener('DOMContentLoaded', () => {
       'team1.name': 'Eng. Ahmed Gharabil',
       'team1.tag': 'Ministry of Energy Approval · 2023',
       'team2.name': 'Certified Automation',
-      'team2.tag': 'KNX System Design · Diploma 2007',
+      'team2.tag': 'KNX System Design · Diploma on Electrical Studies',
       'team3.role': 'Egypt · Saudi Arabia · Kuwait',
       'team3.name': '12+ Mega-Projects',
       'team3.tag': 'View Full CV & Archive ↗',
       'apps.title': 'Scan QR to Download Anywhere',
+      'apps.openApps': 'Our Apps & QR →',
       'apps.masterQrTitle': 'Master Apps QR',
       'apps.masterQrDesc': 'Scan to open all 3 apps & store from any device',
       'apps.saveQr': 'Save QR (SVG)',
@@ -241,6 +251,8 @@ document.addEventListener('DOMContentLoaded', () => {
       'storeCard.catalog': 'Browse Full Catalog ↗',
       'contact.eg': 'Phone / WhatsApp:',
       'contact.mail': 'Mail:',
+      'contact.outlook': 'Outlook:',
+      'contact.gmail': 'Gmail:',
       'contact.title': 'Secure Your<br>Connection',
       'contact.sub': 'Request a BOQ quote (Hour / BOQ) or schedule direct site supervision today.',
       'form.first': 'First name *',
@@ -315,10 +327,17 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
 
-    // Keep gallery links synchronized with current language
+    // Keep gallery, services, and apps links synchronized with current language
     ['navGalleryLink', 'drawerGalleryLink', 'heroGalleryLink', 'catGalleryLink', 'storeCardGalleryLink', 'footerGalleryLink'].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.setAttribute('href', `./gallery.html?lang=${currentLang}`);
+    });
+    document.querySelectorAll('a.js-lang-href').forEach((a) => {
+      const raw = a.getAttribute('data-base-href') || a.getAttribute('href') || '';
+      if (!a.getAttribute('data-base-href')) a.setAttribute('data-base-href', raw);
+      const [base, hash] = raw.split('#');
+      const cleanBase = base.split('?')[0];
+      a.setAttribute('href', `${cleanBase}?lang=${currentLang}${hash ? '#' + hash : ''}`);
     });
 
     renderCatalogFn();
