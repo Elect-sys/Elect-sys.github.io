@@ -142,7 +142,9 @@ html[dir="ltr"] .cat-card {
 }
 
 html[dir="ltr"] .cat-card-badge {
+  top: auto;
   right: auto;
+  bottom: 0.55rem;
   left: 0.55rem;
 }
 
@@ -770,8 +772,10 @@ html[dir="ltr"] .cat-card-badge {
 
 .cat-card-badge {
   position: absolute;
-  top: 0.55rem;
-  right: 0.55rem;
+  top: auto;
+  right: auto;
+  bottom: 0.55rem;
+  left: 0.55rem;
   background: rgba(10, 10, 11, 0.88);
   border: 1px solid rgba(232, 93, 26, 0.55);
   color: var(--accent);
