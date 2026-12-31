@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'electrical-platform-v11';
+const CACHE_NAME = 'electrical-platform-v12';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -33,7 +33,42 @@ const CORE_ASSETS = [
   './assets/products/prod-shutter-ctrl.jpg',
   './assets/products/prod-bms-temp.jpg',
   './assets/products/prod-nvr-8ch.jpg',
-  './assets/products/prod-presence-detector.jpg'
+  './assets/products/prod-presence-detector.jpg',
+  './assets/products/prod-wifi-plug.jpg',
+  './assets/products/prod-wifi-breaker.jpg',
+  './assets/products/prod-wifi-ir.jpg',
+  './assets/products/prod-boiler-switch.jpg',
+  './assets/products/prod-rgbw-ctrl.jpg',
+  './assets/products/prod-knx-psu.jpg',
+  './assets/products/prod-knx-ip.jpg',
+  './assets/products/prod-knx-dimmer.jpg',
+  './assets/products/prod-knx-hvac.jpg',
+  './assets/products/prod-knx-screen.jpg',
+  './assets/products/prod-dali-psu.jpg',
+  './assets/products/prod-dali-dt8.jpg',
+  './assets/products/prod-dali-knx.jpg',
+  './assets/products/prod-dali-rotary.jpg',
+  './assets/products/prod-tubular-motor.jpg',
+  './assets/products/prod-knx-blind.jpg',
+  './assets/products/prod-curtain-track.jpg',
+  './assets/products/prod-curtain-touch.jpg',
+  './assets/products/prod-bms-gw.jpg',
+  './assets/products/prod-bms-ddc.jpg',
+  './assets/products/prod-bms-duct.jpg',
+  './assets/products/prod-bms-valve.jpg',
+  './assets/products/prod-bms-meter.jpg',
+  './assets/products/prod-cctv-bullet.jpg',
+  './assets/products/prod-intercom.jpg',
+  './assets/products/prod-nvr-16ch.jpg',
+  './assets/products/prod-access-ctrl.jpg',
+  './assets/products/prod-maglock.jpg',
+  './assets/products/prod-poe-switch.jpg',
+  './assets/products/prod-outdoor-wifi.jpg',
+  './assets/products/prod-rack-9u.jpg',
+  './assets/products/prod-matter-hub.jpg',
+  './assets/products/prod-mmwave-sensor.jpg',
+  './assets/products/prod-outdoor-pir.jpg',
+  './assets/products/prod-knx-presence.jpg'
 ];
 
 self.addEventListener('install', (event) => {
