@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'electrical-platform-v12';
+const CACHE_NAME = 'electrical-platform-v14';
 const CORE_ASSETS = [
   './',
   './index.html',
