@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="BBe5vFGvVCnVe-zOmo5i0jjvytSLF3Y-70-QcYYY5dk" />
   <title>ELECTRICAL-SYSTEMS | نُضيء عالمك — مهندس أحمد غرابيل</title>
   <meta name="description" content="ELECTRICAL-SYSTEMS — الهندسة الكهربائية، أنظمة المنازل الذكية KNX/DALI/BMS، لوحات القوى والتحكم، كتالوج المنتجات الذكية، والتطبيقات السحابية بإشراف مهندس أحمد غرابيل.">
   <meta property="og:title" content="ELECTRICAL-SYSTEMS | Powering Your World — Eng. Ahmed Gharabil">
@@ -291,6 +292,104 @@
             </button>
             <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
           </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- KNX / DALI Wiring & Control Circuit Visitor Counter -->
+    <section class="circuit-visitor-section" id="visitor-circuit" aria-labelledby="circuitHeading">
+      <div class="section-header-bar motion-item" data-motion-dir="-1" data-motion-stagger="0">
+        <div>
+          <span class="kicker"><span class="orange-sq"></span> <span data-i18n="circuit.kicker">دائرة توصيل وتحكم KNX / DALI · عداد الزوار المباشر</span></span>
+          <h2 class="section-title-sm" id="circuitHeading" style="margin-top:0.45rem;" data-i18n="circuit.title">منظومة القياس الذكي وتوجيه الأحمال على قضيب DIN</h2>
+        </div>
+        <div class="circuit-mode-switch" role="group" aria-label="Control Bus Standard">
+          <button type="button" class="circuit-mode-btn is-active" data-bus-mode="knx" aria-pressed="true">KNX TP (30V DC)</button>
+          <button type="button" class="circuit-mode-btn" data-bus-mode="dali" aria-pressed="false">DALI-2 (16V DC)</button>
+        </div>
+      </div>
+
+      <div class="circuit-board motion-item" data-motion-dir="1" data-motion-stagger="0" data-bus="knx" id="knxDaliCircuitBoard">
+        <div class="circuit-din-rail" aria-hidden="true"></div>
+
+        <!-- Animated Schematic Bus Traces (SVG) -->
+        <svg class="circuit-traces" viewBox="0 0 1200 320" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M190,152 L480,152" class="trace-base trace-pwr" />
+          <path d="M190,168 L480,168" class="trace-base trace-bus" />
+          <path d="M720,152 L1010,152" class="trace-base trace-bus" />
+          <path d="M720,168 L1010,168" class="trace-base trace-load" />
+          <path d="M190,152 L480,152" class="trace-pulse trace-pulse-1" />
+          <path d="M720,152 L1010,152" class="trace-pulse trace-pulse-2" />
+          <path d="M480,168 L720,168" class="trace-base trace-bridge" />
+        </svg>
+
+        <div class="circuit-nodes-grid">
+          <!-- Node 1: Bus Power Supply -->
+          <article class="circuit-node">
+            <div class="circuit-node-top">
+              <span class="circuit-port">IN: 220V AC</span>
+              <span class="circuit-led is-ok"></span>
+            </div>
+            <div class="circuit-thumb">
+              <img id="circuitPsuImg" src="./assets/products/prod-knx-psu.jpg" alt="KNX Bus Power Supply 640mA" loading="lazy">
+            </div>
+            <div class="circuit-node-body">
+              <span class="circuit-tag" id="circuitPsuTag">PSU · 640mA KNX CHOKE</span>
+              <h3 data-i18n="circuit.psuTitle" id="circuitPsuTitle">مصدر تغذية الناقل (30V DC)</h3>
+              <p class="circuit-spec" id="circuitPsuSpec" data-i18n="circuit.psuSpec">تغذية خط البيانات والتحكم + حماية من القصر</p>
+            </div>
+            <div class="circuit-terminals" aria-hidden="true">
+              <span>L</span><span>N</span><span class="t-accent">+ BUS</span><span class="t-dark">- BUS</span>
+            </div>
+          </article>
+
+          <!-- Node 2: Central Visitor Counter Telemetry Module -->
+          <article class="circuit-node circuit-node--counter">
+            <div class="circuit-node-top">
+              <span class="circuit-port" id="circuitBusAddr">ADDR: 1.1.15 · LIVE</span>
+              <span class="circuit-led is-pulse"></span>
+            </div>
+            <div class="circuit-counter-oled" role="status" aria-live="polite">
+              <div class="oled-row-meta">
+                <span data-i18n="circuit.counterLabel">عداد الزوار المباشر</span>
+                <span class="oled-protocol" id="circuitProtocolBadge">KNX-COUNT</span>
+              </div>
+              <div class="oled-digits" id="visitorCountValue" dir="ltr">000,000</div>
+              <div class="oled-subrow">
+                <span data-i18n="circuit.telegrams">نبضات الناقل:</span>
+                <strong id="circuitTelegramCount" dir="ltr">1 / TX</strong>
+              </div>
+            </div>
+            <div class="circuit-thumb circuit-thumb--sensor">
+              <img id="circuitSensorImg" src="./assets/products/prod-knx-presence.jpg" alt="KNX/DALI Presence & Visitor Counter Sensor" loading="lazy">
+            </div>
+            <div class="circuit-node-body">
+              <span class="circuit-tag" id="circuitCounterTag">PRESENCE + COUNTER ACTUATOR</span>
+              <h3 data-i18n="circuit.counterTitle">وحدة عدّ الزوار والاستشعار</h3>
+            </div>
+            <div class="circuit-terminals" aria-hidden="true">
+              <span class="t-accent">BUS+</span><span class="t-dark">BUS-</span><span>TX</span><span>RX</span>
+            </div>
+          </article>
+
+          <!-- Node 3: Actuator / DALI Gateway & Load Output -->
+          <article class="circuit-node">
+            <div class="circuit-node-top">
+              <span class="circuit-port" id="circuitOutPort">OUT: CH1–CH8 · 100%</span>
+              <span class="circuit-led is-ok"></span>
+            </div>
+            <div class="circuit-thumb">
+              <img id="circuitLoadImg" src="./assets/products/prod-dali-knx.jpg" alt="KNX to DALI-2 Gateway and Dimming Load Output" loading="lazy">
+            </div>
+            <div class="circuit-node-body">
+              <span class="circuit-tag" id="circuitLoadTag">GATEWAY &amp; DIMMING LOAD</span>
+              <h3 data-i18n="circuit.loadTitle" id="circuitLoadTitle">بوابة التنفيذ وإدارة الأحمال</h3>
+              <p class="circuit-spec" id="circuitLoadSpec" data-i18n="circuit.loadSpec">تشغيل مشاهد الإنارة والتكييف تلقائياً عند كل زيارة</p>
+            </div>
+            <div class="circuit-terminals" aria-hidden="true">
+              <span class="t-accent">DA+</span><span class="t-dark">DA-</span><span>C1</span><span>C2</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
