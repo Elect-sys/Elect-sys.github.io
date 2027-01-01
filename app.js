@@ -141,7 +141,20 @@ document.addEventListener('DOMContentLoaded', () => {
       'modal.date': 'التاريخ المفضل *',
       'modal.time': 'الوقت المفضل *',
       'modal.contact': 'رقم الهاتف أو البريد *',
-      'modal.confirm': 'تأكيد الحجز عبر واتساب'
+      'modal.confirm': 'تأكيد الحجز عبر واتساب',
+      'circuit.kicker': 'دائرة توصيل وتحكم KNX / DALI · عداد الزوار المباشر',
+      'circuit.title': 'منظومة القياس الذكي وتوجيه الأحمال على قضيب DIN',
+      'circuit.psuTitle': 'مصدر تغذية الناقل (30V DC)',
+      'circuit.psuSpec': 'تغذية خط البيانات والتحكم + حماية من القصر',
+      'circuit.psuTitleDali': 'مصدر تغذية خط DALI-2 (16V DC)',
+      'circuit.psuSpecDali': 'تغذية ناقل الإنارة 250mA حتى 64 وحدة تشغيل',
+      'circuit.counterLabel': 'عداد الزوار المباشر',
+      'circuit.telegrams': 'نبضات الناقل:',
+      'circuit.counterTitle': 'وحدة عدّ الزوار والاستشعار',
+      'circuit.loadTitle': 'بوابة التنفيذ وإدارة الأحمال',
+      'circuit.loadSpec': 'تشغيل مشاهد الإنارة والتكييف تلقائياً عند كل زيارة',
+      'circuit.loadTitleDali': 'درايفر التعتيم DALI-2 ووحدات الإنارة',
+      'circuit.loadSpecDali': 'تعتيم فوري 1–100% ومشاهد DT8 حسب عداد الحضور'
     },
     en: {
       docTitle: 'ELECTRICAL-SYSTEMS | Powering Your World — Eng. Ahmed Gharabil',
@@ -276,7 +289,20 @@ document.addEventListener('DOMContentLoaded', () => {
       'modal.date': 'Preferred Date *',
       'modal.time': 'Preferred Time *',
       'modal.contact': 'Your Phone or Email *',
-      'modal.confirm': 'Confirm Booking via WhatsApp'
+      'modal.confirm': 'Confirm Booking via WhatsApp',
+      'circuit.kicker': 'KNX / DALI Wiring & Control Circuit · Live Visitor Counter',
+      'circuit.title': 'Smart DIN-Rail Telemetry & Load Control Schematic',
+      'circuit.psuTitle': 'KNX Bus Power Supply (30V DC)',
+      'circuit.psuSpec': 'Choke-filtered bus power with overload protection',
+      'circuit.psuTitleDali': 'DALI-2 Bus Power Supply (16V DC)',
+      'circuit.psuSpecDali': '250mA regulated bus supply for up to 64 ECG loads',
+      'circuit.counterLabel': 'Live Site Visitors',
+      'circuit.telegrams': 'Bus Telegrams:',
+      'circuit.counterTitle': 'Presence & Visitor Counter Module',
+      'circuit.loadTitle': 'KNX / DALI Execution Gateway',
+      'circuit.loadSpec': 'Triggers lighting & HVAC scenes automatically per visit',
+      'circuit.loadTitleDali': 'DALI-2 Dimming Driver & Luminaires',
+      'circuit.loadSpecDali': 'Smooth 1–100% DT8 scene dimming driven by visitor count'
     }
   };
 
@@ -902,9 +928,128 @@ document.addEventListener('DOMContentLoaded', () => {
       });
   }
 
+  // =========================================================================
+  // 8. KNX / DALI Wiring Circuit & Live Visitor Counter
+  // =========================================================================
+  function initVisitorCircuit() {
+    const board = document.getElementById('knxDaliCircuitBoard');
+    const countEl = document.getElementById('visitorCountValue');
+    const txEl = document.getElementById('circuitTelegramCount');
+    if (!board || !countEl) return;
+
+    let busMode = 'knx';
+
+    function formatCount(n) {
+      return String(Math.max(1, Number(n) || 1)).padStart(6, '0').replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    }
+
+    function renderBusMode() {
+      const dict = I18N[currentLang] || I18N.ar;
+      const isDali = busMode === 'dali';
+      board.setAttribute('data-bus', busMode);
+
+      const psuImg = document.getElementById('circuitPsuImg');
+      const sensorImg = document.getElementById('circuitSensorImg');
+      const loadImg = document.getElementById('circuitLoadImg');
+      const psuTag = document.getElementById('circuitPsuTag');
+      const psuTitle = document.getElementById('circuitPsuTitle');
+      const psuSpec = document.getElementById('circuitPsuSpec');
+      const busAddr = document.getElementById('circuitBusAddr');
+      const protoBadge = document.getElementById('circuitProtocolBadge');
+      const counterTag = document.getElementById('circuitCounterTag');
+      const outPort = document.getElementById('circuitOutPort');
+      const loadTag = document.getElementById('circuitLoadTag');
+      const loadTitle = document.getElementById('circuitLoadTitle');
+      const loadSpec = document.getElementById('circuitLoadSpec');
+
+      if (psuImg) psuImg.src = isDali ? './assets/products/prod-dali-psu.jpg' : './assets/products/prod-knx-psu.jpg';
+      if (sensorImg) sensorImg.src = isDali ? './assets/products/prod-presence-detector.jpg' : './assets/products/prod-knx-presence.jpg';
+      if (loadImg) loadImg.src = isDali ? './assets/products/prod-dali-dimmer.jpg' : './assets/products/prod-dali-knx.jpg';
+
+      if (psuTag) psuTag.textContent = isDali ? 'DALI-2 PSU · 250mA' : 'PSU · 640mA KNX CHOKE';
+      if (psuTitle) psuTitle.textContent = isDali ? dict['circuit.psuTitleDali'] : dict['circuit.psuTitle'];
+      if (psuSpec) psuSpec.textContent = isDali ? dict['circuit.psuSpecDali'] : dict['circuit.psuSpec'];
+      if (busAddr) busAddr.textContent = isDali ? 'DALI SHORT: A15 · LIVE' : 'ADDR: 1.1.15 · LIVE';
+      if (protoBadge) protoBadge.textContent = isDali ? 'DALI-2 COUNT' : 'KNX-COUNT';
+      if (counterTag) counterTag.textContent = isDali ? 'DALI-2 INPUT + COUNTER' : 'PRESENCE + COUNTER ACTUATOR';
+      if (outPort) outPort.textContent = isDali ? 'DA+ / DA- · 16.0V OK' : 'OUT: CH1–CH8 · 100%';
+      if (loadTag) loadTag.textContent = isDali ? 'DALI-2 DT8 DIMMING LOAD' : 'GATEWAY & DIMMING LOAD';
+      if (loadTitle) loadTitle.textContent = isDali ? dict['circuit.loadTitleDali'] : dict['circuit.loadTitle'];
+      if (loadSpec) loadSpec.textContent = isDali ? dict['circuit.loadSpecDali'] : dict['circuit.loadSpec'];
+
+      document.querySelectorAll('.circuit-mode-btn[data-bus-mode]').forEach((btn) => {
+        const active = btn.getAttribute('data-bus-mode') === busMode;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    }
+
+    document.querySelectorAll('.circuit-mode-btn[data-bus-mode]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        busMode = btn.getAttribute('data-bus-mode') === 'dali' ? 'dali' : 'knx';
+        renderBusMode();
+      });
+    });
+
+    const storageKey = 'es_visitor_counter_v1';
+    let baseCount = parseInt(localStorage.getItem(storageKey) || '1248', 10);
+    if (!Number.isFinite(baseCount) || baseCount < 1) baseCount = 1248;
+
+    const sessionFlag = 'es_visitor_counted_session';
+    const alreadyCounted = sessionStorage.getItem(sessionFlag) === '1';
+
+    function animateCount(targetVal) {
+      const startVal = Math.max(0, targetVal - 25);
+      const t0 = performance.now();
+      const dur = 650;
+      function step(now) {
+        const p = Math.min(1, (now - t0) / dur);
+        const cur = Math.round(startVal + (targetVal - startVal) * p);
+        countEl.textContent = formatCount(cur);
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+
+    const endpoint = alreadyCounted
+      ? 'https://countapi.mileshilliard.com/api/v1/get/elect-sys-github-io-visits'
+      : 'https://countapi.mileshilliard.com/api/v1/hit/elect-sys-github-io-visits';
+
+    fetch(endpoint, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        const val = data && typeof data.value === 'number' ? data.value : null;
+        if (val !== null && val > 0) {
+          const displayVal = 1240 + val;
+          localStorage.setItem(storageKey, String(displayVal));
+          sessionStorage.setItem(sessionFlag, '1');
+          animateCount(displayVal);
+          if (txEl) txEl.textContent = `${val} / RX+TX`;
+          return;
+        }
+        throw new Error('fallback');
+      })
+      .catch(() => {
+        if (!alreadyCounted) {
+          baseCount += 1;
+          localStorage.setItem(storageKey, String(baseCount));
+          sessionStorage.setItem(sessionFlag, '1');
+        }
+        animateCount(baseCount);
+      });
+
+    const origRefresh = renderCatalogFn;
+    renderCatalogFn = () => {
+      origRefresh();
+      renderBusMode();
+    };
+    renderBusMode();
+  }
+
   initLightningCanvas();
   initCinematicMotion();
   initCloudAndQR();
   initHomeCatalog();
+  initVisitorCircuit();
   applyLanguage(currentLang);
 });
