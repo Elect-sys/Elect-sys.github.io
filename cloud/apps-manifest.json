@@ -1,71 +1,83 @@
 {
-  "schema": "electrical-systems.cloud.v1",
-  "ecosystemName": "ELECTRICAL-SYSTEMS Cloud Hub",
-  "hubUrl": "https://elect-sys.github.io/",
-  "catalogUrl": "https://elect-sys.github.io/products.json",
-  "galleryUrl": "https://elect-sys.github.io/gallery.html",
-  "storeUrl": "https://elect-sys.beealy.com/shop",
-  "appsPortalUrl": "https://elect-sys.github.io/#apps",
-  "manifestUrl": "https://elect-sys.github.io/cloud/apps-manifest.json",
-  "syncEndpoint": "https://elect-sys.github.io/cloud/sync.json",
-  "releaseTag": "apps-v1",
-  "updatedAt": "2026-12-30T03:05:00Z",
-  "cloudServices": {
-    "cdn": "GitHub Releases & GitHub Pages HTTPS",
-    "sharedCatalog": true,
-    "sharedDirectory": true,
-    "crossAppDeepLinking": true,
-    "qrDistribution": true
-  },
-  "apps": [
-    {
-      "id": "electrical-systems-android",
-      "name": "Electrical Systems — تطبيق الأندرويد",
-      "nameEn": "Electrical Systems (Android APK)",
-      "packageId": "com.electricalsystems.ahmedmahran",
-      "version": "1.0.0",
-      "platform": "Android APK (Capacitor)",
-      "sizeBytes": 25781469,
-      "sizeLabel": "24.6 MB",
-      "sha256": "2ED97D22D800C8F7AA832364D357ADCE1841EABC86F5337262447FFEAF48B1C8",
-      "downloadUrl": "https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/Electrical-Systems-Android.apk",
-      "qrTargetUrl": "https://elect-sys.github.io/d/es-android.html",
-      "icon": "./assets/profile/es_logo.png",
-      "description": "تطبيق Electrical Systems للأندرويد المتصل مباشرة بكتالوج المنتجات الذكية والخدمات السحابية.",
-      "linkedApps": ["electrical-systems-windows", "salatuk-noor-alquran", "electrical-systems-web"]
-    },
-    {
-      "id": "electrical-systems-windows",
-      "name": "Electrical Systems — برنامج الكمبيوتر",
-      "nameEn": "Electrical Systems (Windows 64-bit)",
-      "packageId": "com.electricalsystems.ahmedmahran.win",
-      "version": "1.0.0",
-      "platform": "Windows 64-bit Installer (NSIS)",
-      "sizeBytes": 111479624,
-      "sizeLabel": "106.3 MB",
-      "sha256": "065934E7D65415DAB70A965BCDC452BF34D6F792D36AD75726DFBAC8CD11D70B",
-      "downloadUrl": "https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/Electrical-Systems-Windows-Setup.exe",
-      "qrTargetUrl": "https://elect-sys.github.io/d/es-win.html",
-      "icon": "./assets/profile/es_logo.png",
-      "description": "نسخة سطح المكتب لويندوز لمتابعة الخدمات والكتالوج الذكي وعروض الأسعار والمزامنة مع السحابة.",
-      "linkedApps": ["electrical-systems-android", "salatuk-noor-alquran", "electrical-systems-web"]
-    },
-    {
-      "id": "salatuk-noor-alquran",
-      "name": "صلاتك • مقرأة نور القرآن",
-      "nameEn": "Salatuk • Maqraa Noor Al-Quran",
-      "packageId": "com.maqraa.salatuk",
-      "version": "1.2.0",
-      "versionCode": 3,
-      "platform": "Android APK (Min SDK 21 / Target 35)",
-      "sizeBytes": 23124345,
-      "sizeLabel": "22.1 MB",
-      "sha256": "D562009C5C91848B9CF1BAEE74DECD72FF57BB0065FFAAFEA788846B8BE93197",
-      "downloadUrl": "https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/salatuk-noor-alquran.apk",
-      "qrTargetUrl": "https://elect-sys.github.io/d/salatuk.html",
-      "icon": "./assets/apps/salatuk-icon.png",
-      "description": "تطبيق صلاتك ومقرأة نور القرآن لتحفيظ القرآن الكريم: مواقيت الصلاة، الأذان، المصحف، الأذكار، القبلة، والسبحة الإلكترونية.",
-      "linkedApps": ["electrical-systems-android", "electrical-systems-windows", "electrical-systems-web"]
-    }
-  ]
+    "schema":  "electrical-systems.cloud.v1",
+    "ecosystemName":  "ELECTRICAL-SYSTEMS Cloud Hub",
+    "hubUrl":  "https://elect-sys.github.io/",
+    "catalogUrl":  "https://elect-sys.github.io/products.json",
+    "galleryUrl":  "https://elect-sys.github.io/gallery.html",
+    "storeUrl":  "https://elect-sys.beealy.com/shop",
+    "appsPortalUrl":  "https://elect-sys.github.io/apps.html",
+    "manifestUrl":  "https://elect-sys.github.io/cloud/apps-manifest.json",
+    "syncEndpoint":  "https://elect-sys.github.io/cloud/sync.json",
+    "releaseTag":  "apps-v1",
+    "updatedAt":  "2027-01-01T23:25:00Z",
+    "cloudServices":  {
+                          "cdn":  "GitHub Releases \u0026 GitHub Pages HTTPS",
+                          "sharedCatalog":  true,
+                          "sharedDirectory":  true,
+                          "crossAppDeepLinking":  true,
+                          "qrDistribution":  true
+                      },
+    "apps":  [
+                 {
+                     "id":  "electrical-systems-android",
+                     "name":  "Electrical Systems — تطبيق الأندرويد",
+                     "nameEn":  "Electrical Systems (Android APK)",
+                     "packageId":  "com.electricalsystems.ahmedmahran",
+                     "version":  "1.1.0",
+                     "platform":  "Android APK (Capacitor)",
+                     "sizeBytes":  9790104,
+                     "sizeLabel":  "9.3 MB",
+                     "sha256":  "64ACE16542D01AB0C279970E15C0DFF4D98CA7975A43B8D91CA74E9E69052B4E",
+                     "downloadUrl":  "https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/Electrical-Systems-Android.apk",
+                     "qrTargetUrl":  "https://elect-sys.github.io/d/es-android.html",
+                     "icon":  "./assets/profile/es_logo.png",
+                     "description":  "تطبيق Electrical Systems للأندرويد المتصل مباشرة بكتالوج المنتجات الذكية والخدمات السحابية.",
+                     "linkedApps":  [
+                                        "electrical-systems-windows",
+                                        "salatuk-noor-alquran",
+                                        "electrical-systems-web"
+                                    ]
+                 },
+                 {
+                     "id":  "electrical-systems-windows",
+                     "name":  "Electrical Systems — برنامج الكمبيوتر",
+                     "nameEn":  "Electrical Systems (Windows 64-bit)",
+                     "packageId":  "com.electricalsystems.ahmedmahran.win",
+                     "version":  "1.1.0",
+                     "platform":  "Windows 64-bit Installer (NSIS)",
+                     "sizeBytes":  96516208,
+                     "sizeLabel":  "92.0 MB",
+                     "sha256":  "85023BEAF194BA7FFDAAE9C042DD8C42DED83A32C01FAB85C2F10F25E0692C70",
+                     "downloadUrl":  "https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/Electrical-Systems-Windows-Setup.exe",
+                     "qrTargetUrl":  "https://elect-sys.github.io/d/es-win.html",
+                     "icon":  "./assets/profile/es_logo.png",
+                     "description":  "نسخة سطح المكتب لويندوز لمتابعة الخدمات والكتالوج الذكي وعروض الأسعار والمزامنة مع السحابة.",
+                     "linkedApps":  [
+                                        "electrical-systems-android",
+                                        "salatuk-noor-alquran",
+                                        "electrical-systems-web"
+                                    ]
+                 },
+                 {
+                     "id":  "salatuk-noor-alquran",
+                     "name":  "صلاتك • مقرأة نور القرآن",
+                     "nameEn":  "Salatuk • Maqraa Noor Al-Quran",
+                     "packageId":  "com.maqraa.salatuk",
+                     "version":  "1.2.0",
+                     "versionCode":  3,
+                     "platform":  "Android APK (Min SDK 21 / Target 35)",
+                     "sizeBytes":  23124345,
+                     "sizeLabel":  "22.1 MB",
+                     "sha256":  "D562009C5C91848B9CF1BAEE74DECD72FF57BB0065FFAAFEA788846B8BE93197",
+                     "downloadUrl":  "https://github.com/Elect-sys/Elect-sys.github.io/releases/download/apps-v1/salatuk-noor-alquran.apk",
+                     "qrTargetUrl":  "https://elect-sys.github.io/d/salatuk.html",
+                     "icon":  "./assets/apps/salatuk-icon.png",
+                     "description":  "تطبيق صلاتك ومقرأة نور القرآن لتحفيظ القرآن الكريم: مواقيت الصلاة، الأذان، المصحف، الأذكار، القبلة، والسبحة الإلكترونية.",
+                     "linkedApps":  [
+                                        "electrical-systems-android",
+                                        "electrical-systems-windows",
+                                        "electrical-systems-web"
+                                    ]
+                 }
+             ]
 }
