@@ -16,7 +16,7 @@
         ['هل السعر نهائي؟', 'السعر تقريبي للاسترشاد فقط، ويتحدد العرض النهائي حسب الكمية والموديل والموقع ومتطلبات التركيب.'],
         ['هل يشمل المنتج التركيب والبرمجة؟', 'لا؛ تفاصيل التوريد والتركيب والبرمجة يتم تأكيدها في عرض السعر للمشروع.'],
         ['كيف أطلب توافقًا مع نظام قائم؟', 'أرسل نوع النظام والموديل أو صورة لوحة البيانات مع الاستفسار قبل الشراء.']
-      ], uses: ['المنازل والشقق', 'الفيلات والمباني متعددة الطوابق', 'المكاتب والمساحات التجارية', 'المداخل والسلالم والممرات']
+      ], uses: ['المنازل والشقق', 'الفيلات والمباني متعددة الطوابق', 'المكاتب والمساحات التجارية', 'المداخل والسلالم والممرات'], terms: 'الشروط والأحكام'
     },
     en: {
       title: 'Gallery | Electrical Systems', brand: 'Eng. Ahmed Gharabil · Smart Electrical Systems', services: 'Services', gallery: 'Gallery', contact: 'Contact', store: 'Store (coming soon)', storeCta: 'Electrical Systems store — opening soon', storeNote: 'The Beealy storefront is being prepared; this catalog remains available for browsing and inquiries.',
@@ -32,7 +32,7 @@
         ['Is the price final?', 'The shown price is an estimate; the confirmed quote depends on quantity, model, location, and installation requirements.'],
         ['Does the price include installation and programming?', 'Supply, installation, and programming details are confirmed in the project quotation.'],
         ['How do I check compatibility with an existing system?', 'Include the system type, model, or a photo of its label with your inquiry before purchase.']
-      ], uses: ['Homes and apartments', 'Villas and multi-storey buildings', 'Offices and commercial spaces', 'Entrances, staircases, and corridors']
+      ], uses: ['Homes and apartments', 'Villas and multi-storey buildings', 'Offices and commercial spaces', 'Entrances, staircases, and corridors'], terms: 'Terms & Conditions'
     }
   };
 
